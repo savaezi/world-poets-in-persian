@@ -24,8 +24,11 @@ explains the approach and the copyright limits.
 ## Structure
 
 ```
-index.html          the whole site (markup, styles, catalogue, app)
+index.html          entry page (loads the assets below)
 assets/
+  app.css           styles
+  app.js            application code
+  data-poems-*.js   poem catalogue (metadata for all readable poems)
   globe-land.js     land data for the planet Earth view
   texts-01.js …     poem texts, lazy-loaded in chunks as you read
   *.jpg             poet portraits

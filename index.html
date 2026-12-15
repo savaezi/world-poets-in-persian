@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>شاعران جهان به فارسی</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <nav class="tabs" aria-label="بخش‌های سایت">
+      <button class="tab" data-view="home" aria-pressed="true">خانه</button>
+      <button class="tab" data-view="poets" aria-pressed="false">شاعران</button>
+      <button class="tab" data-view="planet" aria-pressed="false">سیاره</button>
+      <button class="tab" data-view="translators" aria-pressed="false">مترجمان</button>
+      <button class="tab" data-view="search" aria-pressed="false">جستجو</button>
+    </nav>
+  </div>
+  <main id="app"></main>
+  <footer>
+    متن‌های اصلیِ خواندنی همه در مالکیت عمومی‌اند. ترجمه‌های فارسیِ این سایت تازه‌اند، مخصوص همین مجموعه ساخته شده‌اند و برای بازبینی و بهترشدن بازند؛ یادداشت مترجم کنار شعرهای تازه می‌گوید کجا انتخاب دشوار بوده است. از شاعران و مترجمانِ دارای حق نشر، فعلاً فقط فهرست و نشانی کتاب این‌جاست، نه متن.
+  </footer>
+</div>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="خواندن شعر">
+  <div class="reader" id="reader"><div class="reader-in" id="readerIn"></div></div>
+</div>
+
+<script src="assets/globe-land.js"></script>
+<script src="assets/data-poems-01.js"></script>
+<script src="assets/data-poems-02.js"></script>
+<script src="assets/data-poems-03.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
