@@ -217,11 +217,90 @@ var view="home";
 function setView(v){
   view=v;
   document.querySelectorAll(".tab").forEach(function(t){t.setAttribute("aria-pressed",t.getAttribute("data-view")===v)});
-  if(v==="home") renderHome(); else if(v==="poets") renderPoets(); else if(v==="planet") renderPlanet(); else if(v==="translators") renderTranslators(); else renderSearch();
+  if(v==="home") renderHome(); else if(v==="poets") renderPoets(); else if(v==="planet") renderPlanet(); else if(v==="translators") renderTranslators(); else if(v==="favorites") renderFavorites(); else renderSearch();
   window.scrollTo(0,0);
 }
 document.querySelectorAll(".tab").forEach(function(t){t.onclick=function(){setView(t.getAttribute("data-view"))}});
 
+/* ---------- day / night ----------
+   index.html sets data-theme before paint (saved choice, else system).
+   The toggle flips it and saves the choice; a saved choice always wins
+   over the system, and with no saved choice the site keeps following it. */
+(function(){
+  var btn=document.getElementById("themeToggle"); if(!btn) return;
+  function saved(){try{var t=localStorage.getItem("wp-theme");return (t==="light"||t==="dark")?t:null}catch(e){return null}}
+  function sync(){
+    var dark=document.documentElement.getAttribute("data-theme")==="dark";
+    btn.setAttribute("aria-pressed",dark?"true":"false");
+    btn.setAttribute("aria-label",dark?"حالت روز":"حالت شب");
+  }
+  btn.onclick=function(){
+    var next=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";
+    document.documentElement.setAttribute("data-theme",next);
+    try{localStorage.setItem("wp-theme",next)}catch(e){}
+    sync();
+  };
+  if(window.matchMedia){
+    var mq=window.matchMedia("(prefers-color-scheme: dark)");
+    var onSystem=function(){if(!saved()){document.documentElement.setAttribute("data-theme",mq.matches?"dark":"light");sync()}};
+    if(mq.addEventListener) mq.addEventListener("change",onSystem); else if(mq.addListener) mq.addListener(onSystem);
+  }
+  sync();
+})();
+
+
+/* ---------- favorites, no account ----------
+   Hearts are kept in this browser only (localStorage), by the poem's
+   stable id, newest first. Real accounts are a later phase; nothing
+   here leaves the visitor's browser. */
+var FAVS=(function(){
+  try{
+    var a=JSON.parse(localStorage.getItem("wp-favorites")||"[]");
+    if(!Array.isArray(a)) return [];
+    return a.filter(function(id,i){return poemById[id]&&a.indexOf(id)===i});
+  }catch(e){return []}
+})();
+function isFav(id){return FAVS.indexOf(id)>=0}
+function favLabel(p){return (isFav(p.id)?"برداشتن «":"افزودن «")+p.title+(isFav(p.id)?"» از علاقه‌مندی‌ها":"» به علاقه‌مندی‌ها")}
+var HEART_SVG='<svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>';
+function favBtn(p,cls,label){
+  return '<button type="button" class="fav-btn '+(cls||"")+'" data-fav="'+esc(p.id)+'" aria-pressed="'+isFav(p.id)+'" aria-label="'+esc(favLabel(p))+'" title="'+esc(favLabel(p))+'">'+HEART_SVG+(label?'<span>'+label+'</span>':"")+'</button>';
+}
+function syncFavUI(){
+  var c=document.getElementById("favCount");
+  if(c){c.textContent=FAVS.length?faNum(FAVS.length):""; c.hidden=!FAVS.length}
+  document.querySelectorAll("[data-fav]").forEach(function(b){
+    var p=poemById[b.getAttribute("data-fav")]; if(!p) return;
+    b.setAttribute("aria-pressed",isFav(p.id)?"true":"false");
+    b.setAttribute("aria-label",favLabel(p)); b.title=favLabel(p);
+  });
+}
+function toggleFav(id){
+  if(!poemById[id]) return;
+  var i=FAVS.indexOf(id);
+  if(i>=0) FAVS.splice(i,1); else FAVS.unshift(id);
+  try{localStorage.setItem("wp-favorites",JSON.stringify(FAVS))}catch(e){}
+  if(document.getElementById("favView")&&!document.getElementById("overlay").classList.contains("open")) renderFavorites();
+  syncFavUI();
+}
+function renderFavorites(){
+  var poems=FAVS.map(function(id){return poemById[id]}).filter(Boolean);
+  var html='<h2 id="favView" style="margin-top:26px">علاقه‌مندی‌ها</h2>';
+  if(!poems.length){
+    html+='<div class="empty fav-empty">'+HEART_SVG+
+    '<p>هنوز شعری این‌جا نیست.</p>'+
+    '<p class="fav-empty-sub">کنار هر شعر یک قلب هست؛ روی آن بزنید تا شعر به علاقه‌مندی‌هایتان بیاید. علاقه‌مندی‌ها فعلاً فقط در همین مرورگر ذخیره می‌شوند و حسابی در کار نیست؛ پس در مرورگر یا دستگاهی دیگر دیده نمی‌شوند.</p>'+
+    '<p><button class="btn btn-blue" data-go="poets">رفتن به شاعران</button></p></div>';
+  }else{
+    html+='<p class="sub">'+faNum(poems.length)+' شعر، به ترتیبی که نشانشان کرده‌اید؛ تازه‌ترین نخست. این فهرست فقط در همین مرورگر ذخیره شده است و حسابی در کار نیست. برای برداشتن هر شعر، دوباره روی قلبش بزنید.</p>'+
+    '<div class="rows">'+poems.map(function(p){
+      if(!p._bk) booksFor(byName[p.poet]);
+      return poemRow(p,p.poet+(p._bt?' · دفتر «'+p._bt+'»':""));
+    }).join("")+'</div>';
+  }
+  $("#app").innerHTML=html;
+}
+syncFavUI();
 
 /* ---------- planet preview: draggable orthographic globe ----------
    Canvas only, no library. Land is Natural Earth 110m (assets/globe-land.js),
@@ -463,9 +542,9 @@ function renderPoets(){
 }
 
 function poemRow(p,extra){
-  return '<button class="row-item" data-open="'+p.id+'"><span class="t"><span class="fa-t">'+p.title+'</span> '+
+  return '<div class="row-line"><button class="row-item" data-open="'+p.id+'"><span class="t"><span class="fa-t">'+p.title+'</span> '+
   '<span class="fr">'+esc(p.titleOrig)+'</span>'+(extra?'<span class="meta2">'+extra+'</span>':"")+
-  '</span><span class="badge on">خواندنی</span></button>';
+  '</span><span class="badge on">خواندنی</span></button>'+favBtn(p,"fav-row")+'</div>';
 }
 
 /* ---------- books hierarchy: poet -> book -> poem ---------- */
@@ -773,7 +852,7 @@ function bookCard(b){
 function entryRow(e){
   if(e.h) return '<div class="row-heading">'+esc(e.h)+'</div>';
   var num=e.n?'<span class="num">'+e.n+'</span>':"";
-  if(e.p) return '<button class="row-item" data-open="'+e.p.id+'">'+num+'<span class="t"><span class="fa-t">'+e.p.title+'</span> <span class="fr">'+esc(e.t||e.p.titleOrig)+'</span>'+(e.m?'<span class="meta2">'+e.m+'</span>':"")+'</span><span class="badge on">خواندنی</span></button>';
+  if(e.p) return '<div class="row-line"><button class="row-item" data-open="'+e.p.id+'">'+num+'<span class="t"><span class="fa-t">'+e.p.title+'</span> <span class="fr">'+esc(e.t||e.p.titleOrig)+'</span>'+(e.m?'<span class="meta2">'+e.m+'</span>':"")+'</span><span class="badge on">خواندنی</span></button>'+favBtn(e.p,"fav-row")+'</div>';
   return '<div class="row-item">'+num+'<span class="t">'+(e.f?'<span class="fa-t">'+e.f+'</span> ':"")+(e.t?'<span class="fr">'+esc(e.t)+'</span>':"")+(e.m?'<span class="meta2">'+e.m+'</span>':"")+'</span><span class="badge">در فهرست</span></div>';
 }
 function renderBook(key){
@@ -1174,8 +1253,9 @@ function renderHome(){
   '<p class="today-who">'+d.poet+' · '+d.country+(d._bt?' · دفتر «'+d._bt+'»':"")+'</p>'+
   '<div class="verse today-verse" id="todayVerse">'+esc(d.ex)+'</div>'+
   '<p class="today-note">هر روز یک شعر کوتاهِ کامل از شاعران پایان‌یافتهٔ سایت؛ فردا شعری دیگر این‌جاست.</p>'+
-  '<button class="btn btn-blue" data-open="'+d.id+'">خواندن با متن اصلی</button> '+
-  '<button class="btn btn-plain" data-poet="'+esc(d.poet)+'">دفترهای '+d.poet+'</button></div></section>'+
+  '<div class="today-actions"><button class="btn btn-blue" data-open="'+d.id+'">خواندن با متن اصلی</button>'+
+  favBtn(d,"btn btn-plain","علاقه‌مندی")+
+  '<button class="btn btn-plain" data-poet="'+esc(d.poet)+'">دفترهای '+d.poet+'</button></div></div></section>'+
 
   '<section class="story"><h2>این سایت چطور ساخته شد</h2><hr class="rule">'+
   '<p>آغازش ۱۵ دسامبر ۲۰۲۶ بود، با یک شاعر: شارل بودلر. نخست چند شعر از «گل‌های بدی» و گزیده‌ای کوچک از شاعران جهان بود؛ بعد تصمیم روشن شد: به جای گزیده‌های پراکنده، شاعر به شاعر و کامل. برای هر شاعر نخست فهرست کامل دفترها و شعرهایش ثبت می‌شود — بر مبنای یک ویراست معتبر، به ترتیب خود آن ویراست — و بعد متن‌ها دفتر به دفتر می‌آیند، تا خواننده همیشه بداند چه چیزی این‌جاست، چه چیزی هنوز نیست و چرا.</p>'+
@@ -1233,7 +1313,7 @@ function openPoem(id){
     else $("#readerIn").innerHTML='<div class="rbar"><button class="tool" id="rClose">✕ بستن</button></div><div class="rhead"><h2>'+want.title+'</h2><p class="note">متن این شعر بارگذاری نشد؛ پیوند اینترنت را وارسی کنید و دوباره بکوشید.</p></div>',$("#rClose").onclick=closePoem;
   });
 }
-function closePoem(){$("#overlay").classList.remove("open");document.body.style.overflow=""}
+function closePoem(){$("#overlay").classList.remove("open");document.body.style.overflow="";if(document.getElementById("favView"))renderFavorites();syncFavUI()}
 function drawReader(){
   var p=current;
   var same=POEMS.filter(function(x){return x.poet===p.poet});
@@ -1263,6 +1343,7 @@ function drawReader(){
   var prev=same[(i-1+same.length)%same.length], next=same[(i+1)%same.length];
   $("#readerIn").innerHTML=
   '<div class="rbar"><button class="tool" id="rClose">✕ بستن</button>'+(myBook?'<button class="tool" id="rBook">→ دفتر</button>':"")+'<button class="tool" id="rPoet">دفترهای '+p.poet+'</button><span class="sp"></span>'+
+  favBtn(p,"tool","علاقه‌مندی")+
   '<button class="tool" id="rOrig" aria-pressed="'+showOrig+'">متن اصلی</button>'+
   '<button class="tool" id="rBig" aria-pressed="'+big+'">درشت‌تر</button>'+
   '<button class="tool" id="rCopy">رونوشت ترجمه</button></div>'+
@@ -1292,6 +1373,7 @@ function drawReader(){
   };
 }
 document.addEventListener("click",function(e){
+  var f=e.target.closest("[data-fav]"); if(f){toggleFav(f.getAttribute("data-fav"));return}
   var b=e.target.closest("[data-open]"); if(b){openPoem(b.getAttribute("data-open"));return}
   var d=e.target.closest("[data-book]"); if(d){renderBook(d.getAttribute("data-book"));return}
   var g=e.target.closest("[data-go]"); if(g){setView(g.getAttribute("data-go"));return}
