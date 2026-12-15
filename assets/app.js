@@ -1207,6 +1207,50 @@ function dailyPoem(){
   var pool=DAILY_IDS.filter(function(id){return poemById[id]});
   return poemById[pool[((days*997)%pool.length+pool.length)%pool.length]];
 }
+
+/* --- main-page graphic art (inline SVG only; decorative) --- */
+var ART_STARS='<circle cx="729" cy="300" r="2.2" opacity="0.6"/><circle cx="382" cy="315" r="2.2" opacity="0.85"/><circle cx="865" cy="324" r="1.2" opacity="0.6"/><circle cx="676" cy="148" r="1" opacity="0.85"/><circle cx="984" cy="322" r="1.5" opacity="0.85"/><circle cx="468" cy="354" r="1.5" opacity="0.4"/><circle cx="218" cy="233" r="1" opacity="0.4"/><circle cx="771" cy="134" r="1.2" opacity="0.85"/><circle cx="1124" cy="200" r="1.2" opacity="0.6"/><circle cx="321" cy="370" r="1.5" opacity="0.6"/><circle cx="654" cy="267" r="1" opacity="0.85"/><circle cx="300" cy="370" r="1.8" opacity="0.85"/><circle cx="286" cy="356" r="1" opacity="0.4"/><circle cx="785" cy="337" r="1" opacity="0.4"/><circle cx="768" cy="82" r="1.5" opacity="0.6"/><circle cx="743" cy="361" r="2.2" opacity="0.25"/><circle cx="80" cy="230" r="2.2" opacity="0.85"/><circle cx="406" cy="96" r="1" opacity="0.85"/><circle cx="623" cy="318" r="1.8" opacity="0.4"/><circle cx="1185" cy="210" r="1" opacity="0.6"/><circle cx="335" cy="134" r="1.8" opacity="0.4"/><circle cx="695" cy="300" r="1.8" opacity="0.25"/><circle cx="732" cy="317" r="1" opacity="0.4"/><circle cx="446" cy="347" r="1" opacity="0.25"/><circle cx="678" cy="355" r="2.2" opacity="0.85"/><circle cx="69" cy="154" r="2.2" opacity="0.85"/><circle cx="764" cy="258" r="1" opacity="0.4"/><circle cx="708" cy="70" r="1.5" opacity="0.85"/><circle cx="563" cy="70" r="1.2" opacity="0.6"/><circle cx="17" cy="89" r="1.5" opacity="0.6"/><circle cx="218" cy="333" r="1.2" opacity="0.85"/><circle cx="151" cy="11" r="1.8" opacity="0.6"/><circle cx="1137" cy="53" r="1.2" opacity="0.85"/><circle cx="1020" cy="268" r="1.2" opacity="0.4"/><circle cx="877" cy="224" r="1.5" opacity="0.25"/><circle cx="946" cy="165" r="1" opacity="0.25"/><circle cx="838" cy="21" r="2.2" opacity="0.85"/><circle cx="595" cy="190" r="1.8" opacity="0.85"/><circle cx="330" cy="53" r="1.8" opacity="0.6"/><circle cx="1113" cy="277" r="1.2" opacity="0.4"/><circle cx="221" cy="324" r="1" opacity="0.6"/><circle cx="307" cy="286" r="2.2" opacity="0.4"/><circle cx="82" cy="329" r="1" opacity="0.4"/><circle cx="1179" cy="130" r="1" opacity="0.4"/><circle cx="379" cy="376" r="1.2" opacity="0.85"/><circle cx="1108" cy="220" r="1.8" opacity="0.85"/><circle cx="99" cy="158" r="2.2" opacity="0.4"/><circle cx="533" cy="101" r="1.8" opacity="0.4"/><circle cx="672" cy="224" r="1.5" opacity="0.6"/><circle cx="80" cy="299" r="1.2" opacity="0.6"/><circle cx="1023" cy="92" r="1.2" opacity="0.4"/><circle cx="205" cy="115" r="1.5" opacity="0.25"/><circle cx="536" cy="164" r="1" opacity="0.4"/><circle cx="93" cy="242" r="2.2" opacity="0.4"/><circle cx="1155" cy="7" r="1.5" opacity="0.25"/><circle cx="764" cy="130" r="1.2" opacity="0.25"/><circle cx="858" cy="183" r="1.5" opacity="0.25"/><circle cx="702" cy="264" r="1.2" opacity="0.6"/><circle cx="901" cy="244" r="1.2" opacity="0.25"/><circle cx="1141" cy="326" r="1.2" opacity="0.85"/><circle cx="1110" cy="40" r="1.5" opacity="0.4"/><circle cx="830" cy="57" r="2.2" opacity="0.6"/><circle cx="1169" cy="238" r="2.2" opacity="0.6"/><circle cx="208" cy="188" r="1" opacity="0.85"/><circle cx="1152" cy="181" r="1.5" opacity="0.85"/><circle cx="891" cy="47" r="1.2" opacity="0.85"/><circle cx="305" cy="257" r="1.5" opacity="0.6"/><circle cx="390" cy="75" r="1" opacity="0.6"/><circle cx="408" cy="227" r="2.2" opacity="0.25"/><circle cx="262" cy="294" r="1.8" opacity="0.25"/><circle cx="628" cy="86" r="1.8" opacity="0.4"/><circle cx="1060" cy="230" r="1.5" opacity="0.4"/><circle cx="367" cy="9" r="1.8" opacity="0.6"/><circle cx="714" cy="279" r="1.2" opacity="0.6"/><circle cx="364" cy="207" r="2.2" opacity="0.6"/><circle cx="274" cy="379" r="1" opacity="0.25"/><circle cx="894" cy="127" r="1.2" opacity="0.85"/><circle cx="657" cy="193" r="1" opacity="0.4"/><circle cx="1066" cy="307" r="1.5" opacity="0.4"/><circle cx="376" cy="215" r="1" opacity="0.4"/><circle cx="1019" cy="37" r="1.8" opacity="0.4"/><circle cx="839" cy="141" r="1.5" opacity="0.6"/><circle cx="351" cy="365" r="1.2" opacity="0.85"/><circle cx="369" cy="31" r="1.8" opacity="0.85"/><circle cx="817" cy="71" r="1.2" opacity="0.4"/><circle cx="1072" cy="83" r="1.8" opacity="0.25"/><circle cx="1012" cy="213" r="1.8" opacity="0.85"/><circle cx="722" cy="92" r="1.8" opacity="0.25"/><circle cx="756" cy="329" r="2.2" opacity="0.85"/><circle cx="630" cy="227" r="1.5" opacity="0.25"/>';
+var ART_GEO='<polygon points="105.0,73.0 107.8,81.3 115.6,77.4 111.7,85.2 120.0,88.0 111.7,90.8 115.6,98.6 107.8,94.7 105.0,103.0 102.2,94.7 94.4,98.6 98.3,90.8 90.0,88.0 98.3,85.2 94.4,77.4 102.2,81.3"/><polygon points="1085.0,58.0 1087.2,64.7 1093.5,61.5 1090.3,67.8 1097.0,70.0 1090.3,72.2 1093.5,78.5 1087.2,75.3 1085.0,82.0 1082.8,75.3 1076.5,78.5 1079.7,72.2 1073.0,70.0 1079.7,67.8 1076.5,61.5 1082.8,64.7"/><polygon points="960.0,142.0 961.5,146.5 965.7,144.3 963.5,148.5 968.0,150.0 963.5,151.5 965.7,155.7 961.5,153.5 960.0,158.0 958.5,153.5 954.3,155.7 956.5,151.5 952.0,150.0 956.5,148.5 954.3,144.3 958.5,146.5"/><polygon points="190.0,172.0 191.5,176.5 195.7,174.3 193.5,178.5 198.0,180.0 193.5,181.5 195.7,185.7 191.5,183.5 190.0,188.0 188.5,183.5 184.3,185.7 186.5,181.5 182.0,180.0 186.5,178.5 184.3,174.3 188.5,176.5"/><polygon points="700.0,49.0 701.7,54.0 706.4,51.6 704.0,56.3 709.0,58.0 704.0,59.7 706.4,64.4 701.7,62.0 700.0,67.0 698.3,62.0 693.6,64.4 696.0,59.7 691.0,58.0 696.0,56.3 693.6,51.6 698.3,54.0"/><polygon points="60.0,320.0 61.8,325.6 67.1,322.9 64.4,328.2 70.0,330.0 64.4,331.8 67.1,337.1 61.8,334.4 60.0,340.0 58.2,334.4 52.9,337.1 55.6,331.8 50.0,330.0 55.6,328.2 52.9,322.9 58.2,325.6"/><polygon points="1140.0,291.0 1141.7,296.0 1146.4,293.6 1144.0,298.3 1149.0,300.0 1144.0,301.7 1146.4,306.4 1141.7,304.0 1140.0,309.0 1138.3,304.0 1133.6,306.4 1136.0,301.7 1131.0,300.0 1136.0,298.3 1133.6,293.6 1138.3,296.0"/>';
+function heroArt(){
+  return '<div class="hero-art" aria-hidden="true"><svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" focusable="false">'+
+  '<defs><mask id="wpMoon"><rect width="1200" height="600" fill="#fff"/><circle cx="644" cy="66" r="28" fill="#000"/></mask></defs>'+
+  '<g fill="#dbe8fb">'+ART_STARS+'</g>'+
+  '<g fill="none" stroke="#8fb4e8" stroke-width="1.2" opacity=".55">'+ART_GEO+'</g>'+
+  '<circle cx="622" cy="76" r="30" fill="#e8effb" mask="url(#wpMoon)" opacity=".95"/>'+
+  '<g fill="none" stroke="#7ea6dd">'+
+  '<circle cx="600" cy="690" r="560" opacity=".28"/><circle cx="600" cy="690" r="500" opacity=".18" stroke-dasharray="2 9"/>'+
+  '<circle cx="600" cy="690" r="438" opacity=".12"/>'+
+  '<path d="M-40 520 C180 455 300 560 520 505 S900 430 1240 505" opacity=".5"/>'+
+  '<path d="M-40 552 C190 492 320 592 540 540 S920 468 1240 540" opacity=".32"/>'+
+  '<path d="M-40 488 C170 425 290 522 500 472 S880 398 1240 470" opacity=".2" stroke-dasharray="1 7"/>'+
+  '</g>'+
+  '<g fill="none" stroke="#a9c6ee" stroke-width="1.4" opacity=".7">'+
+  '<path d="M42 600 V300 Q42 205 118 168 Q194 205 194 300 V600"/>'+
+  '<path d="M64 600 V308 Q64 228 118 196 Q172 228 172 308 V600" opacity=".55"/>'+
+  '<path d="M1006 600 V330 Q1006 250 1072 218 Q1138 250 1138 330 V600" opacity=".5"/>'+
+  '</g></svg></div>';
+}
+function artIcon(paths){
+  return '<span class="art-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false">'+paths+'</svg></span>';
+}
+var IC={
+  book:artIcon('<path d="M12 6.5C10 5 7 4.4 4 4.4v14c3 0 6 .6 8 2.1 2-1.5 5-2.1 8-2.1v-14c-3 0-6 .6-8 2.1z"/><path d="M12 6.5v14"/>'),
+  feather:artIcon('<path d="M20 4c-6.5.2-12 5.6-13 12.5L4.5 20l3.5-2.5C14.8 16.5 19.8 10.8 20 4z"/><path d="M7.5 16.5L17 7"/>'),
+  note:artIcon('<path d="M6 3.5h12v17H6z"/><path d="M9 8h6M9 12h6M9 16h4"/>'),
+  cols:artIcon('<rect x="3.5" y="5" width="7" height="14" rx="1"/><rect x="13.5" y="5" width="7" height="14" rx="1"/><path d="M6 9h2M6 13h2M16 9h2M16 13h2"/>'),
+  shield:artIcon('<path d="M12 3l7 2.6V11c0 4.6-2.9 7.8-7 10-4.1-2.2-7-5.4-7-10V5.6z"/><path d="M9 12l2.2 2.2L15.5 10"/>')
+};
+function ornament(){
+  return '<div class="ornament" aria-hidden="true"><span></span><svg viewBox="0 0 40 20" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><path d="M20 2 L26 10 L20 18 L14 10 Z"/><circle cx="20" cy="10" r="2.2" fill="currentColor" stroke="none"/><path d="M2 10h8M30 10h8"/></g></svg><span></span></div>';
+}
+function globeArt(){
+  return '<svg class="globe-art" viewBox="0 0 200 200" aria-hidden="true" focusable="false">'+
+  '<circle cx="100" cy="100" r="78" fill="rgba(125,176,245,.14)" stroke="#a9c6ee" stroke-width="1.6"/>'+
+  '<g fill="none" stroke="#7ea6dd" stroke-width="1.1"><ellipse cx="100" cy="100" rx="34" ry="78"/><ellipse cx="100" cy="100" rx="64" ry="78" opacity=".6"/>'+
+  '<path d="M22 100h156"/><path d="M32 66h136M32 134h136" opacity=".7"/><path d="M52 40h96M52 160h96" opacity=".45"/></g>'+
+  '<g fill="#e8effb"><circle cx="70" cy="72" r="3.4"/><circle cx="122" cy="58" r="3"/><circle cx="140" cy="112" r="3.4"/><circle cx="88" cy="132" r="3"/><circle cx="108" cy="92" r="2.6"/></g>'+
+  '<path d="M14 158 C60 196 150 196 190 142" fill="none" stroke="#a9c6ee" stroke-dasharray="2 7"/></svg>';
+}
 function renderHome(){
   var c=siteCounts(), d=dailyPoem();
   if(!d._bk) booksFor(byName[d.poet]);
@@ -1234,7 +1278,8 @@ function renderHome(){
       '<span class="meta2">'+faN(mine.length)+' شاعر · '+faN(on)+' در سایت'+(dn?" · "+faN(dn)+" کامل":"")+' · '+faN(mine.length-on)+' در نقشه</span></span></div>';
   }).join("");
   $("#app").innerHTML=
-  '<section class="hero home-hero" style="margin-top:0"><div class="hero-text">'+
+  '<section class="hero home-hero" style="margin-top:0">'+heroArt()+'<div class="hero-text">'+
+  '<div class="hero-emblem" aria-hidden="true">'+IC.book+'</div>'+
   '<p class="over">فهرستی کامل، و هرجا که بشود، خودِ شعر</p>'+
   '<h1>شعر جهان به فارسی</h1>'+
   '<p class="lede">در نقشهٔ این سایت '+faN(c.total)+' شاعر از همهٔ گوشه‌های جهان‌اند. تا امروز '+faN(c.onsite)+' شاعر به سایت آمده‌اند، '+faN(c.done)+' شاعر کامل‌اند و '+faN(c.poems)+' شعر با متن اصلی و ترجمهٔ تازهٔ فارسی این‌جا خواندنی است. راه خواندن ساده است: نخست شاعر، بعد دفترهایش، بعد شعرهای همان دفتر.</p>'+
@@ -1248,8 +1293,13 @@ function renderHome(){
   '<figure class="hero-fig"><img src="assets/baudelaire.jpg" alt="پرترهٔ شارل بودلر">'+
   '<figcaption>شارل بودلر؛ این سایت با او آغاز شد.</figcaption></figure></section>'+
 
+  '<section class="quote-band" aria-label="سخنی دربارهٔ شعر">'+ornament()+
+  '<blockquote>«شاعران، قانون‌گذارانِ ناشناختهٔ جهان‌اند.»</blockquote>'+
+  '<p class="quote-en" dir="ltr" lang="en">“Poets are the unacknowledged legislators of the world.”</p>'+
+  '<p class="quote-who">پرسی بیش شلی، «در دفاع از شعر» (۱۸۲۱)</p>'+ornament()+'</section>'+
+
   '<section aria-label="شعر امروز"><span class="meta">شعر امروز'+(dateLine?" · "+dateLine:"")+'</span>'+
-  '<div class="today"><h2>'+d.title+'</h2>'+
+  '<div class="today"><div class="today-art" aria-hidden="true"><svg viewBox="0 0 120 60" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><path d="M8 58 V34 Q8 14 34 6 Q60 14 60 34 V58"/><path d="M60 58 V34 Q60 14 86 6 Q112 14 112 34 V58" opacity=".55"/><circle cx="60" cy="26" r="7"/></g></svg></div><h2>'+d.title+'</h2>'+
   '<p class="today-who">'+d.poet+' · '+d.country+(d._bt?' · دفتر «'+d._bt+'»':"")+'</p>'+
   '<div class="verse today-verse" id="todayVerse">'+esc(d.ex)+'</div>'+
   '<p class="today-note">هر روز یک شعر کوتاهِ کامل از شاعران پایان‌یافتهٔ سایت؛ فردا شعری دیگر این‌جاست.</p>'+
@@ -1272,17 +1322,34 @@ function renderHome(){
   '</div>'+
 
   '<h3 class="sec">نقشهٔ راه: '+faN(c.total)+' شاعر</h3>'+
+  '<div class="path-card"><div class="path-line" aria-hidden="true"></div><div class="path-steps">'+
+  '<div class="path-step done"><span class="path-dot"></span><b>'+faN(c.done)+' شاعر کامل</b><small>از بودلر تا شکسپیر، دفتر به دفتر</small></div>'+
+  '<div class="path-step now"><span class="path-dot"></span><b>'+faN(c.work)+' شاعر در کار</b><small>پوشکین و لورکا</small></div>'+
+  '<div class="path-step"><span class="path-dot"></span><b>'+faN(c.start)+' آغازشده · '+faN(c.cat)+' فقط فهرست</b><small>در صف تکمیل، یا متن با اجازه</small></div>'+
+  '<div class="path-step"><span class="path-dot"></span><b>'+faN(c.plan)+' شاعر در نقشه</b><small>نوبتشان شاعر به شاعر می‌رسد</small></div>'+
+  '</div><div class="path-bar" aria-hidden="true"><i style="width:'+(c.done/c.total*100).toFixed(1)+'%"></i><em style="width:'+((c.work+c.start+c.cat)/c.total*100).toFixed(1)+'%"></em></div></div>'+
   '<p>فهرست نخست سایت '+faN(c.total)+' شاعر است، منطقه به منطقه؛ شاعران فارسی‌زبان فعلاً بیرون از آن‌اند، چون شعرشان از آغاز به فارسی است. '+faN(c.plan)+' شاعر هنوز فقط نامشان در نقشه است و همین را راست می‌گویند: شعری برایشان ساخته نشده است. کار شاعر به شاعر پیش می‌رود و برخی از راه طولانی است — گوته، هوگو، ویتمن، دانته و هومر هر یک جهانی‌اند.</p>'+
   '<div class="rows">'+regions+'</div>'+
   '<p style="margin-top:18px"><button class="btn btn-blue" data-go="poets">فهرست کامل شاعران، به ترتیب الفبا</button></p>'+
 
   '<h3 class="sec">ترجمه‌ها چرا چنین‌اند</h3>'+
+  '<div class="journey">'+
+  '<div class="j-card">'+IC.book+'<b>متن اصلی</b><p>از یک ویراست معتبر، به ترتیب خود آن ویراست.</p></div>'+
+  '<div class="j-card">'+IC.feather+'<b>ترجمهٔ ادبیِ وفادار</b><p>مستقیم از اصل، سطر به سطر و بند به بند.</p></div>'+
+  '<div class="j-card">'+IC.note+'<b>یادداشت مترجم</b><p>کجا انتخاب دشوار یا ابهامی در میان بوده است.</p></div>'+
+  '<div class="j-card">'+IC.cols+'<b>خواندن کنار متن اصلی</b><p>اصل همیشه کنار ترجمه است تا خودتان بسنجید.</p></div></div>'+
+  '<div class="house-style">'+ornament()+'<p>حسِ شعر، وفادار به شعر — نه چیزی افزوده، نه چیزی کاسته</p>'+ornament()+'</div>'+
   '<p>ترجمه‌های این سایت تازه‌اند و مخصوص همین مجموعه، مستقیم از متن اصلی. قرارشان دو چیز است که باید با هم بایستند: شعر بمانند و به اصل وفادار باشند. فارسی‌شان ادبی و شعرگونه است، با آهنگ و تصویر خود شعر؛ اما چیزی به شعر افزوده نمی‌شود و چیزی از آن برداشته نمی‌شود — نه آسمانی که شاعر نگفته، نه سطری که دشوار است. هر شعر کامل خوانده می‌شود، سطر به سطر و بند به بند با اصل می‌رود و متن اصلی همیشه کنار ترجمه است تا خواننده خودش بسنجد.</p>'+
   '<p>این‌ها ادعای نهایی‌بودن ندارند. یادداشت مترجم کنار شعرها می‌گوید کجا انتخاب دشوار، واژه‌ای نامطمئن یا ابهامی در میان بوده است؛ ابهام‌ها به جای حل‌شدن باز مانده‌اند و زبان خشن تاریخی نرم نشده است. ترجمه‌ها در انتظار گوش و بازبینی خواننده‌اند و قرار است ترجمه‌های قدیمی‌تر نیز، پس از آن‌که این لحن روشن شد، دوباره دیده و ویراسته شوند.</p>'+
 
   '<h3 class="sec">حق نشر: چرا برخی کامل‌اند و برخی فقط فهرست</h3>'+
+  '<div class="layers">'+
+  '<div class="layer-card">'+IC.feather+'<span class="layer-n">لایهٔ نخست</span><b>حق شاعر</b><p>متن اصلی: در مالکیت عمومی، یا هنوز دارای حق نشر.</p></div>'+
+  '<div class="layer-plus" aria-hidden="true">+</div>'+
+  '<div class="layer-card">'+IC.shield+'<span class="layer-n">لایهٔ دوم</span><b>حق مترجم</b><p>ترجمه‌های منتشرشده بازنشر نمی‌شوند؛ ترجمهٔ این سایت تازه است.</p></div></div>'+
   '<p>هر شعر دو لایهٔ حق دارد: متن اصلی و ترجمه‌اش. وقتی شاعر در مالکیت عمومی است — بودلر، ریلکه، دیکینسون، پوشکین — می‌شود اصل را کامل آورد و ترجمه‌ای تازه کنارش نشاند؛ برای همین این شاعران این‌جا کامل‌اند. اما اصل آثار بسیاری از شاعران سدهٔ بیستم و امروز هنوز حق نشر دارد: پابلو نرودا نمونه‌اش است، پس این‌جا فقط فهرست کامل دفترهایش هست و متن‌ها با اجازهٔ صاحبان حق می‌آیند، نه با رونوشت.</p>'+
   '<p>لایهٔ دوم ترجمه‌های منتشرشده‌اند. ترجمه‌های بیژن الهی — از رمبو و کاوافی و لورکا تا نرودا — هنوز حق نشر دارند و کتاب‌هایش زنده و در بازارند؛ در قفسهٔ مترجمان فقط فهرست و نشانی کتاب‌هایش هست، تا روزی که اجازهٔ ناشر و خانواده‌اش برسد. هیچ ترجمهٔ دارای حق نشری این‌جا بازنشر یا از آن رونوشت برداشته نشده است؛ هرچه خواندنی است یا اصلش در مالکیت عمومی است، یا ترجمه‌اش تازه و از خود این سایت.</p>'+
+  '<div class="planet-teaser">'+globeArt()+'<div><h3>سیارهٔ شاعران</h3><p>شاعران سایت روی کرهٔ زمین؛ بچرخانید و از هر گوشهٔ جهان شاعری برگزینید.</p><button class="btn" data-go="planet">دیدن سیاره</button></div></div>'+
   '<p style="margin-top:22px"><button class="btn btn-blue" data-go="poets">فهرست کامل شاعران</button> '+
   '<button class="btn btn-plain" data-go="planet">سیارهٔ شاعران</button> '+
   '<button class="btn btn-plain" data-go="translators">مترجمان</button></p></section>';
