@@ -10,11 +10,13 @@ scroll-down roadmap / translation / copyright story, and a planet Earth
 
 - **121 poets** in the plan, listed alphabetically
 - **19 poets** on the site in some form
-- **9 poets complete**: Baudelaire, Rimbaud, Cavafy, Rilke, Dickinson,
-  Pessoa (1,900/1,910 readable), Yeats, Keats, Shakespeare
-- **7,920 readable poems**
-- In progress: Pushkin **751/873**, Lorca near-complete with labelled
-  source gaps; 7 starter poets; Neruda catalogue-only (copyright)
+- **10 poets complete**: Baudelaire, Rimbaud, Cavafy, Rilke, Dickinson,
+  Pessoa (1,900/1,910 readable), Yeats, Keats, Shakespeare,
+  Pushkin (873/873)
+- **8,042 readable poems**
+- In progress: Lorca near-complete with labelled source gaps;
+  7 starter poets; Neruda catalogue-only (copyright)
+- Day/night mode and browser-local favorites (no login yet)
 
 Translations are literary but faithful to the public-domain originals —
 nothing added, nothing removed. Poets still in copyright are catalogued
