@@ -9,16 +9,974 @@ scroll-down roadmap / translation / copyright story, and a planet Earth
 ## Current state (16 December 2026)
 
 - **121 poets** in the plan, listed alphabetically
-- **19 poets** on the site in some form
-- **11 poets complete**: Baudelaire, Rimbaud, Cavafy, Rilke, Dickinson,
+- **39 poets** on the site in some form
+- **25 poets complete**: Baudelaire, Rimbaud, Cavafy, Rilke, Dickinson,
   Pessoa (1,900/1,910 readable), Yeats, Keats, Shakespeare,
   Pushkin (873/873), Lorca (521 readable poems and texts — complete
   against the poetry catalogue of the open *Obras completas ilustradas*
   transcription on Archive.org, duplicates cross-referenced and not
-  recounted; plays, prose and letters are outside that count)
-- **8,283 readable poems**
-- **0 poets in progress**; 7 starter poets; Neruda catalogue-only
-  (copyright)
+  recounted; plays, prose and letters are outside that count),
+  Garcilaso de la Vega (62/62, below),
+  Georg Trakl (112/112, below),
+  Orhan Veli Kanık (174/174, below),
+  Gerard Manley Hopkins (76/76, below),
+  Edith Södergran (294/294, below),
+  François Villon (61/61, below),
+  Giacomo Leopardi (142/142, below),
+  Stéphane Mallarmé (74/74, below),
+  Novalis (98/98, below),
+  Sappho (215/218 readable, 3 lacuna-only, below),
+  John Donne (202/202, below),
+  Samuel Taylor Coleridge (385/385, below),
+  Mikhail Lermontov (486/486, below),
+  Fyodor Tyutchev (402/402, below).
+  Huge poets such as Homer are deferred; small-oeuvre poets are being
+  completed first
+- **Bécquer in progress, *Rimas* complete**: 92/113 readable — the 76
+  canonical *Rimas* in 1871 order from the 1885 *Obras* vol. III text,
+  the 3 *Libro de los gorriones* rimas not printed in 1871, 8 other
+  authentic rimas, and 5 of the 26 other and youthful poems whose texts
+  are openly available (the "Homero cante" sonnet, "La corona de oro"
+  for Quintana, the surviving fragments of "Elvira", the Céfiro sonnet,
+  and the attributed 1910 "Vivió quien aquí reposa", its uncertain
+  attribution flagged). The remaining 21 stay catalogue-only with a
+  precise reason beside each: their complete texts survive only in the
+  *Libro de cuentas* manuscript (BNE 22.511), rare 1854-1913 printings,
+  or modern editions, with no open public-domain scan or transcription
+  found, so he is not yet counted complete. Zarzuela fragments,
+  Laboulaye translation verse, the Iglesias Figueroa forgeries and prose
+  are named outside the main count
+- **Garcilaso de la Vega complete**: 62/62 readable on a stated basis —
+  the 57 Castilian poems of Navarro Tomás's 1911 *Obras* (38 sonnets,
+  5 canciones, 8 coplas, 2 elegías, the epístola to Boscán, 3 églogas;
+  the 1911 text follows Herrera and is not a modern critical edition,
+  which the site says) plus all 5 Latin odes in Maria Czepiel's open
+  2022 edition, including the newly found odes to Bembo and
+  Brassicanus. All 38 sonnets, 5 canciones, 8 coplas and the epístola
+  are readable in fresh Persian beside the Spanish, and so are both
+  elegías whole (Elegía I, 307 lines; Elegía II, 193), Égloga I whole
+  (421 lines), Égloga II whole (1,885 numbered lines in the 1911
+  edition, printed as 1,906 line-parts because 21 lines are split
+  between speakers, with 117 speaker headings kept in both texts)
+  and Égloga III whole (376), line for line and stanza for stanza
+  from the 1911 text, so all 57 Castilian poems are readable; and
+  all 5 Latin odes are now readable in fresh Persian translated
+  directly from the Latin of Czepiel's open 2022 edition (only the
+  Latin text taken, not her translation or editorial apparatus):
+  Ad Thylesium (72 lines), Ad Genesium Sepulvedam (36), Venus ad
+  Cupidinem in the new witness's longer 92-line version (recovered
+  line 53 and Cupid's 13-line defence), the newly found ode to
+  Pietro Bembo (56) and the newly found ode to Johann Alexander
+  Brassicanus (28), line for line and stanza for stanza.
+  Attributed sonnets XXXIX-XLII, attributed epistles, the octava rima,
+  the purse anecdote, the silva, the Latin epigram to Hernando de
+  Acuña, letters and testament are named outside the main count
+- **Georg Trakl complete**: complete catalogue on a stated basis of
+  112 poems and texts — *Gedichte* (1913) all 49 in the book's own order,
+  *Sebastian im Traum* (1915) 49 in its own sections (*Der Herbst des
+  Einsamen*, *Siebengesang des Todes*, *Gesang des Abgeschiedenen* and
+  the prose poem *Traum und Umnachtung*; the repeated "An den Knaben
+  Elis" counted once, in 1913), and the 14 posthumous *Brenner* poems
+  and prose of 1914/15 through "Grodek". All 112 readable: *Gedichte*
+  whole, including "Helian"; *Sebastian im Traum* whole, from "Kaspar
+  Hauser Lied" and the prose "Verwandlung des Bösen" through the prose
+  poem *Traum und Umnachtung*; and the 14 posthumous *Brenner* poems and
+  prose, including *Offenbarung und Untergang*, through "Grodek", in
+  fresh Persian beside the German (Project Gutenberg transcriptions of
+  the 1913 *Gedichte* and Röck's 1919 *Die Dichtungen*, order from the
+  1915 book's own contents; Röck's rearrangement noted).
+  Juvenilia (*Aus goldenem Kelch*, 1939 — no open scan found), Nachlass
+  drafts, double versions and fragments, scattered lifetime printings,
+  plays, prose and letters are named outside the main count
+- **Orhan Veli Kanık complete**: complete catalogue on a stated basis
+  of 174 poems — the five lifetime books in *Bütün Şiirleri* order
+  (*Garip* in the 1945 solo second edition, 36 of his own poems only,
+  Oktay Rifat and Melih Cevdet Anday and the two joint poems excluded;
+  *Vazgeçemediğim* 11, *Destan Gibi* 1, *Yenisi* 15, *Karşı* 17) plus the
+  uncollected last poems (13), old-form magazine (24) and unpublished (5)
+  poems, and new-form magazine (31) and unpublished (21) poems. All 174
+  readable in fresh Persian beside the Turkish (Turkish Wikisource
+  transcriptions where they exist, "Bayrak" from the *Papirüs* scan with
+  one doubtful phrase flagged; the old-form poems, the 1937 "Yolculuk",
+  "İnsanlar II" and "Ben Orhan Veli" from *Bütün Şiirleri* itself, the poem
+  only, no modern editorial apparatus): all five lifetime books whole,
+  from *Garip* through *Karşı*, the uncollected last poems whole (the
+  unfinished "Aşk Resmigeçiti" with its manuscript dots kept), the
+  old-form poems whole, the new-form magazine poems through "Ben Orhan
+  Veli" and "Hay-Kay", and the 21 unpublished new-form poems, from
+  "Cânân" and "Bayrak" and "Bebek Suite'i" to "Resimler". Prose prefaces,
+  the *Nasrettin Hoca* verse tales, translations, the 2015 notebooks and
+  the 2021 critical edition's additions are named outside the main count
+- **Gerard Manley Hopkins complete**: complete catalogue on a stated
+  basis of 76 finished poems — Bridges's 1918 *Poems* (3 early poems and
+  the 48 poems of 1876-1889) plus 25 additional finished poems (24 early
+  poems from Gardner's editions and "The shepherd's brow, fronting forked
+  lightning, owns" from the fourth edition). All 76 readable in fresh
+  Persian beside the English: Bridges whole, including "The Wreck of the
+  Deutschland" complete in all 35 stanzas, from the proofread Wikisource
+  text collated with Gutenberg, and all 25 additional finished poems,
+  from "The Escorial" and the three sonnets of "The Beginning of the End"
+  through "The Alchemist in the City", the two Oxford sonnets, "The
+  Nightingale", "Nondum", "Ad Mariam" and "Rosa Mystica" to "The
+  shepherd's brow", the poems only from the open Archive.org Gardner
+  scan, no modern editorial apparatus ("The Escorial" is defective as
+  received: stanza 9 missing, stanza 3 eight lines, nothing invented;
+  the dots in line 13 of "The shepherd's brow" are as received). Unfinished poems, fragments, light verse, drafts and double
+  versions, translations and Latin/Welsh/Greek exercises, letters,
+  journals, sermons and prose are named outside the main count
+
+- **Edith Södergran complete**: complete catalogue on a stated basis
+  of 294 poems and texts, the seven original collections in first-edition
+  order — *Dikter* (1916) 63, *Septemberlyran* (1918) the author's own
+  introductory note and 31 poems, *Rosenaltaret* (1919) 36, the aphorisms
+  of *Brokiga iakttagelser* (1919) all 74 untitled texts, *Framtidens
+  skugga* (1920) 41, *Tankar om naturen* (1922, *Ultra*) all 11 texts
+  complete, and the posthumous *Landet som icke är* (1925) 37 in its four
+  sections (Hagar Olsson's preface is not Södergran's poem and is not
+  counted). All 294 readable in fresh Persian beside the Swedish: *Dikter*
+  whole, from "Jag såg ett träd...", "Dagen svalnar..." and "Vierge
+  moderne" to "Smärtan"; *Septemberlyran* whole, the author's own
+  introductory note and all 31 poems, from "O mina solbrandsfärgade
+  toppar..." and "Triumf att finnas till" and "Vid Nietzsches grav" to
+  the long Petersburg "Fragment", its printed divider lines kept;
+  *Rosenaltaret* whole in its own three sections, from the title poem
+  and "Till fots fick jag gå genom solsystemen" through the
+  *Fantastique* sister poems to "Rosor" ("Fragment av en stämning" I and
+  II as one entry, as in the book's own contents; the second "Stormen"
+  counted separately from *Septemberlyran*'s); *Brokiga iakttagelser*
+  whole, all 74 untitled aphorisms, from the primeval huts through
+  Napoleon and Nietzsche to "Fördomen mot Gud är svårast att övervinna"
+  (her Finland-Swedish colloquial coinages and the first edition's own
+  punctuation kept, the italic *tvungen* noted); *Framtidens skugga*
+  whole in its own three sections, from "Mysteriet" and the title poem
+  and "Älvdrottningens spira" to "Den stora trädgården" and "Stjärnan"
+  (the first edition's own heading spellings "Walleinsteinprofil" and
+  "Din stora trädgården" noted, its printed divider lines kept);
+  *Tankar om naturen* whole, all 11 texts complete, not the shortened
+  *Ultra* magazine version; and *Landet som icke är* whole in its four sections, from
+  "Sommar i bergen" to the girl-and-nun dialogue "Undret", through
+  "Visan från molnet" and "Aftonvandring", "Fångenskap" and "Mitt liv,
+  min död och mitt öde", and "Zigenerskan", "Min barndoms träd",
+  "Kyrkogårdsfantasi", "Hemkomst", "Månen", "Oktobermorgon" and the
+  untitled "Det finnes ingen som har tid i världen" to the title poem
+  and "Ankomst till Hades", the printed dates and divider lines kept,
+  long lines broken only by the page width counted as one line
+  (Project Gutenberg transcriptions of the Schildt first editions,
+  collated with Project Runeberg and Swedish Wikisource where a
+  reading was doubtful; *Tankar om naturen* from Swedish Wikisource). The *Vaxdukshäftet* juvenilia (mostly German, also French,
+  Russian and Swedish), the unfinished *Hyacintha*, articles and
+  manifestos, translations, sanatorium notes, letters and the editors'
+  expanded 1949 *Septemberlyran* are named outside the main count
+
+- **César Vallejo in progress**: complete poetry catalogue on a stated
+  basis of 283 entries — *Los heraldos negros* (Lima, July 1919; cover
+  dated 1918) 69, with the four *Nostalgias imperiales* sonnets and the
+  three *Terceto autóctono* sonnets counted separately, *Trilce* (1922)
+  all 77, *Poemas en prosa* 19, *Poemas humanos* 76, *España, aparta de
+  mí este cáliz* 15, and 27 juvenile, marginal and scattered poems
+  (23 juvenilia and 2 marginal poems from Ferrari's catalogue, the
+  excluded "Trilce" poem and "Es lo contrario de lo que quiero decir";
+  earlier magazine versions of book poems are not recounted). 256/283
+  readable in fresh Persian beside the Spanish: *Los heraldos negros*
+  whole, from the title poem to "Espergesia", *Trilce* whole (I-LXXVII),
+  *Poemas en prosa* whole (all 19, from "El buen sentido" and "Voy a
+  hablar de la esperanza" to "Lomo de las sagradas escrituras"),
+  *Poemas humanos* whole (all 76, through "Los nueve monstruos",
+  "Piedra negra sobre una piedra blanca", "Los desgraciados", "Traspié
+  entre dos estrellas" and "Un hombre pasa con un pan al hombro..." to
+  "Ello es que el lugar donde me pongo..."; the untitled "Escarnecido,
+  aclimatado al bien..." kept separate from "Terremoto", under whose
+  heading the source transcription misplaces it), and *España, aparta
+  de mí este cáliz* whole (all 15, from the "Himno a los voluntarios de
+  la República" and "Batallas" through Pedro Rojas, Ramón Collar,
+  Teruel, "Masa" and Durango to the title poem, the poet's own dates
+  kept). The exact next entry is 257, "Pienso de mi ausencia en mi
+  camino": the remaining 27 juvenile, marginal and scattered poems
+  stay catalogue-only for now, because their complete verified texts
+  are in Ferrari's edition (and the original *Cultura Infantil* /
+  *La Reforma* printings) and no open public-domain scan or
+  transcription of the set was found — only isolated poems and
+  fragments — so nothing is invented and he is not yet counted
+  complete. Spanish from the open Spanish
+  Wikisource transcription of the *Los heraldos negros* first edition,
+  collated with the open Literatura.us complete-poems transcription
+  (also the *Trilce*, prose-poem, *Poemas humanos* and *España* text); Vallejo's broken syntax, coinages, repetitions and
+  Andean terms are kept and noted, and no modern editorial introduction,
+  notes or apparatus was copied. Earlier variants and the *Batallas de
+  España* drafts, prose and fiction, theatre, letters, journalism and
+  essays are named outside the main count. Planet marker at Santiago de
+  Chuco, Peru
+
+- **François Villon complete**: complete catalogue on a stated basis
+  of 61 entries — Auguste Longnon's *Œuvres*, revised by Lucien Foulet
+  (Paris, Champion, 1914): *Les Lais* (1456) as one whole poem,
+  *Le Testament* (1461) as 37 entries, huitain runs and the inserted
+  ballades in the poem's own order, the 16 *Poésies diverses*, and the
+  7 ballades in jargon Longnon accepted. Longnon called the jargon
+  attribution certain and later scholarship debates it, and two of
+  the *Poésies diverses* are less certain; the site says so. 61/61
+  readable in fresh Persian beside the Old French, including the
+  snows of yesteryear, the Grosse Margot ballade, the ballade of the
+  hanged and all seven jargon ballades, whose sense is not certain.
+  The other Stockholm jargon ballades, attributed poems and the lost
+  *Roman du Pet-au-Diable* are named outside the main count. Planet
+  marker at Paris, France
+
+- **Giacomo Leopardi complete**: complete catalogue on a stated basis
+  of 142 entries — the 41 *Canti* in Ranieri's 1845 order, the 8
+  cantos of the *Paralipomeni della Batracomiomachia*, the 16
+  original poems of 1816-1826, the 65 childhood and earliest poems
+  of the Donati transcription with all 40 epigrams separate, and 12
+  scattered poems and fragments. 142/142 readable in fresh Persian
+  beside the Italian, from "All'Italia", "L'infinito" and "A Silvia"
+  through "La ginestra" to the plan "Ad Arimane" and "I nuovi
+  credenti". The *Operette morali*, *Zibaldone*, letters,
+  translations of others, prose, theatre and prose plans are named
+  outside the main count. Planet marker at Recanati, Italy
+
+- **Stéphane Mallarmé complete**: complete catalogue on a stated
+  basis of 74 entries — the 49 poems of Deman's *Poésies* (Brussels,
+  1899) in the book's own order, the 15 additions of the 1913
+  complete edition, *Un coup de dés jamais n'abolira le hasard* as
+  one entry, and 9 early and uncollected poems with open texts.
+  74/74 readable in fresh Persian beside the French, including *Un
+  coup de dés* whole (its 198 visual lines and eleven two-page
+  openings, scaled layout and stated limits) to the fan of Méry
+  Laurent. Prose and *Divagations*, *Igitur*, translations of Poe
+  and others, the 482 *Vers de circonstance* and letters are named
+  outside the main count. Planet marker at Paris, France
+
+- **Novalis complete**: complete catalogue on a stated basis of 98
+  entries — the 6 *Hymnen an die Nacht* in the *Athenäum* 1800 form,
+  the 15 *Geistliche Lieder*, the 20 poems and songs of *Heinrich
+  von Ofterdingen* and Tieck's report, and the 57 various and
+  scattered poems of the open Projekt Gutenberg *Gedichte*
+  transcription. 98/98 readable in fresh Persian beside the German,
+  with "Astralis" and the "Lied der Toten", to the ballad "Ich weiss
+  nicht was". *Blüthenstaub*, the fragments, prose and the novels'
+  prose, *Die Christenheit oder Europa*, prose tales, letters,
+  diaries and the manuscript youth remainder are named outside the
+  main count. Planet marker at Oberwiederstedt, Germany
+
+- **Sappho complete**: complete catalogue on a stated basis of
+  218 entries — every poem-fragment entry of the standard Voigt /
+  Lobel-Page list, fragments 1-168C with sub-fragments as listed,
+  the Brothers Poem (2014) and the pre/post-58 pieces, arranged as
+  the one complete poem, the 31 longer fragments that keep connected
+  text, and the 186 short fragments and scraps (98 quoted by ancient
+  authors in Voigt order, then 88 papyrus and parchment scraps).
+  215/218 readable in fresh Persian beside the Aeolic Greek, so
+  Sappho is complete on that stated basis with 3 lacuna-only scraps:
+  the Ode to Aphrodite whole; all 31 longer fragments, including the
+  Brothers Poem and the Cologne Tithonus; all 98 short fragments
+  quoted by ancient authors; and 85 of the 88 papyrus and parchment
+  scraps readable, letters and lacunae honest. Three tiny scraps are
+  lacuna-only and NOT counted readable: 24b (P. Oxy. 2166, 5 lines,
+  entry 142) and 103Aa / 103Ab (P. Cair. Mediol. 7, 9 and 4 Alcaic
+  lines, entries 213-214). Their Greek letters were hunted again and
+  harder — Bibliotheca Augustana, Eulogikon, Cox, Wharton, the
+  standard list, the open Archive.org scan of Oxyrhynchus Papyri
+  vol. XXI (its Greek is garbled in the machine OCR) and papyri.info
+  (unavailable) — and are in no open transcription available, so the
+  Sappho and site readable counts were each cut by three to stay
+  honest, the entries stay in the catalogue with the precise reason
+  beside each, and no letters were invented. Editors' supplements
+  stay in brackets in both languages, lacunae are dots, and nothing
+  is reconstructed by us. The ancient commentary numbered 90, the
+  24 single-word glosses 169-192, testimonia, uncertain
+  Sappho-or-Alcaeus pieces, the three spurious Anthology epigrams
+  and the lost nine books are named outside the main count. Planet
+  marker at Mytilene, Lesbos
+
+- **John Donne complete**: complete poetry catalogue on a stated
+  basis of 202 entries — the main canon of Grierson's 1912 contents
+  (catalogue facts, not his apparatus) with his Appendix A: *Songs
+  and Sonets* 55, Epigrams 19, Elegies 20 and *Sapho to Philænis*,
+  Epithalamions 4, Satyres 5 and the two Coryat poems, verse
+  Letters 34, the Anniversaries 5, Epicedes and Obsequies 7,
+  Epitaphs 2 and *The Progresse of the Soule*, Divine Poems 41
+  (*La Corona* 7, Holy Sonnets 19, through *The Litanie*, the
+  Lamentations of Jeremiah and the last hymns), and 6 Latin poems
+  and translations. 202/202 readable, in fresh Persian beside the
+  English or Latin, line for line and stanza for stanza: *Songs and
+  Sonets* whole, all 19 Epigrams, all 20 Elegies and *Sapho to
+  Philænis*, all 4 Epithalamions, all 5 Satyres and the two Coryat
+  poems, all 34 verse Letters (the unfinished France letter with
+  its "Desunt cætera"), both Anniversaries whole (474 and 528
+  lines) with their accompanying poems, all 7 Epicedes and
+  Obsequies, both Epitaphs and *The Progresse of the Soule* in all
+  52 stanzas, all 41 Divine Poems — *La Corona*, all 19 Holy
+  Sonnets including "Death be not proud" and "Batter my heart",
+  "The Crosse", "Goodfriday, 1613", *The Litanie* in all 28
+  sections, the Lamentations of Jeremiah in all five chapters and
+  the last hymns through "To Christ" — and the 6 Latin poems and
+  translations, translated directly from the Latin where the text
+  is Latin, to the Gazaeus version; the disputed attributions of
+  "The Token" and "<Selfe Love>" are flagged, and the historical
+  harshness is kept as it stands. The Songs' English is from the
+  open Wikisource transcription of E. K. Chambers's *Poems of John
+  Donne* (London, 1896), three missing there from the open Oxford
+  Book of English Verse transcription on Wikisource, modernised
+  spelling; entries 56 on are from the open Project Gutenberg
+  transcription of the 1912 volume 1 (eBook 48688), old spelling,
+  sidenotes and apparatus excluded, and each poem's note names its
+  own source. Only the poems were taken, no prefaces, notes or
+  editorial apparatus. Sermons, prose and letters, the prose
+  letters with the Harrington obsequies and the Hamilton hymn and
+  the prose epistle of the *Progresse*, front matter and elegies
+  by others, and the doubtful and attributed poems of the old
+  editions and manuscripts (Roe, "Soules joy", "Stay, O sweet",
+  Psalm 137 and the rest, labelled doubtful) are named outside
+  the main count. Planet marker at London, England
+
+- **Alfonsina Storni catalogue finished, with named gaps**: complete poetry catalogue on a
+  stated basis of 412 entries — the seven verse books in first-edition
+  order, *La inquietud del rosal* (1916) 59, *El dulce daño* (1918)
+  59, *Irremediablemente...* (1919) 63 including the three-line
+  dedication to Hildo, *Languidez* (1920) 55, *Ocre* (1925) 56,
+  *Mundo de siete pozos* 60 (the first edition's colophon is January
+  1935; catalogues often say 1934), and *Mascarilla y trébol* (1938)
+  52 antisonnets — plus 8 late uncollected and posthumous poems as
+  reliably sourced, from "Poemita marino" and "A Horacio Quiroga"
+  through the three sea poems to "Voy a dormir", printed in
+  *La Nación* after her death. The first six books' order and titles
+  are from the first editions' own indexes in the open Spanish
+  Wikisource transcriptions, page by page against the scans;
+  *Mascarilla y trébol* has no open first-edition scan yet, so its
+  order is from a library table of contents of an edition containing
+  the book whole and the poem-by-poem table of a 2024 study, which
+  agree, and the site says so. 373/412 readable, in fresh Persian
+  beside the Spanish, line for line and stanza for stanza:
+  *La inquietud del rosal* whole, including "La loba", "La muerte
+  de la loba" and "Amor..." in all three sections, *El dulce daño*
+  whole, including "Tú me quieres blanca", "Cuadrados y ángulos"
+  and "Oveja descarriada", *Irremediablemente...* whole, including
+  "Peso ancestral", "Hombre pequeñito...", "Veinte siglos",
+  "Frente al mar" and "Bien pudiera ser...", *Languidez* whole,
+  from "El león" and "La caricia perdida" through "El canal",
+  "La que comprende...", "Siglo XX", "Buenos Aires", "Letanías de
+  la tierra muerta" and "La copa" in all three sections (the
+  11-line "El ensayo" ends with a colon in the first edition and
+  nothing is invented), *Ocre* whole, from "Humildad" and
+  "Palabras a mi madre" through "Rueda" in its three sonnets,
+  "Palabras a Delmira Agustini", "Dejad dormir a Cristo",
+  "Epitafio para mi tumba" and "Palabras de la virgen moderna"
+  to "Naturaleza mía", and *Mundo de siete pozos* whole, from
+  the title poem and "Retrato de García Lorca" through the sea
+  motifs ("Yo en el fondo del mar", "Faro en la noche"), the
+  city motifs ("Vaticinio", "Calle", "La hora 19", "Soledad")
+  and the sonnets to all three "Razones y paisajes de amor".
+  No open first-edition scan or whole-book open transcription of
+  *Mascarilla y trébol* was found (no Wikisource or Internet
+  Archive copy; the Argentine free education library was not
+  reachable from here; the commercial *Poesías completas* ebook
+  is neither complete nor open), so the 18 antisonnets whose
+  full texts were found in open official editions and open
+  transcriptions are readable — "A Eros", "Río de la Plata en
+  arena pálido", "Danzón porteño", "Las euménidas bonaerenses",
+  "Sugestión de una cuna vacía", "Tiempo de esterilidad",
+  "Autorretrato barroco", "La sirena", "Gran cuadro", "Alguna
+  mujer", "Planos en un crepúsculo", "Aeroplano en un espejo",
+  "Nido en una estatua", "El sueño", "Alegoría de la primavera",
+  "Mar de pantalla I", "Dibujos animados II" and "A Madona
+  poesía" — each from its own named source (the Biblioteca del
+  Congreso de la Nación *Poemas*, the Argentine Foreign
+  Ministry's 2010 *Antología de la poesía argentina del siglo
+  XX*, the Centro Virtual Cervantes anthology, open university
+  scholarship, and open magazine/corpus transcriptions), with
+  variants flagged ("mística"/"mítica" flor, "Planos en/de",
+  "cofre"/"cifra"); the other 34 antisonnets are catalogue-only
+  with the reason beside each title. Of the late poems, "A
+  Horacio Quiroga", "Perro y mar" and "Voy a dormir" are
+  readable from the official BCN edition; "Poemita marino",
+  "Sapo y mar", "Cabeza y mar", "Rosa en las piedras" and
+  "Romancillo cantable", attested in the library table of
+  contents of the "Poemas premonitorios", had no open full text
+  and are catalogue-only. Storni is therefore not called
+  complete: 373 readable, 39 named gaps, nothing invented.
+  Poems whose pages are missing from the Wikisource
+  transcriptions (13 in *El dulce daño*, 5 in
+  *Irremediablemente...*, most of *Languidez* — only
+  "El silencio" and "Mi hermana" are transcribed there page by
+  page — and 33 of the 56 *Ocre* poems) were read directly
+  from the open first-edition scans, and each poem's note says
+  which source it came from. *Mundo de siete pozos* is fully
+  transcribed on Wikisource; doubtful words were checked
+  against the first-edition scan, which restored lines the
+  transcription drops (in "De mi ciudad a tu ciudad" and
+  "Afinamiento") and keeps printed oddities such as "corabón"
+  in "Soledad" and the book's own heading/index title
+  differences ("Tormentas y hombres", "Una vez en el mar"),
+  all flagged in the poems' notes. The damaged middle
+  letters of "partir" in "Ir y venir..." are read from the scan
+  and flagged in that poem's note. Clear transcription slips are corrected
+  and flagged in each poem's note, first-edition spelling kept.
+  Only the poems were taken, no prefaces or modern editorial
+  apparatus. *Poemas de amor* (1926, 67 numbered prose poems),
+  Lastra's prologue and the prose "Terminando" and "Breve
+  explicación", the 1920 selected-and-unpublished volume and the
+  1938 *Antología poética*, theatre, journalism, essays and
+  letters, and magazine poems gathered only in the modern *Obras*
+  with no open verified list are named outside the main count.
+  Planet marker at Buenos Aires, Argentina
+
+- **Samuel Taylor Coleridge complete**: complete poetry catalogue
+  on a stated basis of 385 entries — Ernest Hartley Coleridge's
+  *Complete Poetical Works* (Oxford, 1912), the chronological main
+  poems of volume I in seven sections (school and Christ's Hospital
+  1787-1791, 31; Cambridge, Wales and Pantisocracy 1792-1794, 56;
+  *Poems on Various Subjects* and after 1795-1796, 34; the *Lyrical
+  Ballads* years 1797-1798, 28; Germany and the Lakes 1799-1802, 50;
+  1803-1817, 44; late poems 1820-1833, 43) plus all 80 Epigrams and
+  19 Jeux d'esprit of volume II. The lifetime books are not
+  duplicated: *Poems on Various Subjects* (1796), the second and
+  third editions (1797, 1803), *Lyrical Ballads* and the 1798
+  pamphlet, *Christabel / Kubla Khan / The Pains of Sleep* (1816)
+  and *Sibylline Leaves* (1817) stand poem by poem in composition
+  order, with scattered, manuscript and posthumous poems in their
+  years. "The Second Birth", identified by the editor as
+  Cartwright's, is outside the count; the Akenside elegy's doubtful
+  origin, the Coleridge-or-Wordsworth seat inscription and Sara
+  Coleridge's "Silver Thimble" are labelled in their titles. 385/385
+  readable, complete on that stated basis, in fresh Persian beside the English, line for line and
+  stanza for stanza: all 31 school and Christ's Hospital poems; all
+  56 Cambridge, Wales and Pantisocracy entries; all 34 entries of
+  1795-1796, including "The Eolian Harp", "Religious Musings" and
+  "The Destiny of Nations" whole; all 28 entries of the *Lyrical
+  Ballads* years, including "The Rime of the Ancient Mariner" whole
+  in seven parts with its printed marginal gloss in place between
+  the stanzas (the Burnet epigraph and Argument named in the note,
+  not counted as poem lines), "Christabel" whole in both parts and
+  conclusions, "Frost at Midnight", "France: An Ode", "Fears in
+  Solitude", "The Nightingale", "The Three Graves" with its
+  manuscript marks and unfinished lines as printed, the prose
+  Canto II of "The Wanderings of Cain" with its specimen stanza,
+  and "Kubla Khan" whole; all 50 Germany and Lakes entries, from
+  the hexameters, Ottfried, Stolberg, Schiller, Lessing and "The
+  Devil's Thoughts" through "Love", the Talleyrand epistle, "A
+  Stranger Minstrel", "Dejection: An Ode" whole, "The Picture",
+  the Chamouni hymn and the day-dreams; all 44 entries of
+  1803-1817, including "The Pains of Sleep", "The Blossoming of the
+  Solitary Date-tree" with its unfinished opening stanzas as
+  printed, "The Rash Conjurer" with its epilogue and signature,
+  "To William Wordsworth" whole, "A Tombless Epitaph", the dramatic
+  fragment "The Night-scene" with its stage direction, "Limbo",
+  "Ne Plus Ultra", "The Knight's Tomb", "Israel's Lament" and
+  "Fancy in Nubibus"; and all 43 late poems, including "The Tears
+  of a Grateful People" with dirge and hymn, "Youth and Age", "The
+  Delinquent Travellers" whole, "Work without Hope", the
+  "Sancti Dominici Pallium" dialogue, "A Character", "Constancy
+  to an Ideal Object", "The Improvisatore" whole with its prose
+  dialogue and the Beaumont and Fletcher lines in place,
+  "Alice du Clos" whole, "The Garden of Boccaccio" whole, "Love,
+  Hope, and Patience in Education", "Love's Apparition and
+  Evanishment" and the "Epitaph". The four Latin lines of
+  "[Ave, atque Vale!]", the six printed Latin lines of Bowles's
+  inscription, the Virgin's Latin cradle-hymn and the two Latin
+  lines of the "Epitaphium Testamentarium" are translated directly
+  from the Latin, and the three Dante lines in "Reason" directly
+  from the Italian. All 80 Epigrams of volume II are readable, from "An Apology for
+  Spencers" and "Job's Luck" through all three versions of the
+  epitaph on a bad man (including the Hazlitt version) and the
+  twenty-one "Original Epigrams" of 1802 to "To my Candle", the
+  epitaph on himself and the "Epitaph of the Present Year on the
+  Monument of Thomas Fuller"; the German and Latin originals quoted
+  in the editor's notes (Lessing, Wernicke, Logau, Buchanan) were
+  not copied, and the uncertain attribution of "On Pitt and Fox",
+  which the editor says may have been Coleridge's, is flagged in its
+  own note. And all 19 Jeux d'esprit are readable, from "My
+  Godmother's Beard" and the Thomas Poole lines and invitation
+  through the ale songs, the Fichte burlesque, "The Bridge Street
+  Committee" and all three parts of "Association of Ideas" to
+  "Cholera Cured Before-hand" whole, "To Baby Bates" and "To a
+  Child"; the Latin lines and the Greek distich of "Comparative
+  Brevity of Greek and English" are translated directly from the
+  Latin and Greek, printed prose headnotes are named in the notes
+  and not counted as poem lines, and the historical harshness and
+  dialect are kept as printed. English from the open Project
+  Gutenberg transcription of the 1912 edition, the poems only, no
+  preface, notes or editorial apparatus; printed prose headnotes and
+  epigraphs are named in the poems' notes and not counted as poem
+  lines. Plays and the Schiller dramatic translations, *Biographia
+  Literaria*, prose, letters and notebooks, notebook and other
+  fragments, metrical experiments, appendix drafts and early
+  versions, the *Allegoric Vision* and prose versions, adaptations
+  and other poets' poems, originals of translations, and post-1912
+  manuscript discoveries are named outside the main count. Planet
+  marker at Ottery St Mary, England
+
+- **Mikhail Lermontov complete**: complete poetry catalogue on a
+  stated basis of the 486 numbered entries of *Polnoe sobranie
+  stikhotvoreniy* in 2 volumes (Leningrad, 1989) — lyrics by year
+  1828-1841, the three verse dramas (*The Spaniards*, *Masquerade*,
+  *Arbenin*) and volume I appendix, all 27 narrative poems including
+  *The Demon*, *Mtsyri* and the *Song of the Merchant Kalashnikov*,
+  *Mongo*, the French poems, collective and attributed/doubtful
+  entries labelled in their titles; juvenile and unfinished poems in
+  their places. All 486 are readable, so Lermontov is complete on that stated
+  486-entry basis: all of 1828 and 1829, from
+  the unfinished "Autumn" through the *Portraits*, epigrams, Schiller
+  translations and "Prayer"; all of 1830, from "Alone amid the noise of
+  people" and the "Night" poems, "The Forget-me-not", "Napoleon",
+  "Fragment", "The Prophecy", "The Boulevard", "The Beggar" and the
+  plague and Paris poems to "Novgorod", "The Warrior's Grave", "Black
+  Eyes" and the closing "To ***" ("When your friend with prophetic
+  sorrow..."); all 48 poems of 1830 or 1831, from "The Star", "Venice",
+  the satire "The Feast of Asmodeus" (its French line translated in the
+  Persian and kept as printed in the Russian), "On a Picture by
+  Rembrandt", "Waves and People", "The Field of Borodino", "My House",
+  the long "Death" ("Caressed by flowering dreams..."), "The Sun of
+  Autumn", "Fame", the "Russian Song", "From André Chénier" and the
+  second "My Demon" to "The Cross on the Rock" (its French dedication
+  to Mlle Sushkova kept) and the ballad "The Guest"; all 74 poems of
+  1831, from "1831, January" and the 32-section "11 June 1831" whole,
+  the two poems from the prose drama *A Strange Man*, "The Testament",
+  "Desire" ("Why am I not a bird, not a steppe raven..."), "St Helena",
+  "The Ataman", "Confession", "The Vision" (its printed divider
+  between the two dreams kept), "The Cup of Life", "Liberty", "28
+  September", "Heaven and the Stars", "The Angel", the "Stanzas to
+  D ***", "The terrible fate of father and son...", "From Patkul",
+  "The Portrait", "Fragment" ("Three nights I spent without sleep...")
+  and the Tatar ballad to all 17 New Year madrigals and epigrams in
+  the 1989 edition's own order (the site catalogue was corrected to
+  that order; the December 1831 date is printed at the cycle's end,
+  and the Vera/faith pun is noted) and "Take back that tender
+  glance..."; and the first 17 poems of 1832, from "I love the chains
+  of the blue mountains...", "The Sun" and "The Farewell" ("Do not
+  leave, young Lezgian...") through "I will not humble myself before
+  you...", the two Ivanova album poems and the prose poem "Blue
+  mountains of the Caucasus, I greet you!.." whole, paragraph for
+  paragraph, its bracketed third paragraph kept in brackets, to the
+  "Romance" of the split rock, "To the Charmer" and "You are young.
+  The colour of your curls..."; and the rest of 1832-1836 or 1837
+  whole (entries 281-328, 924 printed lines including the section
+  numbers and Byron epigraph), from "Had we never loved so kindly",
+  the "Epitaph", "No, I am not Byron, I am another...", "Desire",
+  "The Two Giants", "The Boat" (the site catalogue corrected to the
+  printed Челнок) and "The Sail" through "The Reed", "The Rusalka",
+  the Sara ballad (the historical Russian term kept as printed in the
+  Russian, rendered without a fresh slur in Persian), "The Hussar",
+  the "Junker Prayer", the five-section "Again, people's orators..."
+  with its printed numbers and dots, "The Dying Gladiator" with its
+  Byron epigraph, and the two Byron poems to "My future is in
+  fog..."; and entry 329, the five-act verse tragedy *The Spaniards*
+  (1830), whole in its own batch: the 20-line dedication, the persons,
+  all ten scenes with the singer's ballad in Act II and the Hebrew
+  melody in Act III, every speaker heading and stage direction, to
+  the last line where the manuscript breaks off and the printed date
+  "End of summer - autumn 1830" (3,891 non-blank lines in each of the
+  Persian and the Russian, line for line, split verse lines kept as
+  printed; the historical Russian term for Jews kept as printed in
+  the Russian and rendered without a fresh slur in Persian, nothing
+  invented to finish the broken-off text); and entry 330, the
+  four-act verse drama *Masquerade* (the third redaction, 1835-1836,
+  as the 1989 edition prints it, vol. I pp. 402-514), whole in its
+  own batch: the persons, all ten scenes with every entrance, speaker
+  heading and stage direction, from the card game, the masquerade and
+  the lost bracelet through Nina's song and the poisoned ice cream to
+  the Prince's last lines and the printed "End" (3,537 non-blank lines
+  in each of the Persian and the Russian, line for line, split verse
+  lines kept as printed; the French of the dialogue kept as printed
+  in the Russian and translated in the Persian); entry 331, the
+  five-act verse drama *Arbenin* (the 1836 redaction of *Masquerade*
+  rebuilt for the censorship: the first act largely the same, the
+  masquerade a plain ball, Olenka the companion added, the Baroness
+  and the Unknown gone, Nina guilty and punished by shame and
+  parting, not death), whole in its own batch: the persons, all five
+  acts with every scene, speaker heading and stage direction, from
+  the card game, the ball and the snatched bracelet through Olenka's
+  confession and the feigned poison to the unfought duel and
+  Arbenin's last "Never!.." (2,014 non-blank lines in each of the
+  Persian and the Russian, line for line, split verse lines and the
+  edition's angle brackets kept as printed; lines word-for-word
+  identical with this site's *Masquerade* keep this site's own Persian
+  for them so the two redactions read against each other, every new
+  or changed line translated afresh; the French of the dialogue kept
+  as printed in the Russian and translated in the Persian; Russian
+  from the FEB electronic publication of the Academy *Sochineniya*
+  in 6 volumes, vol. V, Dramas, 1956, pp. 532-601, since this drama's
+  text is not open in FEB's 1989 vol. I, and the poem's note says so);
+  and entry 332, the record of the folk song of the Tatar captivity
+  (1830 or 1831, 30 lines, 1989 vol. I p. 579); and entries 333-402
+  (2,230 non-blank lines in each of the Persian and the Russian, line
+  for line with the same stanza breaks): the rest of the volume I
+  appendix — all four prose translations from Byron in the 1989
+  edition's own order ("Darkness", *The Giaour*, "Napoleon's
+  Farewell", *Beppo*; the site catalogue was corrected to that
+  order), the prose translation from J. T. Hermes and the sketch for
+  the opening of the opera *The Gypsies*, so that book is complete —
+  and the first 64 poems of 1837-1841, from "The Death of the Poet"
+  with its epigraph and "Borodino" whole, both "Prayer" poems, "The
+  Branch of Palestine", "The Prisoner", "The Dagger", the Cossack
+  lullaby, "The Poet", "Meditation", the two songs from *A Hero of
+  Our Time*, "Do Not Trust Yourself" with its Barbier epigraph,
+  "Three Palms" and "The Gifts of the Terek" through the verse
+  dialogue "Journalist, Reader and Writer" whole with its epigraph
+  and stage direction, "The Aerial Ship", "The Clouds", entry 394
+  with all three printed forms (394, 394a, 394b) under the one entry,
+  and the long verse letter "Valerik" whole to "The Testament" and
+  the mysterious cold half-mask; and entries 403-436 (2,585
+  non-blank lines in each of the Persian and the Russian, line for
+  line with the same printed stanza breaks): the rest of the lyrics,
+  so that book and all the lyrics are complete — "Farewell, unwashed
+  Russia...", "Justification", "The Motherland", "The Dead Man's
+  Love", the pine and the palm, "The Last Housewarming" on Napoleon's
+  ashes, the macaronic album poem to Uglitskaya (its French and
+  German translated in the Persian and kept as printed in the
+  Russian), the Rostopchina poem, "The Compact", "The Cliff", "The
+  Dispute" of Kazbek and Shat, "The Dream" in the valley of Dagestan,
+  the unfinished Kapgar and Akhmet Ibrahim fragments with their
+  printed dots, the Heine poem with its German epigraph, "Tamara",
+  "The Rendezvous", "The Leaf", "I go out alone upon the road...",
+  "The Sea Princess", "The Prophet", "No, it is not you I love so
+  ardently..." and the five poems of unknown years that close the
+  book (the Byron/Mazepa fragment, the crusader, the bracketed
+  "When, inaccessible to hope...", Tiberius and Virginia unfinished,
+  "Do not weep, do not weep, my child...") — and the first seven
+  narrative poems whole: *The Circassians* (all eleven sections),
+  *The Prisoner of the Caucasus* (both parts, all 35 sections, the
+  Conz epigraph and the song, the printed 1828 kept), *The Corsair*
+  (all three parts, the La Harpe epigraph), *The Criminal* (the
+  historical Russian term for Jews kept as printed in the Russian
+  and rendered without a fresh slur in Persian), *Oleg* unfinished,
+  *Two Brothers* and *Two Captives* with its *Othello* epigraph.
+  And entries 437-442 whole (2,593 non-blank lines in each of the
+  Persian and the Russian, line for line with the same printed
+  stanza breaks): *Giulio* with its introduction, printed dots and
+  the lost manuscript leaf as printed, *The Last Son of Liberty*
+  with the Shenshin dedication, the Byron epigraph, Ingelot's song
+  and the closing English quotation translated in the Persian,
+  *Kally* in all six sections with its *Bride of Abydos* epigraph
+  (Lermontov's own note that kally is Circassian for murderer),
+  *Azrail* with its prose dialogue and stage directions, *The Angel
+  of Death* and *The Confession* in all seven sections. And entries
+  443-444 whole (2,535 non-blank lines in each of the Persian and the
+  Russian, line for line with the same printed stanza breaks): *The
+  Sailor. A Fragment* (118 lines, its English *Corsair* epigraph
+  translated in the Persian and kept as printed in the Russian) and
+  *Izmail-Bey* whole in all three parts (2,417 lines, the introduction,
+  the Byron and Walter Scott epigraphs, Zara, the Circassian song, the
+  night meeting with the Russian officer, Selim's song, the battle,
+  the recognition of Zara and the brother's shot and the white cross).
+  And entries 445-448 whole (2,838 non-blank lines in each of the
+  Persian and the Russian, line for line with the same printed stanza
+  breaks): *Litvinka. A Tale* in all twenty-four sections (549 lines),
+  *The Aul of Bastundzhi* with the dedication to the Caucasus and both
+  chapters (723 lines, the edition's angle brackets kept in the closing
+  sections), *Hadji Abrek* (465 lines) and *Boyar Orsha* in all three
+  chapters (1,101 lines, the English Byron epigraphs translated in the
+  Persian and kept as printed in the Russian, the printed dots kept).
+  And entries 449-451 whole (2,413 non-blank lines in each of the
+  Persian and the Russian, line for line with the same printed stanza
+  breaks): *Sashka. A Moral Poem* in all 149 stanzas of chapter I
+  (1,793 lines, the marquis's French translated in the Persian and
+  kept as printed in the Russian, the historical Russian term for
+  Jews kept as printed in the Russian and rendered without a fresh
+  slur in Persian), the unfinished *Beginning of a Poem* in all nine
+  stanzas (101 lines, the printed dots kept; the start of another
+  poem, not the continuation of *Sashka* it was misprinted as in
+  1882) and the *Song of Tsar Ivan Vasilyevich, the Young Oprichnik
+  and the Bold Merchant Kalashnikov* in all three parts with the
+  gusli-players' refrains and printed dividers (519 lines). And
+  entries 452-455 whole (2,944 non-blank lines in each of the Persian
+  and the Russian, line for line with the same printed stanza breaks):
+  *The Tambov Treasurer's Wife* with the epigraph, the dedication and
+  all 53 stanzas (812 lines, the printed censorship dots kept as
+  printed and nothing invented to fill them), *The Fugitive. A
+  Mountain Legend* with the old song (157 lines), *The Demon. An
+  Eastern Tale* whole in both parts with the dialogue of Tamara and
+  the Demon and the printed dividers (1,196 lines) and *Mtsyri* whole
+  in all 26 sections with the epigraph and printed divider (779
+  lines). And entries 456-486 whole (848 non-blank lines in each of
+  the Persian and the original, line for line with the same printed
+  stanza breaks), so the narrative poems, the appendices and
+  Lermontov himself are complete: *A Tale for Children* in all 27
+  stanzas with the printed closing dots and date, to where the text
+  breaks off and nothing invented to finish it (326 lines); the
+  appendix poem *Mongo* with its printed dots, nothing invented to
+  fill them (277 lines); all four French poems, from "Non, si j'en
+  crois mon espérance..." and the album poem to A. M. Vereshchagina
+  through *L'attente* to "Quand je te vois sourire..."; the two
+  collective poems labelled as such, the *Yugelsky Baron* ballad
+  with V. N. Annenkova and the evening boating poem with V. A.
+  Sollogub, neither author's share separated in the text; and all
+  23 attributed entries labelled attributed, their attribution not
+  certain — the five early attributed poems with their printed dots,
+  all 16 impromptus of 1841 (the Caucasian Monaco, Lev Pushkin at
+  cards, Glebov, Martysh, Prince Ksandr, Vasilchikov with his name
+  broken across two printed lines, Merlini, the friends and enemies,
+  the club of poisonous snakes, Emilie and Nadine), "Nadezhda
+  Petrovna..." with its French last line translated in the Persian,
+  and *Le blessé*, whose Russian is unknown and which survives only
+  in Alexandre Dumas père's French (printed 1859), so the Persian is
+  direct from Dumas's French and no lost Russian was invented.
+  Russian and French for entries 456-486 from the 1989 edition
+  vol. 2, pp. 489-518, each poem's note naming its own document
+  (the open Russian Wikisource transcriptions collated with the FEB
+  electronic publication for *A Tale for Children* and *Mongo*; the
+  FEB electronic publication itself for the French, collective and
+  attributed entries), the poems only, no editorial apparatus or
+  footnote translations. Russian for entries
+  452-455 from the open Russian Wikisource transcriptions named in
+  each poem's note (the 1989 edition vol. 2 for *The Tambov
+  Treasurer's Wife* and *The Demon*; the 1955-1957 *Works* vol. 4
+  for *The Fugitive*; the open lib.ru transcription for *Mtsyri*),
+  and for entries 449-451 from the open
+  Russian Wikisource transcriptions of the 1989 edition vol. 2 named
+  in each poem's note, and for entries 445-448 from the open
+  Russian Wikisource transcriptions named in each poem's note (the
+  1954-1957 *Works* vol. 3 for *Litvinka*; the 1979-1981 *Works* vol. 2
+  for *Bastundzhi* and *Hadji Abrek*; the open lib.ru transcription for
+  *Boyar Orsha*), and for entries 443-444 likewise from the open
+  Russian Wikisource transcriptions named in each poem's note (the
+  1954-1957 *Works* vol. 3 for *The Sailor*; the 1979-1981 *Works*
+  vol. 2 for *Izmail-Bey*), and for entries 437-442 likewise (the 1989
+  edition for *Giulio*, *The Last Son of Liberty* and *Azrail*; the
+  1979-1981 *Works* for *Kally*, *The Angel of Death* and *The
+  Confession*), the poems only, no editorial apparatus. Russian for
+  entries 141-330, 332 and 333-436 from the FEB electronic
+  publication of the 1989
+  edition, each poem's note naming its own document, the poems only,
+  no editorial apparatus, printed line numbers and footnote marks
+  removed; earlier entries also used the open Russian Wikisource
+  transcription. Prose and *A Hero of Our Time*, the prose dramas,
+  letters, other redactions and the six redactions of *The Demon* are
+  named outside the main count. Planet marker at Moscow, Russia
+
+- **Fyodor Tyutchev complete**: complete poetry catalogue on a
+  stated basis of the 402 numbered entries of *Polnoe sobranie
+  stikhotvoreniy* (Leningrad, Sovetskiy pisatel, 1987, ed.
+  A. A. Nikolaev) in the Russian Virtual Library electronic
+  publication — the chronological main text 1-351 in period books
+  (1816-1829, 1828-1830, early 1830s-1836, 1837-1849, 1850-1852,
+  1853-1859, 1860-1866, 1866-1873), Tyutchev's translations of
+  Horace, Lamartine, Schiller, Heine, Byron, Goethe, Uhland,
+  Shakespeare, Zedlitz, Racine, Manzoni and others labelled in
+  their titles, then the appendices: the childhood poem, 9 jokes
+  and telegrams, 15 last-illness poems, the collective "Svyatye
+  gory", 8 attributed poems (uncertain, and said so) and all 17
+  French poems, each labelled. 402/402 readable in fresh Persian
+  beside the Russian and French, line for line and stanza for stanza,
+  entries 1-402 whole, the chronological main text and appendices
+  complete: the Moscow and university odes with "Uraniya" whole,
+  the Pushkin "Liberty" reply, Lamartine, Schiller's "Song of Joy",
+  the Heine songs, "14 December 1825", "A Gleam", "Spring
+  Thunderstorm", "Napoleon's Tomb" (its two censored lines kept as
+  printed dots), "Vision", "Oleg's Shield", "Insomnia", "Dreams",
+  "The Last Cataclysm", "Madness", the Goethe songs and the
+  "Hegira", the Shakespeare pieces, Zedlitz's "Byron" in all 14
+  numbered stanzas, Racine's *Phaedra* monologue, Manzoni's "Fifth
+  of May" and Heine's *Travel Pictures* chapter, then "Cicero",
+  "Spring Waters", "Silentium!", "Dream at Sea", Hugo's *Hernani*
+  monologue, "Autumn Evening", "Leaves", "The Alps", "Mala aria"
+  and all five *Faust* fragments, completing the 1828-1830 book;
+  the early-1830s-to-1836 book whole, from the two moon poems,
+  "Night Wind" and "My soul, an Elysium of shades" through
+  "Problème", the Warsaw poem with its historical speech kept as
+  printed, Béranger and Heine, "Winter is not angry for nothing",
+  "The Fountain" and "Nature is not what you think"; and entries
+  the 1837-1849 book whole, from "29 January 1837" and "Italian
+  Villa" (its printed dotted line kept) through "The Swan", "Day
+  and Night", "To Hanka", the Mickiewicz epistle, "Columbus", "The
+  Sea and the Cliff", "Russian Geography", "To a Russian Woman",
+  "Human Tears" and "Dawn"; the 1850-1852 book whole, from "Poetry",
+  the three "Napoleon" entries, "Venice" and the holy night through
+  "Two Voices", Schiller's "Pominki" whole, the Denisyeva cycle
+  with "O, how murderously we love", "Our Age", Goethe's Mignon
+  song, the sea wave, "In Memory of Zhukovsky" and the winter
+  enchantress; the 1853-1859 book whole, from "Last Love" and
+  "Neman" through "These poor villages", "O my prophetic soul",
+  the Michelangelo quatrain, "There is in early autumn", "She sat
+  on the floor", "Calm", both "On the way back" poems and
+  "December Morning"; the 1860-1866 book whole, from
+  "Memento", the Vyazemsky jubilee ode and the two Fet poems
+  through "The terrible dream", "All day she lay in oblivion", "O,
+  this South, o, this Nice!", "Encyclica", "How good you are, o
+  night sea", the thinking reed, "Russia cannot be understood with
+  the mind" and the Karamzin jubilee; and the 1866-1873 book whole,
+  from "In Rome", "Smoke", both "To the Slavs" poems, "Fires",
+  "Nature is a sphinx", "Hus at the Stake" and "I met you" through
+  "The Black Sea", "The Vatican Anniversary" (its printed dotted
+  line kept) to the last main-text poem, "The punishing god took
+  everything from me", historical speech kept as printed; and the appendices whole, entries
+  352-402: the childhood poem "Lyubeznomu papenke!", the 9 jokes and
+  telegrams (356-357 under one printed heading, each its own numbered
+  entry), the 15 last-illness poems from "Napoleon III" and the British
+  leopard through "Italian Spring", "17 April 1818", "Insomnia (A
+  Nocturnal Moment)" and "There are fateful days", the collective
+  "Svyatye gory", all 8 attributed poems (uncertain, and said so, the
+  printed dots of "What songs, my dear" kept), and all 17 French poems
+  translated directly from Tyutchev's French, from the two travellers
+  and "Un rêve" and "Lamartine" and the stars through the Michelangelo
+  quatrain to "Ah, quelle méprise". Tyutchev is complete on the stated
+  402-entry basis. Printed-page
+  breaks in the electronic text are not counted as stanza breaks
+  where the stanza plainly continues, and each such note says so. Russian and French from the RVB
+  electronic publication of the 1987 edition, each poem's note
+  naming its own page, the poems and catalogue facts only, no
+  editorial apparatus, printed line numbers, footnote marks and
+  stress marks removed. Prose and the political articles, letters,
+  other redactions and variants, other people's Russian
+  translations of the French poems, and the 2002-2004 six-volume
+  re-collation against the autographs and its archival finds are
+  named outside the main count. Planet marker at Ovstug, Russia
+
+- **Guillaume Apollinaire in progress**: complete poetry catalogue on
+  a stated openly verifiable basis of 308 entries — *Le Bestiaire ou
+  Cortège d'Orphée* all 30 poems of 1911, *Alcools* 50 entries (the nine
+  *Rhénanes* separately, *À la Santé* one poem in six numbered parts),
+  *Vitam impendere amori* 6, *Calligrammes* all 84 poems in its six
+  sections (visual poems honestly noted: a linear transcription is not
+  the visual page, and each completed layout is described in its note), the
+  poetry section of *Il y a* (1925) all 41 entries in the book's own
+  contents order (the HathiTrust scan is US-access only and no complete
+  open transcription was found, so its poems are not filled from
+  invented or partial texts; Marie Laurencin's two
+  Louise Lalanne poems labelled), *Poèmes à Lou* all 76 numbered poems
+  ([XLIII] bracketed, no separate open text), and *Poèmes à Madeleine*
+  all 21. 265 are readable in fresh Persian translated directly
+  from the French, line for line and stanza for stanza: *Le Bestiaire*
+  whole from the Project Gutenberg transcription, *Alcools* whole and
+  *Vitam impendere amori* whole from the French Wikisource 1920
+  transcriptions, and *Calligrammes* from the French Wikisource and the
+  1918 scan, checked against Project Gutenberg #55569, whole in all six
+  sections, through "La victoire" and "La jolie rousse" (the cicadas,
+  cotton-in-the-ears rain columns and the image-only "Éventails des
+  saveurs" read strand by strand from the 1918 scan pages). The books' unpunctuated
+  lines, dedications, names and historical speech are kept; calligram
+  reading texts are linear transcriptions, not the visual pages, and each
+  note describes the layout and that limit honestly (postcard collage,
+  rain strands, dove and fountain, handwritten and rotated pages
+  included). Catalogue entry 109 was corrected from "Vieille" to the 1918
+  book's "Veille"; entry 105 keeps the contents title "Fumée" with the
+  poem page's plural heading "FUMÉES" noted. A second hunt for an open
+  *Il y a* (Gallica, Archive.org, French Wikisource, 16 December 2026)
+  again found no complete open text — the HathiTrust scan is US-access
+  only, the Archive.org copy is access-restricted, Gallica was
+  unreachable, and Wikisource has none of the book's poems — so all 41
+  entries 171-211 are now marked catalogue-only on the site with that
+  precise reason beside each, rather than filled from partial or
+  unverified copies. Work continued with *Poèmes à Lou*: 58 poems,
+  entries 212-271 (I through LX, "Oriande"), readable in fresh Persian
+  directly from the French of the open Wikisource transcription of the
+  Pléiade *Œuvres poétiques* extracts (1959), line for line and stanza
+  for stanza, French beside, each with a sourced translator's note; the
+  visual letter-poems (the countess dedication, the 9 February 1915
+  calligramme, "Ma sensibilité") keep the transcription's fragments and
+  slashes and are noted as linear transcriptions, not the visual pages.
+  [XLIII] (entry 254, no separate open text) and [Le servant de Dakar]
+  (entry 268, image-only calligramme in the open transcription; "Les
+  soupirs du servant de Dakar" is readable as *Calligrammes* entry 126)
+  are catalogue-only with their reasons. The catalogue was then finished
+  to its end: entries 272-308, the rest of *Poèmes à Lou* (LXI through
+  LXXVI, "Roses guerrières", 74 of its 76 poems readable; the three
+  bracketed entries near the end keep the open transcription's
+  *Calligrammes* texts, pp. 120 and 122, with their reading variants
+  against *Calligrammes* entries 136, 138 and 139 noted) and all 21
+  *Poèmes à Madeleine* through "Paris", secret poems included, in fresh
+  Persian directly from the French of the same open Wikisource Pléiade
+  (1959) transcriptions, line for line and stanza for stanza, French
+  beside, each with a sourced translator's note; the star calligramme
+  closing "Le ciel est d'un bleu profond" and the three handwritten
+  calligrammes of "Le troisième poème secret" are image-only in the open
+  transcription and are noted as such, with no guessed readings. No
+  untranslated entry with an open text remains, but with 43
+  catalogue-only entries (the 41 of *Il y a*, [XLIII] and [Le servant de
+  Dakar]) Apollinaire is not called complete and stays in progress, like
+  Bécquer. *Le Guetteur
+  mélancolique* and *Poèmes retrouvés* and the Pléiade marraine,
+  epistolary and unpublished sections, whose exact poem-by-poem contents
+  were not openly accessible, are named outside the stated count with
+  their sections rather than given invented numbers, as are the four
+  discarded Bestiaire poems and Apollinaire's notes, *Onirocritique* and
+  the prose of *Il y a*, prose fiction, theatre including *Les Mamelles
+  de Tirésias*, art criticism, letters, erotic prose and later finds.
+  Planet marker at Paris, France
+
+- **Paul Valéry in progress**: complete poetry catalogue on a stated
+  basis of 102 entries — *Album de vers anciens* all 21 entries of 1920
+  including the closing prose "L'Amateur de poèmes", *La Jeune Parque*
+  as one long poem, *Charmes* all 21 poems, *Pièces diverses de toute
+  époque* 16 (the 9 of Valéry's own *Poésies* plus 7 from the expanded
+  collected contents), *Douze poèmes* all 12, *Poèmes publiés à part*
+  all 28, and the three verse works for music *Amphion*, *Sémiramis*
+  and *Cantate du Narcisse*, one entry each. 79 entries are readable in
+  fresh Persian beside the French, line for line and stanza for stanza:
+  the *Album*, *La Jeune Parque* and *Charmes* whole; 14 of the 16
+  *Pièces diverses*, through "Le Sonnet d'Irène" with its archaic
+  spelling and 1644 heading; all *Douze poèmes*, keeping the 11-line
+  "Fragment" and 13-line "Silence" as found; the 7 uncollected poems
+  whose complete open French texts were found ("Pessimisme d'une
+  heure", "Solitude", "Rêve", "La Suave Agonie", "Luxurieuse au bain",
+  "Le Jeune Prêtre" and "Ensemble"); and *Amphion*, *Sémiramis* and
+  *Cantate du Narcisse* whole, including stage directions. Sources are
+  named in each translator's note: French Wikisource, the open
+  *Poésies* scan on Archive.org with accents checked, the French text
+  of the open Kokotov bilingual edition (Persian made directly from
+  the French, not the Russian), an open *Mélange* excerpt, the
+  proofread *La Conque* of 1891-1892, and open transcriptions. 23
+  entries remain catalogue-only with a reason beside each — "À cet
+  éventail", "Petites choses" and 21 uncollected poems — because no
+  complete open French text was found, so Valéry is not marked
+  complete. *Corona et Coronilla*
+  (2008, more than 150 late love poems to Jean Voilier by the
+  publisher's count) and the occasional verse, whose exact
+  poem-by-poem contents were not openly accessible, are named outside
+  the stated count rather than given invented numbers, as are prose
+  poems, *Monsieur Teste*, the dialogues, the *Cahiers*, criticism,
+  letters and the Virgil translation. Planet marker at Sète, France
+
+- **Paul Verlaine in progress**: complete poetry catalogue on a stated
+  basis of 637 entries, the eighteen poetry books of the Vanier/Messein
+  *Œuvres complètes*, vols I–III (1902/1905/1901), in volume order and
+  the edition's own table-of-contents entries — *Poèmes saturniens* 40,
+  *Fêtes galantes* 22, *La Bonne Chanson* 21, *Romances sans paroles* 21,
+  *Sagesse* 48, *Jadis et naguère* 43, *Amour* 40, *Bonheur* 33,
+  *Parallèlement* 45, *Chansons pour elle* 25, *Liturgies intimes* 25,
+  *Odes en son honneur* 19, *Élégies* 12, *Dans les limbes* 17,
+  *Dédicaces* 109 (multi-part dedications one entry), *Épigrammes* 30,
+  *Chair* 16, *Invectives* 71. Vol. I from the proofread 1902 text on
+  French Wikisource; vols II–III tables from the open Archive.org scans,
+  garbled OCR titles checked against the poems' own headings and a
+  second scan. 277/637 readable, with 3 further entries catalogue-only: *Poèmes saturniens* whole (with the
+  Saturn epigraph poem, Verlaine's own note on "Marco" and the 150-line
+  "La Mort de Philippe II"), *Fêtes galantes* whole, *La Bonne Chanson*
+  whole, *Romances sans paroles* whole (the nine *Ariettes oubliées* with
+  the Favart, Rimbaud, Pétrus Borel and Cyrano epigraphs, *Paysages
+  belges*, "Birds in the night" and the *Aquarelles*, printed places and
+  dates kept), *Sagesse* whole (all 48, "Mon Dieu m'a dit" all nine
+  sections with its Saint Augustin note, the Dante note, "Le son du cor
+  s'afflige vers les bois" to "C'est la fête du blé"), *Jadis et naguère*
+  whole (all 43, "Art poétique", the ten-scene verse comedy *Les Uns et
+  les Autres* entire with its cast and stage directions, "Le Soldat
+  laboureur", "Les Loups", "Les Vaincus" all four parts, "Langueur", and
+  the five long *Naguère* poems from "Crimen amoris" to "Amoureuse du
+  diable"), *Amour* whole (all 40, from "Prière du matin" and
+  "Parsifal" and "Saint Graal" and the sonnets to friends — the
+  catalogue name corrected to Emmanuel Chabrier from the Vanier table
+  and text — through "Paysages" and the 25-section "Lucien Létinois"
+  cycle entire to "Batignolles" and "À Georges Verlaine", dedications
+  and printed dates kept), *Bonheur* whole (all 33 numbered poems,
+  from the horror of pardoning and the hospital poem and the priests
+  and chastity through "Mon ami", prayer, the love of country and the
+  cathedral to "Voix de Gabriel"; the Vanier table's incipits differ
+  from the printed text in VII and XXIV, and each note says so), and
+  9 of the first 12 entries of *Parallèlement* ("Dédicace", "Allégorie",
+  three readable *Amies* sonnets and the first four *Filles*); the
+  three *Amies* sonnets eroticising teenagers or a child (entries 272,
+  274 and 275) stay catalogue-only, their text and translation not
+  republished here. Next entry is 281, "Filles — V. À Mademoiselle ***".
+  Fresh Persian direct from the French, line
+  for line, French beside it, rhyme and metre not faked. The verse of
+  *Œuvres posthumes* (exact poem-by-poem contents not yet established
+  from the open scan), *Femmes*/*Hombres*, *Bibliosonnets*, occasional
+  verse, prose, *Les Poètes maudits* and letters are named outside the
+  stated count. Planet marker at Metz, France
+
+- **12,408 readable poems**
+- **6 poets in progress** (Verlaine, Valéry, Apollinaire, Storni, Bécquer and
+  Vallejo); 7 starter poets; Neruda catalogue-only (copyright);
+  82 poets planned
 - Day/night mode and browser-local favorites (no login yet)
 
 Translations are literary but faithful to the public-domain originals —
@@ -34,30 +992,10 @@ assets/
   app.css           styles
   app.js            application code
   data-poems-*.js   poem catalogue (metadata for all readable poems)
-  globe-land.js     land data for the planet Earth view
-  texts-01.js …     poem texts, lazy-loaded in chunks as you read
+  texts-*.js        lazy-loaded poem texts (Persian, original, note)
+  globe-land.js     Natural Earth land for the planet tab
   *.jpg             poet portraits
 ```
 
-Plain static HTML/CSS/JavaScript. No build step, no dependencies,
-no server, no database. Fonts load from Google Fonts.
-
-## Deploy on Vercel
-
-1. Push this folder to a GitHub repository.
-2. In Vercel, **Add New → Project** and import the repository.
-3. Framework Preset: **Other** (static).
-4. Build Command: leave empty / none.
-5. Output Directory: leave as the repository root (`.`).
-6. Deploy.
-
-No `vercel.json` is needed: Vercel serves `index.html` at the root and
-everything under `assets/` as static files, which is exactly how the
-site loads its lazy text chunks.
-
-## Run locally
-
-```sh
-python3 -m http.server 8000
-# then open http://localhost:8000
-```
+Static only: no server, database or build step. Open `index.html` or
+serve the folder as-is.
