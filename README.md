@@ -9,7 +9,7 @@ scroll-down roadmap / translation / copyright story, and a planet Earth
 ## Current state (16 December 2026)
 
 - **121 poets** in the plan, listed alphabetically
-- **39 poets** on the site in some form
+- **40 poets** on the site in some form
 - **25 poets complete**: Baudelaire, Rimbaud, Cavafy, Rilke, Dickinson,
   Pessoa (1,900/1,910 readable), Yeats, Keats, Shakespeare,
   Pushkin (873/873), Lorca (521 readable poems and texts — complete
@@ -938,7 +938,7 @@ scroll-down roadmap / translation / copyright story, and a planet Earth
   *Chair* 16, *Invectives* 71. Vol. I from the proofread 1902 text on
   French Wikisource; vols II–III tables from the open Archive.org scans,
   garbled OCR titles checked against the poems' own headings and a
-  second scan. 277/637 readable, with 3 further entries catalogue-only: *Poèmes saturniens* whole (with the
+  second scan. 623/637 readable, with 14 entries catalogue-only: *Poèmes saturniens* whole (with the
   Saturn epigraph poem, Verlaine's own note on "Marco" and the 150-line
   "La Mort de Philippe II"), *Fêtes galantes* whole, *La Bonne Chanson*
   whole, *Romances sans paroles* whole (the nine *Ariettes oubliées* with
@@ -961,11 +961,52 @@ scroll-down roadmap / translation / copyright story, and a planet Earth
   and chastity through "Mon ami", prayer, the love of country and the
   cathedral to "Voix de Gabriel"; the Vanier table's incipits differ
   from the printed text in VII and XXIV, and each note says so), and
-  9 of the first 12 entries of *Parallèlement* ("Dédicace", "Allégorie",
-  three readable *Amies* sonnets and the first four *Filles*); the
-  three *Amies* sonnets eroticising teenagers or a child (entries 272,
-  274 and 275) stay catalogue-only, their text and translation not
-  republished here. Next entry is 281, "Filles — V. À Mademoiselle ***".
+  *Parallèlement* done (36 readable; 9 entries eroticising teenagers
+  or youth — 272, 274, 275, 281, 290, 299, 300, 308 and 310 — stay
+  catalogue-only with a precise reason beside each, their text and
+  translation not republished here), *Chansons pour elle* whole (all
+  25), *Liturgies intimes* whole (all 25), *Odes en son honneur* done
+  (18 readable; XV, entry 378, recounting first loves and youth, stays
+  catalogue-only), *Élégies* done (11 readable; III, entry 385,
+  eroticising the lovers of first youth, stays catalogue-only),
+  *Dans les limbes* whole (all 17, the dialogues and printed dates
+  kept), *Dédicaces* done (107 readable of 109: the two opening
+  ballades, the sonnets to Tellier, Coppée, Huysmans, Mallarmé, Moréas,
+  Tailhade, Villiers, Bloy, Cazals, Nouveau, Chabrier, Delahaye and
+  Morice, the quatorzains for all men and all women, the pinson of E***,
+  the two-part panier poem, the Rothenstein anniversary, the
+  Misère/Richesse and Vanier pairs, Manchester and Fountain Court, both
+  Rimbaud sonnets, the phonetic-spelling sonnet, Cladel, the anarchist
+  Lartigues, Dr Chauffart, Aman-Jean's portrait, Bibi-Purée, the three
+  poems to Ph… and the dead little dog, the Müller manager, Léopold II,
+  Montesquiou-Fezensac, Scholl, Dierx and the two closing ballades;
+  XLI–XLII, entries 454–455, to a girl the poem itself says is not yet
+  eighteen, stay catalogue-only; the Vanier heading misnumberings
+  LVXIII and the repeated LXXXV, the printed 1873 date, and the names
+  corrected from the scan — Chauffart, César C., Mlle D. A., L'aimée,
+  the comte de Montesquiou-Fezensac, Mme J*** — are each said in their
+  poem's note), *Épigrammes* whole (all 30, the multi-part I, II, XII,
+  XVI and XXIX entire, the barrel organ, the salons and museums, Mons,
+  the Amsterdam *Night Watch*, Botticelli's Venus, the pipe head for
+  Odillon Redon as printed, and the exemplars of the *Odes
+  funambulesques* and *Fleurs du mal*; the Vanier table's incipits
+  differ from the printed text in V and XVII, and each note says so),
+  *Chair* done (15 readable of 16, through "Vers en assonances",
+  "Vers sans rimes", "La classe" and "Fog!" with Verlaine's own
+  pronunciation footnote to "À Mme Jeanne"; "Assonances galantes",
+  entry 556, whose second part eroticises the woman in the photograph
+  of her earlier youth, stays catalogue-only), and *Invectives* whole
+  (all 71, from the prologue, "Art poétique ad hoc", "Littérature" and
+  "Metz" through the Roman school, the Arras magistrates, publishers,
+  the siege of Paris, prison memories, the Triple Alliance, Wilhelm II,
+  the Romanitas wordplay, police, Schiedam drinking songs, "Rêve",
+  "Réveil" and "La montre brisée" to "Mon apologie"; epigraphs,
+  printed footnotes, dotted lines, apocope, the printed numbering
+  errors in IV, XXXVIII, LXIII and LXVIII, and the catalogue titles
+  corrected from the proofread Vanier table — *en Arras*, *de
+  d'aucuns*, *Mlle E. M.* — are each said in their poem's note). The
+  637-entry catalogue has been traversed to the end, but the 14
+  catalogue-only entries remain, so Verlaine is not marked complete.
   Fresh Persian direct from the French, line
   for line, French beside it, rhyme and metre not faked. The verse of
   *Œuvres posthumes* (exact poem-by-poem contents not yet established
@@ -973,14 +1014,178 @@ scroll-down roadmap / translation / copyright story, and a planet Earth
   verse, prose, *Les Poètes maudits* and letters are named outside the
   stated count. Planet marker at Metz, France
 
-- **12,408 readable poems**
-- **6 poets in progress** (Verlaine, Valéry, Apollinaire, Storni, Bécquer and
+- **Pierre de Ronsard in progress**: complete poetry catalogue on a
+  stated basis of 1,198 entries in 40 books. The love books are the
+  open chronological *Amours* transcription on poesies.net, piece by
+  piece in each book's own numbering — *Les Amours* of 1552-1553 (the
+  opening Voeu and all 221 numbered pieces), the pieces cut in 1553,
+  two pieces of the fifth book of *Odes*, *Le Bocage*, *Les
+  Meslanges*, *Continuation des Amours* (all 70 Marie sonnets),
+  *Nouvelle Continuation* (42), the second *Meslanges*, the pieces
+  added in 1560 with *Le Voiage de Tours*, the love pieces of
+  1563-1569, *Sur la mort de Marie* (16), Eurymedon and Callirée,
+  *La Charite*, the sonnets and madrigals for Astrée, both books of
+  *Sonnets pour Hélène* (60 and 55), *Les Amours diverses* (51, the
+  transcription's repeated XXXII kept as printed), the additions of
+  1584 and the unprinted Hélène sonnets of 1609 — with *Les Derniers
+  Vers* (9) in Vaganay vol. II order. Then the genre volumes of
+  Hugues Vaganay's Garnier *Œuvres complètes* (texte de 1578, 1923)
+  from their French Wikisource tables: the five books of *Odes* and
+  the cut odes and the *Élégies*, eclogues, mascarades and cartels
+  from the proofread tables of vols III and V, and the two books of
+  *Poèmes*, epitaphs and cut pieces and the two books of *Hymnes*,
+  cut hymnes and *Discours des Miseres de ce temps* from vols IV and
+  VI, whose OCR table titles were checked against the tables
+  themselves. Ronsard rearranged and rewrote his poems for thirty
+  years, so these are entries in the stated books, not a claim of
+  unique poems: a piece printed in an early love book and again in a
+  1578 genre volume is named in both its places, and the site says
+  so. 813 entries are readable and the catalogue has been traversed
+  through entry 828 (Odes books I-V whole traversed, ending with the pastoral ode to Marguerite, Phoebus for Charles IX, Thevet and the Antipodes, the Colombelle dialogue, Verdun, the Stars sent to Pibrac in Poland and the closing ode to the Muse; latest batch 1,853 French verse lines traversed, 1,609 readable in 29 entries): *Les Amours* of 1552-1553 whole, the
+  Voeu and Cassandre pieces I-CCXXI, including the 36-line chanson
+  XCIX, the 72-line chanson CXLI and the 54-line Amourette CCXI,
+  "Petite Nymphe folastre"; both pieces cut in 1553 and both pieces
+  of the fifth book of *Odes*, including the 128-line Élégie à
+  M. A. de Muret (Hercules tamed by Iole); *Le Bocage* whole (13,
+  including the 76-line Élégie à Cassandre); *Les Meslanges* whole
+  (10, including the Élégie à Jan Brinon and the 192-line Élégie à
+  Janet, the king's painter, the portrait ordered feature by
+  feature); *Continuation des Amours* whole, all 70 Marie sonnets,
+  from Thiard and Jodelle and Du Bellay in Rome and Marie's name and
+  "Mignongne, levés-vous" to the bouquet sonnet "Je vous envoye un
+  bouquet de ma main" ("Le tems s'en va"), Cassandre's little dog,
+  the nightingale, Tantalus, Medusa, the 15-line sonnet LVI, the
+  three-day Iliad, the turtledove dialogue and the snake among the
+  strawberries; 40 of the 42 entries of *Nouvelle Continuation des
+  Amours*, from the 66-line ox-and-yoke opening and the Élégie of
+  lost liberty through the Angevin girl chanson, "Bon jour mon
+  cueur", the fifteen-year-old flower, the Ode of the child and the
+  bird Love, the pine at Bourgueil, the 84-line chanson of the
+  absent mistress seen in everything and the caged nightingale to
+  the 200-line address *A son livre*, its defence of the lower
+  style and its historical misogyny neither softened nor endorsed;
+  16 of the 19 entries of the second *Meslanges*, the Sinope
+  sonnets from her stated sixteen years and the key of the heart,
+  jealousy, the round bonnet and the broken ring to the chanson to
+  Olivier de Magny and the distaff sent to Bourgueil; all 7 pieces
+  added in 1560, Des Autels, the two-loves chanson, the farewell
+  élégie to Cassandre, Buttet with the 15-line piece and its
+  seven-verse epitaph, the 347-line *Voiage de Tours* whole
+  (Perrot and Thoinet, Francine and Marion, the internal title kept
+  in its line), Grévin and the 120-line Élégie à Marie with the
+  imagined temple of Ronsard and Marion; all 5 love pieces of
+  1563-1564, including the 144-line spring chanson for Mlle de
+  Limeuil; all 5 pieces of 1565; both pieces of 1567-1569, the
+  Élégie à Amadis Jamin with the Sirens' call to Ulysses and the
+  wingless Love chanson; the seventh book of *Poèmes* whole (23),
+  from the return to Cassandre, sweet sleep, the May day and the
+  golden apple through the two-eyed Argus, the bouquet and the
+  11-line *Baiser* and the thief of glances to the 16-line cursed
+  mirror; *Sur la mort de Marie* whole (16), the tomb dream, the
+  174-line stances, the May rose, the Passant and Génie dialogue
+  with its speaker headings, the 121-line "Ma mort, et ma vie"
+  chanson, the 158-line élégie of Marie's temple and games and her
+  epitaph; Eurymedon and Callirée whole (6), Diana with Love's
+  stolen bow and the stag hunt, *Le baing de Callirée*, the poet's
+  134-line élégie to the prince and Callirée against hunting; *La
+  Charite* whole (2), the 188-line Charite at the court dance in
+  Marguerite of Navarre and the 126-line élégie of Love lodging in
+  her eyes and repenting; the sonnets and madrigals for Astrée
+  whole (17), Icarus, Bellerophon, Erigone, Françoise, the hair
+  and laurel, and the 82-line spring élégie for her sister Isabeau;
+  the first book of *Sonnets pour Hélène* whole (60), from the oath
+  on the first day of May, the nepenthe and the 49-line chanson
+  through the ashamed Sun, three years of servitude, the head as
+  school of the arts, the orange and lemon of Hippomenes, the
+  Cyprian doves, Montmartre, the ninth of April, the defence of the
+  body against Plato, the 48-line Elysium chanson (its twelve
+  numbered quatrains, the numerals not counted as verse), Charles's
+  burial, the 16-line madrigal "Si c'est aimer" and the closing
+  mirror; the second book of *Sonnets pour Hélène* whole (55),
+  from the grey-haired lover, the sempervive, the carnival, the
+  ashes on the forehead and the anagram of Elene de Surgeres (kept
+  visible in the French, not faked in Persian) through the pine on
+  the Loir, "Quand vous serez bien vieille", the Meander ballet,
+  the winter soucy, the myrtle-and-laurel crown, the old men of
+  Troy, Helen's fountain and its 88-line stances for three voices,
+  and the farewell in the month of the king's death; 49 of the 51
+  entries of *Les Amours diverses*, from blindfold Love, Hector
+  and the new castle through the cold kiss, the mosquito, the
+  64-line élégie of the Italian journey, the soldiers' sack of
+  his house, the hair, the eggs and the vow to Venus for Cyprus,
+  to the sonnets made amid the religious wars; the 1584 additions
+  and unpublished Hélène sonnets whole (11), from the 74-line
+  élégie to Hélène and the 164-line Villeroy piece (America, the
+  four stars of the other pole, comet, eclipses and plague) and
+  its candle sonnet through all eight unpublished sonnets,
+  including the antisemitic Leon Hebreu sonnet, not softened;
+  *Les Derniers Vers* whole (9), the gout stances, "Je n'ay plus
+  que les os", the winter nights and the poppy, "Il faut laisser
+  maisons et vergers et jardins", "Vous ruisseaux" and the
+  dialogue with the Mondain; *Odes* book I whole (23), from the
+  100-line epistle "Au Roy" and the 400-line peace ode and the
+  816-line Michel de l'Hospital ode through Du Bellay, Bouju,
+  Dorat, Baïf and Martin to Bertran, "Mignonne, allons voir si la
+  rose", the coming of spring, the vow to Phoebus, Paschal and
+  the lyre; and *Odes* book II through ode XIV (13 readable),
+  Henri II, Calliope, the consolation to the queen of Navarre,
+  the avaricious, Cassandre, the Charente prophecy, Macée, the
+  Fontaine Bellerie, the hackney, Maclou, La Hurteloire, the
+  miseries of men and the praises of the Vendômois (batches sized
+  by lines: 1,939 French verse lines in entries 651-660, then
+  1,665 readable lines in 25 entries, 661-686; Vaganay vol. III
+  unproofed machine transcription collated line by line with
+  Vaganay's 1913 *Odes* I of the same 1578 text and Blanchemain
+  where doubtful, obvious readings corrected and flagged in each
+  note) — all in fresh Persian
+  direct from the French, line for line and stanza for stanza,
+  the old spelling kept beside it, rhyme and metre not faked; the
+  line dropped from Cassandre sonnet XXXII in the transcription
+  was restored from Vaganay vol. I and the poem's note says so.
+  From entry 561 the site's new translation protocol (adopted
+  16 December 2026 after research on AI poetry translation into
+  Persian; see below) was applied in full, with a Ronsard style
+  sheet and name authority, per-poem dossier, literal crib,
+  fidelity audit against the original, musicality pass, Persian
+  lint and automated stanza/line/name/number/negation checks, and
+  confidence flags in the notes (the fountain stances' "ceste au",
+  "Gadille", "un autre ombreux", "noz props"); no line split or
+  merge was needed in these batches; entry 646's "mansine" is
+  flagged literal in its note.   Fifteen entries — 355, 356, 371, 372, 379, 615, 623, 679, 712, 715, 739, 759, 783, 805 and 821 — stay catalogue-only with a precise
+  reason beside each: they eroticize a very young beloved, stage
+  a kiss or sexual game against her will, or are explicit sexual
+  satire about a young woman, so their texts and translations are
+  not republished here. The homepage in-progress row, the roadmap
+  detail and the planet marker count for Ronsard are all in place.
+  The catalogue has since been traversed through entry 1,171: 1,136 of 1,198 entries readable, 35 catalogue-only, with the Élégies, Éclogues, Mascarades, both Poèmes books, Épitaphes, the cut or uncollected Poèmes and Hymnes I whole traversed and Hymnes II opened through the Hymn of Summer. The 1,167-1,171 batch added 1,748 readable French verse lines in 5 entries, no catalogue-only. Next is entry 1,172, Hymne de l'Automne à Claude de l'Aubespine; batches
+  stay sized by lines under the protocol. *La Franciade* whole (four books, quatrains, the prophecy
+  of Cassandre and the prefaces), the prose *Abbrégé de l'Art
+  poétique*, prose and letters, Muret's and Belleau's commentaries,
+  friends' and the king's poems, and the attributed erotic
+  *Folastries* are named outside the stated count. Planet marker at
+  Vendôme, France
+
+- **13,890 readable poems**
+- **7 poets in progress** (Ronsard, Verlaine, Valéry, Apollinaire, Storni, Bécquer and
   Vallejo); 7 starter poets; Neruda catalogue-only (copyright);
-  82 poets planned
+  81 poets planned
 - Day/night mode and browser-local favorites (no login yet)
 
 Translations are literary but faithful to the public-domain originals —
-nothing added, nothing removed. Poets still in copyright are catalogued
+nothing added, nothing removed. From December 2026 a stricter
+translation protocol applies (first used for Ronsard entries
+561-630): a per-poet style sheet and name/key-term authority before
+each batch; per poem a dossier (form, speaker, allusions, refrain),
+a literal crib, candidate drafts, a fidelity audit against the
+original (omission/addition/shift), a musicality read-aloud pass,
+Persian lint (ی/ک, ZWNJ, punctuation, banned AI-Persian phrases)
+and automated checks (stanza/line, refrain, names, numbers,
+negation, length outliers), with structured sourced notes and
+confidence flags. Stanza parity is strict and line parity the
+default, with any licensed split/merge flagged in the poem's note;
+no rhyme forcing, no invented imagery, and uncertainty stays
+literal and flagged. The existing corpus is to be audited later
+(automated sweep plus a stratified bilingual sample). Poets still in copyright are catalogued
 with their books rather than published in full; the site's roadmap section
 explains the approach and the copyright limits.
 
