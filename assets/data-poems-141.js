@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "quevedo-656", "coll": "queeuterpe", "ord": 656, "title": "شعر حماسی نادانی‌ها و دیوانگی‌های اورلاندوی عاشق", "titleOrig": "Poema heroico de las necedades y locuras de Orlando el enamorado", "themes": ["کِودو", "ائوترپه"], "ex": "می‌سرایم یاوه‌ها را، دیوانگی‌ها را،\nخشم‌های اورلاندوی عاشق را،\nآنگاه که خرد و عقلش را در تاریکی نهاد", "quevedo": 1, "poet": "کِودو", "poetOrig": "Francisco de Quevedo", "country": "اسپانیا", "years": "۱۵۸۰–۱۶۴۵", "born": 1580, "lang": "اسپانیایی", "ch": 944}]);
