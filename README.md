@@ -6,11 +6,11 @@ Navigation is poet → books → poems inside each book, with a daily poem
 scroll-down roadmap / translation / copyright story, and a planet Earth
 («سیاره») tab with poets placed in their countries.
 
-## Current state (16 December 2026)
+## Current state (17 December 2026)
 
 - **121 poets** in the plan, listed alphabetically
-- **40 poets** on the site in some form
-- **25 poets complete**: Baudelaire, Rimbaud, Cavafy, Rilke, Dickinson,
+- **49 poets** on the site in some form
+- **29 poets complete**: Baudelaire, Rimbaud, Cavafy, Rilke, Dickinson,
   Pessoa (1,900/1,910 readable), Yeats, Keats, Shakespeare,
   Pushkin (873/873), Lorca (521 readable poems and texts — complete
   against the poetry catalogue of the open *Obras completas ilustradas*
@@ -29,7 +29,11 @@ scroll-down roadmap / translation / copyright story, and a planet Earth
   John Donne (202/202, below),
   Samuel Taylor Coleridge (385/385, below),
   Mikhail Lermontov (486/486, below),
-  Fyodor Tyutchev (402/402, below).
+  Fyodor Tyutchev (402/402, below),
+  Petrarch (378/378, below),
+  Antonio Machado (197/197 on the stated basis, below),
+  Friedrich Hölderlin (267/267 on the stated basis, below),
+  Luís de Camões (480/480 on the stated basis, below).
   Huge poets such as Homer are deferred; small-oeuvre poets are being
   completed first
 - **Bécquer in progress, *Rimas* complete**: 92/113 readable — the 76
@@ -1157,18 +1161,599 @@ scroll-down roadmap / translation / copyright story, and a planet Earth
   satire about a young woman, so their texts and translations are
   not republished here. The homepage in-progress row, the roadmap
   detail and the planet marker count for Ronsard are all in place.
-  The catalogue has since been traversed through entry 1,171: 1,136 of 1,198 entries readable, 35 catalogue-only, with the Élégies, Éclogues, Mascarades, both Poèmes books, Épitaphes, the cut or uncollected Poèmes and Hymnes I whole traversed and Hymnes II opened through the Hymn of Summer. The 1,167-1,171 batch added 1,748 readable French verse lines in 5 entries, no catalogue-only. Next is entry 1,172, Hymne de l'Automne à Claude de l'Aubespine; batches
-  stay sized by lines under the protocol. *La Franciade* whole (four books, quatrains, the prophecy
+  The catalogue has since been traversed to the end, entry 1,198: 1,162 of 1,198 entries readable and 36 catalogue-only with a precise reason beside each, so Ronsard is honestly not called complete; the final batches finished the Hymnes, the Discours and the long Responce whole, sized by lines under the protocol. *La Franciade* whole (four books, quatrains, the prophecy
   of Cassandre and the prefaces), the prose *Abbrégé de l'Art
   poétique*, prose and letters, Muret's and Belleau's commentaries,
   friends' and the king's poems, and the attributed erotic
   *Folastries* are named outside the stated count. Planet marker at
   Vendôme, France
 
-- **13,890 readable poems**
-- **7 poets in progress** (Ronsard, Verlaine, Valéry, Apollinaire, Storni, Bécquer and
-  Vallejo); 7 starter poets; Neruda catalogue-only (copyright);
-  81 poets planned
+- **Petrarch complete**: 378/378 readable on the stated basis — the
+  *Canzoniere* (*Rerum vulgarium fragmenta*) all 366 poems in the book's
+  own order, 1-266 in Laura's life and 267-366 after her death, and the
+  *Trionfi* all 12 chapters (Cupidinis I-IV, Pudicitie, Mortis I-II,
+  Fame I-III, Temporis, Eternitatis), from the open Italian Wikisource
+  transcriptions, old spelling kept, in fresh Persian direct from the
+  Italian, line for line and stanza for stanza with no line split or
+  merge, rhyme and the eleven-syllable line not faked, under the site's
+  translation protocol with a Petrarch style sheet; the
+  Laura/laurel/gold/aura wordplay stays literal and flagged in each
+  note, hidden Wikisource template lines and names (including
+  Selvaggia in Cupidinis IV) were restored and the notes say so,
+  unnamed figures stay unnamed, and period religious, political and
+  crusade polemic stays as in the old poems and is not ours. The rime
+  disperse / estravaganti, the Latin verse (*Africa*, *Bucolicum
+  carmen*, *Epistolae metricae*), prose and letters are named outside
+  the stated count, with no invented number. Planet marker at Arezzo,
+  Italy
+
+- **Horace catalogue traversed**: 150/162 readable and 12 catalogue-only
+  with a precise reason beside each, so Horace is honestly not called
+  complete — the *Odes* I-IV, *Epodes*, *Carmen Saeculare*, *Satires*
+  I-II and *Epistles* I-II with the *Ars Poetica*, from the open Perseus
+  Digital Library transcriptions of the ancient Latin, in fresh Persian
+  direct from the Latin, line for line and stanza for stanza with no line
+  split or merge, under the site's translation protocol with a Horace
+  style sheet. Fragments, spuria and interpolations, the Vita and scholia
+  are named outside the stated count. Planet marker at Venosa, Italy
+
+- **Antonio Machado complete**: 197/197 readable on the stated basis —
+  the author-revised Espasa-Calpe *Poesías completas* of 1936 in its
+  continuous numbering I-CLXXVI, grouped as *Soledades, Galerías y otros
+  poemas* 96, *Campos de Castilla* with *Elogios* 56, *Nuevas canciones*
+  14 and *De un cancionero apócrifo* 10, plus 21 stated open-source war
+  and late entries ending with the surviving one-line fragment "Estos
+  días azules y este sol de la infancia". Numbered cycles are one entry
+  each and duplicates are cross-referenced, not recounted ("Moneda que
+  está en la mano" is part II of LVII *Consejos*; "De mar a mar..." is
+  counted once among the war sonnets). All 197 are readable in fresh
+  Persian direct from the Spanish beside the original, line for line and
+  stanza for stanza with no split or merge, refrains verbatim,
+  dedications, internal numerals, star dividers and dates kept, under the
+  site's translation protocol with a Machado style sheet. In the mixed
+  apocryphal entries the verse of the numbered 1936 entry is translated
+  whole and its integral prose framing (Abel Martín's life and philosophy,
+  Juan de Mairena's poetics and metaphysics) is described in the note, not
+  counted as another poem or silently erased; the stanzas quoted from
+  Jorge Manrique and Calderón in CLXVIII are attributed to them. Spanish
+  from the open textos.info transcription and Biblioteca Virtual Miguel
+  de Cervantes' 1936 text, checked against Project Gutenberg's 1917
+  edition for readings only, never for numbering; the war and late poems
+  from open transcriptions and scholarship, with Amelia de Paz's
+  autograph-based readings (*Revista de Literatura* 68/136, 2006) for the
+  ten Domenchina poems and variants flagged in the notes. Early and
+  dispersed poems not retained in the 1936 sequence, variants, prose
+  (*Juan de Mairena*, articles, speeches and war prose), theatre, letters
+  and editors' apparatus are named outside the stated count. Planet
+  marker at Seville, Spain
+
+- **Friedrich Hölderlin complete**: 267/267 readable on the stated
+  basis — the open Zeno.org transcription of the *Gedichte* in its own
+  order and sections, grouped as *Gedichte 1784-1800* 152, *[Oden]* 31,
+  *[Elegien]* 8 (*Elegie* and *Menons Klagen um Diotima* both, as the
+  source prints them), *[Hymnen]* 19 (late hymns with their printed
+  versions and fragments as finished entries, honestly labelled
+  *Fassung/Bruchstücke/Ansätze*), *Nachtgesänge* 9 and *Gedichte
+  1806-1843* 48 (the tower poems). Four same-title links in the source's
+  early list point to one and the same page each and are counted once;
+  duplicates are cross-referenced, not recounted, and no modern critical
+  apparatus is copied. All 267 entries are readable in fresh Persian
+  direct from the German beside the original, line for line and stanza
+  for stanza with no split or merge, under the site's translation
+  protocol with a Hölderlin style sheet: *Gedichte 1784-1800*, the
+  *[Oden]* and the *[Elegien]* whole (through *Brot und Wein* and
+  *Heimkunft*), all nineteen *[Hymnen]* (*Der Rhein* whole,
+  *Friedensfeier* with the poet's prose preface, all three versions of
+  *Der Einzige*, *Patmos* whole with its *Vorstufe*, *Bruchstücke* and
+  *Ansätze*, *Andenken*, *Der Ister*, all three *Mnemosyne* versions),
+  all nine *Nachtgesänge* and all 48 tower poems, Scardanelli
+  signatures and printed dates kept exactly even where impossible;
+  dedications, internal numerals, version labels, fragmentary endings
+  and source stanza shapes are kept and flagged in the notes. Bijan Elahi translated Hölderlin («نیت خیر», Bidgol
+  1394); that book is metadata only in the translators' shelf and was
+  not consulted for wording. *Hyperion* (prose; *Hyperions
+  Schicksalslied* is in the count as the source prints it), *Der Tod des
+  Empedokles* (drama; the ode *Empedokles* is in), essays, letters,
+  translations of others (Pindar, Sophocles, Lucan, Ovid), drafts and
+  late fragments the open transcription does not print as poems, variants
+  and editors' apparatus are named outside the stated count. Planet
+  marker at Lauffen am Neckar, Germany (birthplace, not Nürtingen)
+
+- **Paul Éluard in progress**: 355/356 readable, the open-text catalogue traversed whole with one catalogue-only entry — not the full oeuvre and not complete, on a stated open-source
+  basis. Éluard died 18 November 1952, so his own works are public
+  domain in France (life + 70) since 1 January 2023; his collaborators
+  Breton, Char, Péret and Paulhan and his illustrators are not, so joint
+  texts, Paulhan's note, drawings and photographs are never reproduced.
+  The catalogue is only the main poetry books with a complete open
+  public-domain text or first-edition scan, in order: *Les animaux et
+  leurs hommes* (1920, 22), *Les nécessités de la vie et les
+  conséquences des rêves, précédé d'Exemples* (1921, 87), *Capitale de
+  la douleur* (1926, 106; seven poems already counted in 1921 are
+  cross-referenced, not recounted), *L'Amour, la poésie* (1929, 82, from
+  the open Gallica first-edition scan on Commons, *Défense de savoir*
+  inside it), *Jeux vagues, la poupée* (1939, 14 prose poems), *Poésie
+  et vérité 1942* (17) and *Une leçon de morale* (1949, 28). Entries 1-356 are traversed in fresh Persian direct from the French
+  beside the original, line for line and stanza for stanza in verse and
+  paragraph for paragraph in prose poems, with no split or merge, under
+  the site's translation protocol with an Éluard style sheet: the 1920,
+  1921 and *Capitale de la douleur* books whole, *L'Amour, la poésie*
+  whole in its five sections from the Gallica first-edition scan checked
+  against an open transcription, *Jeux vagues, la poupée* with thirteen
+  prose poems readable and XIII catalogue-only with its reason stated
+  (Bellmer's photographs not reproduced), and *Poésie et vérité 1942*
+  whole from *Liberté*, refrain verbatim, to *La dernière nuit*, and
+  *Une leçon de morale* (1949) whole from the poet's preface through
+  *Nusch* and *Lazare* to the two Greece poems; clear transcription
+  slips corrected and flagged. The stated open-text catalogue is
+  traversed whole, but this is not Éluard's full oeuvre and he is not
+  marked complete: 23 collections and plaquettes without
+  a complete open text (*La Vie immédiate*, *La Rose publique*, *Cours
+  naturel*, *Chanson complète*, *Le Livre ouvert*, *Poésie
+  ininterrompue*, *Le Phénix* and the other plaquettes), the still-
+  copyright collaborations with Breton, Char and Péret, prose, letters,
+  translations of others and variants are named outside the count, with
+  no poem counts invented. Planet marker at Saint-Denis, France
+  (birthplace, not Paris)
+
+- **William Blake catalogue traversed, not complete**: 173/176 readable on a stated basis, from
+  open public-domain texts (the Wikisource 1868 reprint of *Poetical
+  Sketches*, Project Gutenberg 1934 for the *Songs*, and the open
+  Wikisource transcriptions, Keynes-based for the Notebook; no modern
+  editor's apparatus copied). The catalogue: *Poetical Sketches* whole
+  (26, the drama and prose pieces included), *Songs of Innocence* (19)
+  and *Songs of Experience* (28, *A Divine Image* and the Experience
+  *Cradle Song* in only some copies and so stated), *The Book of Thel*,
+  *Tiriel*, *The French Revolution*, *The Marriage of Heaven and Hell*,
+  *Visions of the Daughters of Albion*, *America*, *Europe*, *The Song
+  of Los*, *The Book of Urizen*, *The Book of Ahania* and *The Book of
+  Los* one whole entry each, *Vala, or The Four Zoas* by Nights (9, the
+  two Night VII versions in one stated entry), *Milton* by books (2),
+  *Jerusalem* as *To the Public* and the four chapters (5), the Notebook
+  poems that are not *Songs* drafts (42 + 8; drafts cross-referenced,
+  never recounted), the Pickering Manuscript (10) and miscellaneous
+  (16: the *Island in the Moon* songs, *The Gates of Paradise*, *The
+  Everlasting Gospel*, poems from letters, *To the Queen*, and the
+  c.1808-1811 and Reynolds epigrams, each group one stated entry).
+  Entries 1-77, 80-152 and 154-176 are readable, with 78-79 and 153 catalogue-only as stated below, in fresh Persian direct from the English
+  beside the original, line for line and stanza for stanza in verse and
+  paragraph for paragraph in prose, with no split or merge, under the
+  site's translation protocol with a Blake style sheet: *Poetical
+  Sketches* whole (1,358 lines/paragraphs, *King Edward the Third*
+  entire, the reprint editor's Tennyson notes not reproduced, clear
+  transcription slips corrected and flagged), *Songs of Innocence*
+  whole, *Songs of Experience* whole (516 lines, *The Tiger* in
+  Gutenberg's spelling, the two songs in only some copies so stated),
+  *The Book of Thel* whole with its motto (the Sampson 1913 Wikisource
+  transcription, its repeated line at the head of part III kept),
+  *Tiriel* whole, *The French Revolution* Book the First whole with
+  its Advertisement (the surviving first book of the announced seven,
+  not a seventh book as the catalogue first said in error, now
+  corrected on the site; clear transcription slips flagged) and
+  *The Marriage of Heaven and Hell* whole from the Wikisource copy D
+  transcription, Proverbs and *A Song of Liberty* included, prose
+  paragraph for paragraph. Entries 46-77 are 1,539 English
+  lines/paragraphs. Entries 78-84 traverse 1,817 English lines:
+  *Visions of the Daughters of Albion* (230) and *America* (238) are
+  catalogue-only with their precise stated reasons (sexual assault
+  and passages sexualising infancy, childhood and girls in *Visions*;
+  the fourteen-year-old Orc in coercive sexual assault in *America*'s
+  Preludium), their texts not reproduced; *Europe* whole (267, the
+  five-windows introduction in only two surviving copies so stated),
+  *The Song of Los* whole (120), *The Book of Urizen* whole (537, plate
+  markers removed, Blake's spelling kept), *The Book of Ahania* whole
+  (244) and *The Book of Los* whole (181), 1,349 readable lines, clear
+  transcription slips flagged in each note. A stale home-page Blake
+  blurb that named only *Poetical Sketches* and *Songs of Innocence*
+  was corrected that batch and every Blake blurb re-verified. Entries
+  85-89 are *Vala, or The Four Zoas*, Nights the First to the Fifth
+  whole (523, 427, 208, 301 and 242 lines; 1,701 readable lines),
+  from the open Wikisource transcription of the manuscript with
+  editors' notes, page markers and line numbers removed and Blake's
+  uneven spelling kept; both title forms, *Rest before Labour*, the
+  Greek Ephesians epigraph (translated) and the John references open
+  Night the First, and clear transcription slips are flagged in each
+  note. No catalogue-only entry this batch: the chaining of the
+  fourteen-year-old Orc in Night the Fifth is mythic violence, stated
+  as the poem has it and neither praised nor softened, not a sexual
+  text. Entries 90-93 finish *Vala, or The Four Zoas* whole: Nights
+  the Sixth to the Ninth (326, 794, 230 and 857 lines; 2,207 readable
+  lines), the two manuscript versions of Night the Seventh in one
+  stated entry as the open transcription prints them, Night the
+  Eighth's page markers removed, and Night the Ninth, *Being the Last
+  Judgment*, continuous as its transcription blanks every line, with
+  the bracketed manuscript readings kept and clear transcription
+  slips flagged in each note. No catalogue-only entry this batch.
+  Entries 94-95 are *Milton: A Poem* whole (1,198 and 759 English
+  lines/paragraphs; 1,957 readable lines), from the open Wikisource
+  transcription of Russell and Maclagan's *The prophetic books of
+  William Blake, Milton*, editors' notes, plate and page markers and
+  line numbers removed and Blake's uneven spelling kept: the 1804
+  title page, the prose Preface paragraph for paragraph with *And did
+  those feet* and the Numbers epigraph, the Bard's Song, Golgonooza
+  and the Harvest in Book the First; Beulah, Ololon's descent,
+  Milton against Satan and the last trumpets in Book the Second, with
+  the source's Extra Pages (plates 3*, 5*, 8*, 17* and 32*, in only
+  some copies) after Book the Second in the same stated entry, as the
+  transcription prints them. The *Mark well my words* refrain is
+  verbatim where the English is, and bracketed readings and clear
+  transcription slips are flagged in each note. No catalogue-only
+  entry this batch. Entries 96-98 are *Jerusalem: The Emanation of the
+  Giant Albion* through Chapter II whole, plate by plate (44, 1,060
+  and 1,199 English lines/paragraphs; 2,303 readable lines), from
+  the open Wikisource plate transcription, editors' notes, references
+  and line numbers removed, plate headings and Blake's uneven
+  spelling kept: the frontispiece text, the 1804 title page and *To
+  the Public* with the discourse on measure; Chapter I, plates 4-26,
+  the Sleep of Ulro, Los and the Spectre, Golgonooza, the counties
+  and gates, and Albion's last words; and *To the Jews* with Chapter
+  II, plates 27-51 in the transcription's order, the Two Limits,
+  Los's search and Erin's lament, plate 51 being design only in the
+  transcription and its heading kept. Bracketed readings and clear
+  transcription slips are flagged in each note, and period judgements
+  stand as the poem has them. No catalogue-only entry this batch.
+  Entries 99-100 finish *Jerusalem* whole, plate by plate (1,239 and
+  1,112 English lines/paragraphs; 2,351 readable lines), from the
+  open Wikisource plate transcription, editors' notes, references
+  and line numbers removed, plate headings and Blake's uneven
+  spelling kept: *To the Deists* with its side texts and the Grey
+  Monk song and Chapter III, plates 52-76, Golgonooza and Cathedron,
+  the Druid knife, the counties and thirty-two nations, and the
+  twenty-seven heavens, plate 76 being design only in the
+  transcription and its heading kept; and *To the Christians* with
+  the golden string, the Wheel of Religion and *England! awake!* and
+  Chapter IV, plates 77-100, the Covering Cherub, Los and the
+  Spectre, Albion's waking and the fourfold bow, plate 100 design
+  only, illustration captions and two stray line numbers removed.
+  Bracketed readings, deleted-line markers and clear transcription
+  slips are flagged in each note; mythic violence and period
+  judgements stand as the poem has them. No catalogue-only entry
+  this batch. Entries 101-166 traversed (1,124 English
+  lines/paragraphs; 65 readable, 1,020 lines, 1 catalogue-only):
+  the Notebook c.1793 whole, all 42 non-draft poems from *Never
+  pain to tell thy Love* and the golden chapel and *To Nobodaddy*
+  and *Eternity* to the Paris and Klopstock satires and the loose
+  fairy fragment, manuscript deletions and brackets kept where the
+  open Wikisource transcription gives them; the Notebook
+  c.1800-1803 whole, all 8, *My Spectre around me* to *The Birds*;
+  the Pickering Manuscript from the open page-by-page Wikisource
+  transcription, 9 readable (*The Smile*, *The Golden Net*, *The
+  Land of Dreams*, *Mary*, *The Crystal Cabinet*, *The Grey Monk*,
+  *Auguries of Innocence* continuous as the manuscript has it,
+  *Long John Brown & Little Mary Bell*, *William Bond*) and entry
+  153, *The Mental Traveller* (104 lines), catalogue-only for the
+  minor/coercion rule, reason stated on the entry, book and search;
+  and the six songs from *An Island in the Moon*, the prose satire
+  itself outside the count. Clear transcription slips are flagged
+  in each note; period judgements and satire stand as the poems have
+  them. Entries 167-176 finish the catalogue (1,327 English
+  lines/paragraphs, all 10 readable): *For the Sexes: The Gates of
+  Paradise* from the open Sampson 1905 text, since the Wikisource
+  page is marked incomplete and gives only the prologue and *To the
+  Accuser* -- prologue, *The Keys of the Gates*, epilogue and the
+  plate legends Sampson prints, the designs and plates themselves
+  outside this page's count as throughout; *The Everlasting Gospel*
+  every fragment from the open Wikisource manuscript transcription,
+  deletions and brackets kept; the letter poems to Anna Flaxman and
+  the Buttses, *With happiness stretch'd across the hills* with the
+  fourfold vision, *O why was I born with a different face?* and *To
+  the Queen*, Sampson 1905; the Notebook epigrams, verses and
+  fragments, 83 pieces in one stated entry without recounting poems
+  already counted; and the nine Reynolds epigrams in one stated
+  entry. The catalogue is traversed to the end but Blake is honestly
+  not complete: entries 78, 79 and 153 remain catalogue-only for
+  the stated minor/coercion reasons.
+  Letters, annotations, prose, art, plates and their descriptions,
+  cancelled readings and editors' apparatus are named outside the
+  count. Planet marker at London, England (birthplace)
+
+- **Luis de Góngora catalogue traversed whole, not complete**: 406/420 readable on a stated basis —
+  the 420 Chacón-authentic poems (Arabic numbers 1-420) in the open
+  Archive.org scan of the Millé y Giménez *Obras completas* (poems
+  only, no editorial apparatus copied), checked for facts against
+  Foulché-Delbosc's 1921 *Obras poéticas* (the 1628 Chacón manuscript,
+  made with the poet; satirical poems deliberately omitted by Chacón),
+  the open Spanish Wikisource author corpus and Biblioteca Virtual
+  Miguel de Cervantes (Polifemo/Soledades). Sections in this page's
+  order: Sonetos 167, Romances 94 («En un pastoral albergue» =
+  Angélica y Medoro and «La ciudad de Babilonia» = Fábula de Píramo y
+  Tisbe, the two «¡Cuántos silbos, cuántas voces!» distinct),
+  Letrillas y canciones 72, Décimas 64, *Fábula de Polifemo y Galatea*
+  1, *Soledades* 3 (dedicatoria al Duque de Béjar, Primera, Segunda),
+  *Panegírico al Duque de Lerma* 1 (unfinished as it stands),
+  miscellaneous 18; duplicates cross-referenced, never recounted.
+  Honest limit: 420 is the Chacón-authentic basis, not every poem ever
+  attributed to Góngora; the theatre (*Las firmezas de Isabela*,
+  *El doctor Carlino*, the attributed *Comedia venatoria*), the
+  atribuibles and doubtful poems, letters, prose and editors'
+  apparatus are named outside the count. The whole 420-poem
+  catalogue is now traversed: sonnets, romances, letrillas,
+  canciones and décimas (383 readable), the *Fábula de Polifemo y
+  Galatea* (504 lines, 63 octaves), the *Soledades* dedicatoria and
+  both Soledades whole (37 + 1,091 + 979, the larger four-Soledades
+  plan unfinished as it stands), the unfinished *Panegírico al
+  Duque de Lerma* (632 lines, 79 octaves, no ending invented) and
+  all 18 miscellaneous poems — 406 readable, 14 catalogue-only for
+  the stated minor/coercion reasons, each reason on the site, so
+  Góngora is not complete, and Chacón's omitted satirical poems,
+  the theatre and the doubtful poems stay outside the count.
+  Culteranismo syntax untangled only as far as Persian requires
+  and flagged in each note, images kept, clear OCR slips corrected
+  only where certain.
+  Planet marker at Córdoba, Spain (birthplace)
+
+- **Francisco de Quevedo catalogue traversed, not complete**: 828/832 readable on a stated
+  basis — Florencio Janer's open Archive.org *Obras de don Francisco
+  de Quevedo Villegas: poesías* (Biblioteca de Autores Españoles 69,
+  Madrid 1877), which keeps González de Salas's *El Parnaso español*
+  (1648, musas I-VI) and *Las tres musas últimas castellanas* (1670,
+  VII-IX) in order and numbers the poems continuously: Clío 1-27,
+  Polimnia 28-139, Melpómene 140-174, Erato 175-306, Terpsícore
+  307-358, Talía 359-551, Euterpe 552-656, Calíope 657-694, Urania
+  695-751, plus Janer's *Adición a las musas* 756-836 (81; authorship
+  not always secure, flagged poem by poem). Checked against the open
+  Fernández-Guerra/Menéndez y Pelayo tomos II-III and Spanish
+  Wikisource's *Parnaso* and *Tres musas* sonnets; Blecua numbering
+  for facts only, no modern apparatus copied. Honest limits: Janer
+  reproduces old-edition errors, omits e.g. the Italian Richelieu
+  sonnet, and 832 is this stated basis, not every poem now attributed
+  to Quevedo; translations of others (Janer 752-755), theatre,
+  attributed/doubtful beyond the Adición, prose and letters are named
+  outside the count, duplicates cross-referenced. The whole
+  catalogue is traversed: all nine musas and the *Adición*, 828
+  readable and four theatre entremeses catalogue-only, so Quevedo
+  is not complete. Conceptismo wordplay
+  that Persian cannot carry is named in each note.
+  Planet marker at Madrid, Spain (birthplace)
+
+- **Luís de Camões complete on the stated basis**: 480/480 readable on a stated
+  basis — the 470 lyric poems of volumes II-III of José Victorino
+  Barreto Feio and José Gomes Monteiro's *Obras completas de Luis
+  de Camões* (Lisbon, 1843), in the open Portuguese Wikisource scan
+  transcription, genre books in edition order (286 sonetos,
+  17 canções, 12 odes, 12 elegias, 15 éclogas, 4 sextinas,
+  3 oitavas, 117 redondilhas/motes/esparsas/glosas), *Os Lusíadas*
+  (1572) as 10 canto entries, and 4 epístolas as miscellaneous.
+  The posthumous *Rimas* of 1595, the enlarged 1598 printing
+  (105 sonnets), the 1616 second-part accretions, Juromenha
+  (1860-69) and Teófilo Braga (1873-74) were checked for facts
+  only; no modern arrangement, notes or apparatus copied. Honest
+  limits: no autograph lyric collection survives, the corpus grew
+  after Camões's death, some 1843 pieces are disputed, printed
+  also under Diogo Bernardes's name, or Castilian, and 480 is this
+  stated basis, not a modern critical canon. Later doubtful
+  accretions, the three comedies, prose and letters are named
+  outside the count, duplicates cross-referenced. The first
+  286 sonnets, all 17 canções, all 12 odes, all 12 elegias,
+  all fifteen éclogas, all four sextinas, all three oitavas and
+  all 117 redondilhas are readable whole in fresh Persian
+  direct from the Portuguese (and the Castilian lines from the
+  Castilian), old spelling retained beside them: the sextinas with
+  their end-words and envois, the glosas of sonnets 14 and 194 with
+  the sonnet lines returning in the site's own sonnet wording and
+  the period's Babylon judgements kept unsoftened, Santa Ursula
+  whole in seventy stanzas with her prayer refrain verbatim,
+  "Sôbolos rios que vão" with Psalm 137, the palinodia and the
+  penna/pena wordplay named, the letter to a lady with the Camão
+  bird, and "Dama d'estranho primor" with its printed page 29,
+  missing from the Wikisource transcription, taken from the open
+  Archive.org scan of the same 1843 edition, then "Suspeitas" and
+  the Labyrinth, the India dinner with its five dishes, the
+  viceroy's mote, the sitim and the rosary, the "Disparates na
+  India" whole with its Castilian and Latin lines, proverbs and
+  period judgements kept unsoftened, the cacha mote, the Quaresma
+  whipping unsoftened, barefoot in the snow, the hanged hope and
+  the second unindexed sling mote kept inside its catalogue entry,
+  the Castilian motes direct from the Castilian, the green eyes
+  three times separate, "Os bons vi sempre passar", Domingas,
+  Perdigão with the penna/pena wordplay named, Leonor at the
+  fountain, Heitor da Silveira's Goa trovas with only the last
+  stanza Camões's help, the pastoral villancetes, Gracia de Moraes,
+  the meninas wordplay named, the praise and dispraise of a lady,
+  and the five and a half chickens, then Catharina who promises
+  and lies unsoftened, Leonor barefoot to the fountain separate
+  from the other Leonors, the bloodletting lady, Dona Francisca
+  de Aragão's three glosas with the prose letter whole inside its
+  entry, the fields and the labours, Anna and the portrait in the
+  soul, Boscão's trova and the Castilian glosas direct from the
+  Castilian, the second unindexed "Sem vós" mote kept inside its
+  catalogue entry, the portrait with its printed dotted line and
+  nothing invented for it, the endechas to Barbara the slave
+  unsoftened, the sowing of love, the green-eyed girl, Miraguarda,
+  the marinera, the beirame coif with Joanne and Maria, Helena's
+  eyes, the green fields and gardens, the real of love and the
+  Tronco, the Castilian fortune with the second unindexed "Vida
+  de minha alma" mote inside its entry, the shepherdess of the
+  Serra da Estrella, and the closing endechas whole, then
+  Cantos I-II of *Os Lusíadas* whole from the open Portuguese
+  Wikisource text in updated spelling, 106 and 113 ottava-rima
+  stanzas line for line without invented rhyme: the arms and
+  the barons, the Tágides and the young king, the council of
+  the gods with Bacchus, Venus and Mars, Mozambique and the
+  Arabic parley and the arms unsoftened, the ambush and the
+  false pilot, Quíloa and Mombaça and the covered poison, then
+  the false altar where the false god adores the true, Venus
+  and the Nereids holding back the capitaina, the ants and the
+  Lycian frogs, Gama's prayer, Venus in the sixth heaven and
+  Jupiter's prophecy of Ormuz, Dio, Goa, Cananor, Calecut,
+  Cochim and the Golden Chersonese, Mercury in dreams, the cut
+  cables, Melinde and the embassy and the fireworks, the kings'
+  meeting at sea, and the request for the story with the Giants
+  and Herostratus; the period's imperial and religious
+  judgements kept unsoftened and certain transcription slips
+  corrected and named in the notes, then Cantos III-IV whole,
+  143 and 104 ottava-rima stanzas line for line: Calliope and
+  Gama's story at Melinde, the geography of Europe to the
+  Lusitanian kingdom where the land ends and the sea begins,
+  Henrique and Teresa and Afonso, Egas Moniz barefoot with his
+  sons and wife, Ourique and the five Moorish kings and the
+  five blue shields and thirty dinheiros, Lisbon and Giraldo
+  and Badajoz and the mother's curse, Sancho and the
+  Miralmomini, Silves and Dinis and Coimbra and the Muses of
+  Helicon, Maria and Tarifa, Inês whole with the Mondego and
+  the children and Polyxena and the fountain of loves, Pedro
+  and Fernando and Lianor, then Joane and the child of Évora,
+  Nuno Alvares with his hand on the sword and Cornelius at
+  Canusium, Aljubarrota and the fallen Castilian banner, Ceuta
+  and the captive Fernando and Alcácer and Tangier and Arzila,
+  Joane II's messengers from Naples and Rhodes and Memphis
+  and Ethiopia to the Persian strait and the Indus, Manuel's
+  dream of the Ganges and the Indus, the key of the enterprise
+  to Gama with Paulo and Nicolau Coelho, the ships at Ulisseia
+  and the mothers and wives on the beach, and the old man of
+  Restelo whole with the glory of commanding and Prometheus;
+  the period's judgements kept unsoftened and certain
+  transcription slips corrected and named in the notes; then Cantos V-VI whole, 100 and 99
+  ottava-rima stanzas line for line: the 1497 sailing with
+  "Boa viagem", the Nemean beast and the sixth age, Madeira
+  and the Azenegues and the Sanagá and the Cabo Verde, the
+  Hespérides and Santiago and the Mandinga and the Dórcadas,
+  the Congo and the Zaire and the new star of the new
+  hemisphere and the Ursas in Neptune's waters, the holy
+  light and the waterspout that sucks the ocean like a leech
+  and gives the salt back, "Terra! Terra!" and the astrolabe
+  and the black stranger and the red cap, Fernão Veloso and
+  the ambush and the wounded leg, Adamastor whole with the
+  Colossus of Rhodes and the prophecy of shipwrecks and
+  Quíloa and Mombaça and the wretched lovers, the Tormentory
+  cape and Encélado and Tétis and Dóris and the rock beside a
+  rock, the gentler people and the women on oxen and Títiro's
+  Camenas, the great current and Noto, Sofala and the Bons
+  Sinais and Fernão Martins and Tobias's guide, the disease
+  of the gums whole, Moçambique and Mombaça to Melinde,
+  Eneias and Ulisses and Circe and the Loto and the naked
+  pure truth, Achilles and Alexandro and Melcíades and
+  Temístocles and the Mantuan lyre and Fúlvia and Glafira and
+  Cícero and Homer at the bedhead and no Virgílios or Homeros
+  and the Tágides, then the king of Melinde's feasts and the
+  true pilot, Baco burning and blaspheming and Lisbon a new
+  Rome, Neptune's wet kingdom with silver sand and crystal
+  towers and Caos and the four elements and Prometeu and the
+  Giants and Tifeu and Etna and Minerva's olive, Tritão with
+  the lobster shell and Oceano and Nereu and Proteu and
+  Salácia and Anfitrite and the Delfim and Panopeia and Cila,
+  the council of the sea gods whole with the Mínias and
+  Bóreas and Aquilo and Baco's tears and Eolo's winds, the
+  night watch and Leonardo and Veloso and the Twelve of
+  England whole with Erínis and the ladies and the Duque de
+  Alencastro and the lots and the loyal city and the Douro,
+  Magriço alone by land through Lião and Castela and Navarra
+  and the Perineu to Flandres, the eleven in Londres and the
+  foaming horses and Magriço's entry and the palm of victory
+  and the condessa de Flandres and Torcato and Corvino and
+  Alemanha, the master's whistle and the storm whole with the
+  torn sail and the pump and the tower of Babel and Paulo and
+  Coelho and the Alcióneas and the great flood, Gama's prayer
+  with Israel and the Eritrean waters and Paulo and the second
+  peopler and Cila and Caríbdis and the Acroceráunios, Vénus
+  and the Nymphs with rose garlands and Oritia and Bóreas and
+  Galateia and Noto, the Ganges and Calecu and the knees on
+  the ground, and immortal honours not in gilded beds and
+  Moscóvia sables but with the forcible arm and corrupt food
+  and the whistling shot and the honourable callus; the
+  period's judgements and words kept unsoftened and certain
+  transcription slips corrected and named in the notes; then Cantos VII-VIII whole, 87 and 99
+  ottava-rima stanzas line for line: the land of riches between
+  the Indic currents and the Ganges and the address to the
+  generation of Luso, the Alemães and the hard Inglês and the
+  Galo and Itália and Cadmo's teeth and Aleto and Pactolo and
+  Hermo and the artillery against Bizâncio, Gregos and Traces
+  and Arménios and Georgianos and the small Lusitana house and
+  the fourth new part, the fishermen and Calecu and the geography
+  of India with the Indo and the Gange and the Emódio and the
+  Quersoneso and Ceilão, Delis and Patanes and Decanis and Bengala
+  and Cambaia and Poro and Narsinga and the Gate and the Samorim,
+  the messenger and Monçaide of Berberia and the poor house and
+  Ródope and Eurídice, Saramá Perimal whole with Cochim and
+  Cananor and Chalé and the ilha da Pimenta and Coulão and
+  Cranganor, Naires and Poleás and Samária and the Brâmenes and
+  the common women and from China to the Nilo, the Catual and the
+  portable bed and the tower of Babel, the temple with Júpiter
+  Amon and Jano and Briareu and Anúbis Menfítico, the gardens and
+  the gates with Baco and Nisa and Semele and the Assyrian queen
+  and the horse and the banners of Grécia and Alexandro and the
+  magos' prophecy, the Samori on his bed and the green leaf and
+  Gama's embassy and the king's answer, Monçaide at dawn and the
+  Tejo and Guadiana and Anibais with no Marcelo, the fleet and
+  the purple banners and Noé's liquor and the trumpet and the
+  white old man with the branch, then the invocation of the
+  Ninfas do Tejo e do Mondego whole with Canace and the sword and
+  the pen and poverty and the Rei Judaico and the laurel crowns
+  and the poet's oath to sing no ambitious man or flatterer but
+  those who risked life for God and King, then the banners whole
+  with Luso and Baco's tirso and Ulisses and Palas and Lisboa,
+  Viriato and Sertório and the Cerva and Henrique and the first
+  Afonso and Egas Moniz with the rope at his neck and the Caudine
+  Cônsul, Dom Fuas Roupinho and the German martyrs and Teotónio
+  and Santarém and Mem Moniz and Giraldo Sem-pavor with the two
+  heads, Martim Lopes and Dom Mateus and the Reis de Córdova e
+  Sevilha and Dom Paio Correia and Tavira and Silves and the three
+  adventurers and Gonçalo Ribeiro, Dom Nuno Alvares and "inda não
+  era tempo" and Pompílio and the Portuguese Cipião, Pêro
+  Rodrigues and Gil Fernandes and Rui Pereira and seventeen
+  against four hundred and three hundred against a thousand
+  Romanos, Pedro and Henrique and Ceita and the condes and the
+  painters without brush and the vicious successors and the
+  privados, the great lamp and the Antípodas and the Arúspices and
+  the victims' entrails, Baco in the Prophet's form in the dream
+  and the rising sun and the roots and the bribes and the pirates
+  without a king and the counsellors, Gama and the certain sign
+  and Manuel and the Samorim's fear and greed and their whole
+  dialogue with the feigned embassy and the presents and the
+  exiles and Hespéria and the Carneiro and the venturoso Rei and
+  Argos and the Hidra and the Lebre and the Ara and the seven
+  flames and the last column and the liquid tin and the naked
+  truth, the contract and the fazenda and the corrupt Catual and
+  the withheld boat and the ships brought near and the polished
+  steel mirror and Coelho and "Não cuidei" and the night's
+  detention and the fazenda for liberty and Álvaro and Diogo, and
+  money whole with Polidoro and Acriso's golden rain and Tarpeia
+  and fortresses and traitors and laws and tyrants and the colour
+  of virtue; the transcription heading before VIII.61 kept out of
+  the reading text, the period's judgements and words kept
+  unsoftened and certain transcription slips corrected and named
+  in the notes; then Cantos IX-X whole, 95 and 156 ottava-rima
+  stanzas: the escape from Calicut and the Mecca ships, Vénus
+  and the Island of Love, Cupido's anger at a world that loves
+  only itself, fame opening hearts before the arrows, the hunt
+  reversed, unlucky Leonardo stopping Efire with speech, Tétis
+  and the crystal palace, and the closing turn that calls all
+  that pleasure honour and fame; then the banquet and the
+  siren's prophecy of heroes not yet come, Pacheco alone against
+  Malabar and the poet's anger at a king who rewards badly,
+  Lourenço killed and his father avenging him, Albuquerque and
+  the black stain of anger on his white fame, the governors to
+  Castro and his sons at Diu, the machine of the world in
+  Tétis's hands, the gods confessing themselves fable, geography
+  from Benomotapa and the Nile and Hormuz and Persia to martyred
+  Thomas and China and Japan and the spice islands and Magellan,
+  the return to the Tejo, and the final turn from the uneven
+  lyre and deaf people to counsel for the king and the Muse's
+  promise. All 4 epístolas are readable whole too: wonder at
+  fortune's disorder and the wished-for quiet life with the
+  Muses, the defence of a hard and unloved ruler, Sebastian's
+  arrow become a just war, and the lover's confession that
+  accepts the punishment but will not stop loving. The
+  2026-12-17 audit had found faithful images in frequently
+  incomprehensible Persian, boilerplate notes and blanket high
+  confidence, so the corpus was revised section by section
+  under the corrected protocol: the whole poem read as one poem
+  before and after translation — its idea, turns and feeling,
+  and what was in the poet's mind in choosing these words and
+  images — sentence and stanza as the unit, a sound pass,
+  bilingual fidelity checks, and independent sample and spot
+  gates; passages accurate line by line but dead, tangled or
+  false to the poem's movement were rewritten without adding
+  or removing. The final epístola spots passed with 0 major
+  stanzas of 2, and Camões is complete and gate-clean on the
+  stated 480-entry basis; uncertainties and disputed pieces
+  are still named in the notes, and 480 is not a modern
+  critical canon.
+  Planet marker at Lisbon, Portugal
+
+- **17,150 readable poems**
+- **12 poets in progress** (Quevedo, Góngora, Blake, Éluard, Horace, Ronsard, Verlaine,
+  Valéry, Apollinaire, Storni, Bécquer and Vallejo); 7 starter poets;
+  Neruda catalogue-only (copyright); 72 poets planned
 - Day/night mode and browser-local favorites (no login yet)
 
 Translations are literary but faithful to the public-domain originals —
@@ -1181,7 +1766,12 @@ original (omission/addition/shift), a musicality read-aloud pass,
 Persian lint (ی/ک, ZWNJ, punctuation, banned AI-Persian phrases)
 and automated checks (stanza/line, refrain, names, numbers,
 negation, length outliers), with structured sourced notes and
-confidence flags. Stanza parity is strict and line parity the
+confidence flags. After translating, the whole poem is read
+again as one poem, beyond line by line: its whole idea, turns
+and feeling, and what was in the poet's mind in choosing these
+words and images, are checked against the original, and a
+passage accurate line by line but dead, tangled or false to
+the poem's movement is rewritten without adding or removing. Stanza parity is strict and line parity the
 default, with any licensed split/merge flagged in the poem's note;
 no rhyme forcing, no invented imagery, and uncertainty stays
 literal and flagged. The existing corpus is to be audited later
