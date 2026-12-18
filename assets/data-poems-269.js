@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "rossetti-66", "coll": "rosprince", "ord": 66, "title": "پیشرفت شاهزاده ــ دوم", "titleOrig": "The Prince's Progress — II (lines 271–540)", "themes": ["روزتی", "شاهزاده"], "ex": "«وقتی گل سرخ شیرین باغ می‌شکفد،\nاگر کسی نداند، بگذار بشکفد و پژمرده شود؛\nاما اگر کسی بداند آن چیز شیرین کی می‌شکفد،", "rossetti": 1, "poet": "کریستینا روزتی", "poetOrig": "Christina Rossetti", "country": "انگلستان", "years": "۱۸۳۰–۱۸۹۴", "born": 1830, "lang": "انگلیسی", "ch": 1164}]);

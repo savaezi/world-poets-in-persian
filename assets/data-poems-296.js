@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "rossetti-315", "coll": "rospageant", "ord": 315, "title": "«زندگی دیرتر: غزل دوگانهٔ غزل‌ها ــ یکم»", "titleOrig": "Later Life: a Double Sonnet of Sonnets — I (sonnets 1–14)", "themes": ["روزتی", "غزل", "ایمان", "زندگی دیرتر"], "ex": "پیش از آن‌که کوه‌ها زاده شوند، پیش از آن‌که\nزمین و جهان ساخته شوند، خدا خدا بود؛", "rossetti": 1, "poet": "کریستینا روزتی", "poetOrig": "Christina Rossetti", "country": "انگلستان", "years": "۱۸۳۰–۱۸۹۴", "born": 1830, "lang": "انگلیسی", "ch": 1191}]);

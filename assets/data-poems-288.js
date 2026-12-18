@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "rossetti-275", "coll": "rospageant", "ord": 275, "title": "آینه‌های زندگی و مرگ", "titleOrig": "Mirrors of Life and Death", "themes": ["روزتی", "زندگی", "مرگ"], "ex": "راز زندگی را، راز مرگ را،\nتیره، چون در آینه، می‌بینم؛\nسایه‌هایشان می‌گذرند", "rossetti": 1, "poet": "کریستینا روزتی", "poetOrig": "Christina Rossetti", "country": "انگلستان", "years": "۱۸۳۰–۱۸۹۴", "born": 1830, "lang": "انگلیسی", "ch": 1183}]);

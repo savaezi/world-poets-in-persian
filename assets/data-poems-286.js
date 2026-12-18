@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "rossetti-271", "coll": "rospageant", "ord": 271, "title": "ماه‌ها: نمایشی ــ بخش نخست", "titleOrig": "The Months: A Pageant — I (part I)", "themes": ["روزتی", "ماه‌ها"], "ex": "صحنه: کلبه‌ای با زمین‌های گرداگردش.\nروز سرد است و برف انباشته سرد،\nروز تیره است تا شب سرد و تاریک.", "rossetti": 1, "poet": "کریستینا روزتی", "poetOrig": "Christina Rossetti", "country": "انگلستان", "years": "۱۸۳۰–۱۸۹۴", "born": 1830, "lang": "انگلیسی", "ch": 1181}]);

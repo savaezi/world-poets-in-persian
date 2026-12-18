@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "rossetti-1", "coll": "rosgoblin", "ord": 1, "title": "بازار گابلین‌ها ــ یکم", "titleOrig": "Goblin Market — I (lines 1–328)", "themes": ["روزتی", "خواهران"], "ex": "صبح و شام\nدوشیزگان فریاد گابلین‌ها را می‌شنیدند:\n«بیایید میوه‌های باغ ما را بخرید،", "rossetti": 1, "poet": "کریستینا روزتی", "poetOrig": "Christina Rossetti", "country": "انگلستان", "years": "۱۸۳۰–۱۸۹۴", "born": 1830, "lang": "انگلیسی", "ch": 1155}]);

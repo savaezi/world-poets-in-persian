@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "rossetti-103", "coll": "rosprince", "ord": 103, "title": "زیر گل سرخ — ۱ (بخش نخست)", "titleOrig": "Under the Rose — I (part I)", "themes": ["روزتی", "راز"], "ex": "«گناه پدران بر فرزندان.»\nآه، گل سرخ با تیزترین خار!\nبامدادی پنهان در تابستان", "rossetti": 1, "poet": "کریستینا روزتی", "poetOrig": "Christina Rossetti", "country": "انگلستان", "years": "۱۸۳۰–۱۸۹۴", "born": 1830, "lang": "انگلیسی", "ch": 1171}]);

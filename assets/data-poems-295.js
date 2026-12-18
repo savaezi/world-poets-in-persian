@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "rossetti-314", "coll": "rospageant", "ord": 314, "title": "«همهٔ کارهایت تو را می‌ستایند، ای خداوند»", "titleOrig": "“All Thy Works praise Thee, O Lord”", "themes": ["روزتی", "آفرینش", "ستایش", "بنیدیچیته"], "ex": "من، همهٔ آفرینش، سرود ستایشم را می‌سرایم\nبرای خدایی که مرا ساخت و روزهایم را به من می‌بخشد،", "rossetti": 1, "poet": "کریستینا روزتی", "poetOrig": "Christina Rossetti", "country": "انگلستان", "years": "۱۸۳۰–۱۸۹۴", "born": 1830, "lang": "انگلیسی", "ch": 1190}]);

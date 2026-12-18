@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "rossetti-313", "coll": "rospageant", "ord": 313, "title": "بیشه‌ای از دنیای کهن", "titleOrig": "An Old-World Thicket", "themes": ["روزتی", "جنگل", "نومیدی", "غروب"], "ex": "بیدار یا خواب، که نمی‌دانم کدام،\nدر جنگلی سرگردان بودم یا نبودم،", "rossetti": 1, "poet": "کریستینا روزتی", "poetOrig": "Christina Rossetti", "country": "انگلستان", "years": "۱۸۳۰–۱۸۹۴", "born": 1830, "lang": "انگلیسی", "ch": 1189}]);
