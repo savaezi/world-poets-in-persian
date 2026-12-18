@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "heine-503", "coll": "heihebra", "ord": 503, "title": "یهودا بن هلوی · ۲. کنار آب‌های بابل", "titleOrig": "Jehuda Ben Halevy · 2. [Bei den Wassern Babels saßen]", "themes": ["هاینه", "ترانه"], "ex": "«کنار آب‌های بابل نشسته بودیم\nو می‌گریستیم، چنگ‌هایمان\nبه بیدهای مجنون تکیه داده بود» ـ", "heine": 1, "poet": "هاینریش هاینه", "poetOrig": "Heinrich Heine", "country": "آلمان", "years": "۱۷۹۷–۱۸۵۶", "born": 1797, "lang": "آلمانی", "ch": 1128}]);

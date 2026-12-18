@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "heine-502", "coll": "heihebra", "ord": 502, "title": "یهودا بن هلوی · ۱. زبانم به کامم بچسبد", "titleOrig": "Jehuda Ben Halevy · 1. [Lechzend klebe mir die Zunge]", "themes": ["هاینه", "ترانه"], "ex": "«زبانم، تشنه، به کامم بچسبد\nو دست راستم بخشکد،\nاگر هرگز تو را از یاد ببرم،", "heine": 1, "poet": "هاینریش هاینه", "poetOrig": "Heinrich Heine", "country": "آلمان", "years": "۱۷۹۷–۱۸۵۶", "born": 1797, "lang": "آلمانی", "ch": 1127}]);

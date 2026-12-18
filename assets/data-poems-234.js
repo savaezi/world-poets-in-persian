@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "heine-504", "coll": "heihebra", "ord": 504, "title": "یهودا بن هلوی · ۳. پس از نبرد آربلا", "titleOrig": "Jehuda Ben Halevy · 3. [Nach der Schlacht bei Arabella]", "themes": ["هاینه", "ترانه"], "ex": "پس از نبرد آربلا\nاسکندر بزرگ، سرزمین\nو مردم داریوش را، دربار و حرم،", "heine": 1, "poet": "هاینریش هاینه", "poetOrig": "Heinrich Heine", "country": "آلمان", "years": "۱۷۹۷–۱۸۵۶", "born": 1797, "lang": "آلمانی", "ch": 1129}]);

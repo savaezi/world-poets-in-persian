@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "heine-505", "coll": "heihebra", "ord": 505, "title": "یهودا بن هلوی · ۴. همسرم راضی نیست", "titleOrig": "Jehuda Ben Halevy · 4. [Meine Frau ist nicht zufrieden]", "themes": ["هاینه", "ترانه"], "ex": "همسرم از فصل پیشین\nراضی نیست، به‌ویژه\nدربارهٔ جعبهٔ", "heine": 1, "poet": "هاینریش هاینه", "poetOrig": "Heinrich Heine", "country": "آلمان", "years": "۱۷۹۷–۱۸۵۶", "born": 1797, "lang": "آلمانی", "ch": 1130}]);
