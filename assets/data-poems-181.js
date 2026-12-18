@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "schiller-175", "coll": "schi1789", "ord": 175, "title": "بخت", "titleOrig": "Das Glück", "themes": ["شیلر", "شعرهای ۱۷۸۹–۱۸۰۵"], "ex": "خوشا آن‌که خدایان مهربان پیش از زادنش دوستش داشتند،\nآن‌که در کودکی ونوس در آغوش تابش داد،", "schiller": 1, "poet": "شیلر", "poetOrig": "Friedrich Schiller", "country": "آلمان", "years": "۱۷۵۹–۱۸۰۵", "born": 1759, "lang": "آلمانی", "ch": 1075}]);

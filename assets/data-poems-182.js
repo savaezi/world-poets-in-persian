@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "schiller-176", "coll": "schi1789", "ord": 176, "title": "نبرد با اژدها", "titleOrig": "Der Kampf mit dem Drachen", "themes": ["شیلر", "شعرهای ۱۷۸۹–۱۸۰۵"], "ex": "مردم چرا می‌دوند، آن‌جا چه چیزی\nدر کوچه‌های دراز خروشان می‌غلتد و پیش می‌رود؟", "schiller": 1, "poet": "شیلر", "poetOrig": "Friedrich Schiller", "country": "آلمان", "years": "۱۷۵۹–۱۸۰۵", "born": 1759, "lang": "آلمانی", "ch": 1076}]);

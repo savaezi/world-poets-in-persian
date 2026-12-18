@@ -6,11 +6,11 @@ Navigation is poet → books → poems inside each book, with a daily poem
 scroll-down roadmap / translation / copyright story, and a planet Earth
 («سیاره») tab with poets placed in their countries.
 
-## Current state (17 December 2026)
+## Current state (18 December 2026)
 
 - **121 poets** in the plan, listed alphabetically
-- **49 poets** on the site in some form
-- **29 poets complete**: Baudelaire, Rimbaud, Cavafy, Rilke, Dickinson,
+- **50 poets** on the site in some form
+- **30 poets complete**: Baudelaire, Rimbaud, Cavafy, Rilke, Dickinson,
   Pessoa (1,900/1,910 readable), Yeats, Keats, Shakespeare,
   Pushkin (873/873), Lorca (521 readable poems and texts — complete
   against the poetry catalogue of the open *Obras completas ilustradas*
@@ -33,7 +33,8 @@ scroll-down roadmap / translation / copyright story, and a planet Earth
   Petrarch (378/378, below),
   Antonio Machado (197/197 on the stated basis, below),
   Friedrich Hölderlin (267/267 on the stated basis, below),
-  Luís de Camões (480/480 on the stated basis, below).
+  Luís de Camões (480/480 on the stated basis, below),
+  Friedrich Schiller (241/241 on the stated basis, below).
   Huge poets such as Homer are deferred; small-oeuvre poets are being
   completed first
 - **Bécquer in progress, *Rimas* complete**: 92/113 readable — the 76
@@ -1750,10 +1751,28 @@ scroll-down roadmap / translation / copyright story, and a planet Earth
   critical canon.
   Planet marker at Lisbon, Portugal
 
-- **17,150 readable poems**
+- **Friedrich Schiller complete on the stated basis**: 241/241 readable
+  and gate-clean — the open Zeno.org *Gedichte* transcription in its own
+  order and sections (early poems 5, *Anthologie auf das Jahr 1782* 48,
+  poems of 1782-1788 9, poems of 1789-1805 152, the *Turandot* riddles
+  14, selected dedications 8, and the five *Xenien* and *Votivtafeln*
+  cycles), in fresh Persian direct from the German under the gated
+  protocol, with independent sample and spot gates. The *Xenien* are
+  whole, headnote and all 414 distichs, and the posthumous *Xenien* and
+  *Votivtafeln* whole, all 184 titles; those cycles are Goethe and
+  Schiller's joint work and the transcription does not separate the
+  author of each distich, so neither does the site. The final
+  independent audit of the last 42 posthumous titles passed with
+  0 major findings and the spot check of the title 127 fix passed, so
+  Schiller is complete and gate-clean on the stated 241-entry basis.
+  The dramas, prose, letters, translations of others and the
+  *Anthologie* prose preface are named outside the count.
+  Planet marker at Marbach am Neckar, Germany
+
+- **17,391 readable poems**
 - **12 poets in progress** (Quevedo, Góngora, Blake, Éluard, Horace, Ronsard, Verlaine,
   Valéry, Apollinaire, Storni, Bécquer and Vallejo); 7 starter poets;
-  Neruda catalogue-only (copyright); 72 poets planned
+  Neruda catalogue-only (copyright); 71 poets planned
 - Day/night mode and browser-local favorites (no login yet)
 
 Translations are literary but faithful to the public-domain originals —
