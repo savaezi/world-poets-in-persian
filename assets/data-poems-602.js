@@ -1,0 +1,1 @@
+POEMS = POEMS.concat([{"id": "hugo-1", "coll": "hugo-orientales", "ord": 1, "title": "آتش آسمان", "titleOrig": "Le Feu du ciel", "themes": ["ابر آتشین", "سدوم و عموره"], "ex": "I\nمی‌بینیدش که می‌گذرد، آن ابر پهلوی سیاه؟", "hugo": 1, "poet": "ویکتور هوگو", "poetOrig": "Victor Hugo", "country": "فرانسه", "years": "۱۸۰۲–۱۸۸۵", "born": 1802, "lang": "فرانسوی", "ch": 1497}]);
