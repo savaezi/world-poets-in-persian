@@ -1,0 +1,1 @@
+ POEMS = POEMS.concat([{"id": "mickiewicz-12", "coll": "mic-ballady", "ord": 12, "title": "سوسن‌ها", "titleOrig": "Lilie", "themes": ["بالاد", "جنایت", "شبح"], "ex": "جنایتی است ناشنیده:\nبانو شوهرش را می‌کشد.", "mickiewicz": 1, "poet": "میتسکیه‌ویچ", "poetOrig": "Adam Mickiewicz", "country": "لهستان", "years": "۱۷۹۸–۱۸۵۵", "born": 1798, "lang": "لهستانی", "ch": 1341}]);
