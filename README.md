@@ -1804,6 +1804,7 @@ explains the approach and the copyright limits.
 index.html          entry page (loads the assets below)
 assets/
   app.css           styles
+  app-data.js       catalogue data (loaded before app.js)
   app.js            application code
   data-poems-*.js   poem catalogue (metadata for all readable poems)
   texts-*.js        lazy-loaded poem texts (Persian, original, note)
