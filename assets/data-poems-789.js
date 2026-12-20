@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "robinson-49", "coll": "children-of-the-night-1897", "ord": 49, "title": "شبِ پیش", "titleOrig": "The Night Before", "themes": ["دومینی و چهرهٔ گناهکار و دار فردا", "همسر بزرگسال و عشق و خیانت و بخشش", "شلیک به رقیب و پرسش از معنا و فردا"], "ex": "بنگر، دومینی؛ بنگر و گوش کن! نخست به چهره‌ام بنگر؛ هر خط آن را بجوی؛\nهر ویژگی را نشان کن — چانه، لب و پیشانی!", "robinson": 1, "poet": "ادوین آرلینگتون رابینسون", "poetOrig": "Edwin Arlington Robinson", "country": "آمریکا", "years": "۱۸۶۹–۱۹۳۵", "born": 1869, "lang": "انگلیسی", "ch": 1685}]);
