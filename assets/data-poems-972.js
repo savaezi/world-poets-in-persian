@@ -1,0 +1,2 @@
+
+POEMS = POEMS.concat([{"id": "rand-81", "coll": "at-minas-basin-1897", "ord": 81, "title": "«به عشق»", "titleOrig": "\"By the Love.\"--An Easter Idyll", "themes": ["عید پاک", "فیلیپ", "گور", "عشق"], "ex": "دوازده ماه پیش،\nآن چهرهٔ زیبا، سراسر سفید از ترحم،", "rand": 1, "poet": "تئودور هاردینگ رند", "poetOrig": "Theodore Harding Rand", "country": "کانادا", "years": "۱۸۳۵–۱۹۰۰", "born": 1835, "lang": "انگلیسی", "ch": 1868}]);
