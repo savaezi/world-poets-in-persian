@@ -3477,11 +3477,11 @@ function bookCard(b){
   '<span class="book-foot"><span class="bar" aria-hidden="true"><i style="width:'+pct+'%"></i></span>'+
   '<span class="progress">'+bookCountLine(b)+'</span></span></button>';
 }
-function entryRow(e){
+function entryRow(e,idx){
   if(e.h) return '<div class="row-heading">'+esc(e.h)+'</div>';
   var num=e.n?'<span class="num">'+e.n+'</span>':"";
-  if(e.p) return '<div class="row-line"><button class="row-item" data-open="'+e.p.id+'">'+num+'<span class="t"><span class="fa-t">'+e.p.title+'</span> <span class="fr">'+esc(e.t||e.p.titleOrig)+'</span>'+(e.m?'<span class="meta2">'+e.m+'</span>':"")+'</span><span class="badge on">خواندنی</span></button>'+favBtn(e.p,"fav-row")+'</div>';
-  return '<div class="row-item">'+num+'<span class="t">'+(e.f?'<span class="fa-t">'+e.f+'</span> ':"")+(e.t?'<span class="fr">'+esc(e.t)+'</span>':"")+(e.m?'<span class="meta2">'+e.m+'</span>':"")+'</span><span class="badge">در فهرست</span></div>';
+  if(e.p) return '<div class="row-line" id="entry-'+idx+'"><button class="row-item" data-open="'+e.p.id+'">'+num+'<span class="t"><span class="fa-t">'+e.p.title+'</span> <span class="fr">'+esc(e.t||e.p.titleOrig)+'</span>'+(e.m?'<span class="meta2">'+e.m+'</span>':"")+'</span><span class="badge on">خواندنی</span></button>'+favBtn(e.p,"fav-row")+'</div>';
+  return '<div class="row-item" id="entry-'+idx+'">'+num+'<span class="t">'+(e.f?'<span class="fa-t">'+e.f+'</span> ':"")+(e.t&&e.t!==e.f?'<span class="fr">'+esc(e.t)+'</span>':"")+(e.m?'<span class="meta2">'+e.m+'</span>':"")+'</span><span class="badge">'+(e.only?"فقط فهرست":"در فهرست")+'</span></div>';
 }
 function renderBook(key){
   var cut=key.lastIndexOf("|"), p=byName[key.slice(0,cut)];
@@ -3964,6 +3964,35 @@ function renderTranslators(){
   }).join("")+'</div></div>';
 }
 
+function stagedCatHits(q){
+  var out=[];
+  if(typeof STAGED_CATALOGUE==="undefined") return out;
+  Object.keys(STAGED_CATALOGUE).forEach(function(poetName){
+    var poet=byName[poetName];
+    (STAGED_CATALOGUE[poetName]||[]).forEach(function(c){
+      var hay=norm((c.titleFa||"")+" "+(c.titleOrig||"")+" "+poetName+" "+(poet?poet.orig:"")+" "+(c.bookFa||"")+" "+(c.bookOrig||"")+" مدخل "+c.ord+" "+c.ord);
+      if(hay.indexOf(q)>=0) out.push({t:c.titleFa||("مدخل "+faNum(c.ord)),orig:(c.titleOrig&&c.titleOrig!==c.titleFa)?c.titleOrig:"",m:poetName+" · «"+(c.bookFa||c.bookOrig||"")+"» · مدخل "+faNum(c.ord)+" · "+(c.reason||"فقط در فهرست؛ متن اصل و ترجمه منتشر نمی‌شود."),poet:poetName,ord:c.ord,only:1});
+    });
+  });
+  return out;
+}
+function openCatalogueEntry(poetName,ord,title){
+  var p=byName[poetName]; if(!p) return;
+  var books=booksFor(p);
+  for(var bi=0;bi<books.length;bi++){
+    var b=books[bi];
+    for(var ei=0;ei<b.e.length;ei++){
+      var e=b.e[ei];
+      if(!e.p&&e.n===faNum(ord)&&(!title||e.f===title||e.t===title)){
+        renderBook(b.key);
+        var el=document.getElementById("entry-"+ei);
+        if(el){el.style.background="var(--chip)";el.style.boxShadow="inset 0 0 0 2px var(--blue)";el.scrollIntoView({block:"center"});}
+        return;
+      }
+    }
+  }
+  renderPoet(poetName);
+}
 function renderSearch(){
   $("#app").innerHTML=
   '<label class="search search-big"><span aria-hidden="true">⌕</span><input id="q" type="search" placeholder="بودلر، لورکا، کاوافی، ریلکه، الهی، ایتاکا، Spleen، ماه…" aria-label="جستجو در همهٔ سایت"></label>'+
@@ -4950,8 +4979,9 @@ function renderSearch(){
     CORBIERE.forEach(function(b){b[5].forEach(function(t){
         corbSn++; var n=corbSn;
         var isRead=POEMS.some(function(x){return x.corbiere&&x.ord===n});
-        if(!isRead && norm(t+" تریستان کوربیر tristan corbiere les amours jaunes عشق‌های زرد ایدیل بریده بیتور گوژپشت idylle coupee le bossu bitor "+b[1]+" "+b[2]+" "+n).indexOf(q)>=0) cat.push({t:t,m:"تریستان کوربیر · «"+b[1]+"» · مدخل "+faNum(n)+" · "+(CORBIERE_CAT_ONLY[n]||CORBIERE_PENDING[n]||"ترجمه در راه، به ترتیب فهرست")});
+        if(!isRead && norm(t+" تریستان کوربیر tristan corbiere les amours jaunes عشق‌های زرد ایدیل بریده بیتور گوژپشت idylle coupee le bossu bitor "+b[1]+" "+b[2]+" "+n).indexOf(q)>=0) cat.push({t:t,m:"تریستان کوربیر · «"+b[1]+"» · مدخل "+faNum(n)+" · "+(CORBIERE_CAT_ONLY[n]||CORBIERE_PENDING[n]||"ترجمه در راه، به ترتیب فهرست"),poet:"تریستان کوربیر",ord:n,only:CORBIERE_CAT_ONLY[n]?1:0});
       })});
+    cat=cat.concat(stagedCatHits(q));
     var books=ELAHI.filter(function(b){return norm(b.join(" ")+" بیژن الهی").indexOf(q)>=0});
     var planned=allPoets().filter(function(a){return !a.p && norm(a.name+" "+a.orig+" "+a.country+" "+a.lang+" "+a.region).indexOf(q)>=0});
     var html="";
@@ -4966,6 +4996,7 @@ function renderSearch(){
     if(books.length) html+='<p class="group-t">کتاب‌های بیژن الهی</p><div class="rows">'+books.map(function(b){
       return '<div class="row-item"><span class="t"><span class="book-t">'+b[0]+'</span> · '+b[1]+'<span class="meta2">'+b[2]+'</span></span><span class="badge">در فهرست</span></div>'}).join("")+'</div>';
     if(cat.length) html+='<p class="group-t">دفترها و آثار در فهرست</p><div class="rows">'+cat.slice(0,40).map(function(c){
+      if(c.only&&c.poet) return '<button class="row-item" data-cat-poet="'+esc(c.poet)+'" data-cat-ord="'+c.ord+'" data-cat-title="'+esc(c.t)+'"><span class="t"><span class="fa-t">'+esc(c.t)+'</span>'+(c.orig?' <span class="fr">'+esc(c.orig)+'</span>':"")+'<span class="meta2">'+esc(c.m)+'</span></span><span class="badge">فقط فهرست</span></button>';
       return '<div class="row-item"><span class="t"><span class="fr">'+esc(c.t)+'</span><span class="meta2">'+c.m+'</span></span><span class="badge">در فهرست</span></div>'}).join("")+'</div>'+
       (cat.length>40?'<p class="count">و '+faNum(cat.length-40)+' مورد دیگر؛ جستجو را دقیق‌تر کنید.</p>':"");
     $("#results").innerHTML=html||'<div class="empty">چیزی با این نشانی پیدا نشد.</div>';
@@ -5412,6 +5443,7 @@ document.addEventListener("click",function(e){
   var d=e.target.closest("[data-book]"); if(d){renderBook(d.getAttribute("data-book"));return}
   var g=e.target.closest("[data-go]"); if(g){setView(g.getAttribute("data-go"));return}
   var pl=e.target.closest("[data-planned]"); if(pl){renderPlanned(pl.getAttribute("data-planned"));return}
+  var ce=e.target.closest("[data-cat-poet]"); if(ce){openCatalogueEntry(ce.getAttribute("data-cat-poet"),ce.getAttribute("data-cat-ord"),ce.getAttribute("data-cat-title"));return}
   var c=e.target.closest("[data-poet]"); if(c) renderPoet(c.getAttribute("data-poet"));
 });
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closePoem()});
