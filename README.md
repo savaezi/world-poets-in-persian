@@ -6,6 +6,17 @@ Navigation is poet → books → poems inside each book, with a daily poem
 scroll-down roadmap / translation / copyright story, and a planet Earth
 («سیاره») tab with poets placed in their countries.
 
+## Update (25 December 2026)
+
+- **32,009 readable poems**, **276 poets with readable text** (plus Neruda
+  catalogue-only), after integrating 57 staged books through Ion Minulescu
+  (§57), all Claude/Gemini/card-sweep fixes, content warnings and
+  score/flag updates. Corbière entry 60 moved to catalogue-only (text
+  removed). Johnson (86 readable + 1 catalogue) and Meynell (37 Preludes +
+  9 retained from the 1903 book) deduplicated. 50 further catalogue-only
+  entries carry title/metadata only, no text. Hernández (§58) in progress,
+  not included.
+
 ## Current state (18 December 2026)
 
 - **121 poets** in the plan, listed alphabetically
