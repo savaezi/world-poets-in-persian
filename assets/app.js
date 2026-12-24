@@ -1,4 +1,4 @@
-var TEXT_CHUNK_COUNT=2037, chunkState={}, chunkWaiters={}, allTextsLoaded=false, allTextsLoading=false;
+var TEXT_CHUNK_COUNT=2279, chunkState={}, chunkWaiters={}, allTextsLoaded=false, allTextsLoading=false;
 var poemById={}; POEMS.forEach(function(p){poemById[p.id]=p});
 function registerTexts(obj){
   Object.keys(obj).forEach(function(id){
@@ -923,10 +923,32 @@ function indexes(){
 function bk(g,fa,orig,y,d,e,empty){return {g:g||"",fa:fa||"",orig:orig||"",y:y||"",d:d||"",e:e||[],empty:empty||""}}
 function ent(n,p,t,m){return {n:n,p:p||null,t:t||"",m:m||""}}
 function headEnt(t){return {h:t}}
+function genericBooks(p,list){
+    var groups={}, order=[];
+    p.poems.slice().sort(function(a,b){return (a.ord||999)-(b.ord||999)}).forEach(function(x){
+      var k=(x.bookFa||"")+"|"+(x.basisFa||"");
+      if(!groups[k]){groups[k]={fa:x.bookFa||"",orig:x.bookOrig||"",basis:x.basisFa||"",e:[]};order.push(k)}
+      groups[k].e.push(ent(faNum(x.ord||groups[k].e.length+1),x,x.titleOrig));
+    });
+    var cat=(typeof STAGED_CATALOGUE!=="undefined"&&STAGED_CATALOGUE[p.name])||[];
+    cat.forEach(function(c){
+      var k=(c.bookFa||"")+"|"+(c.basisFa||"");
+      if(!groups[k]){groups[k]={fa:c.bookFa||"",orig:c.bookOrig||"",basis:c.basisFa||"",e:[]};order.push(k)}
+      groups[k].e.push({n:faNum(c.ord),p:null,t:c.titleOrig||c.titleFa,f:c.titleFa,m:c.reason,only:1});
+    });
+    order.sort(function(a,b){function yr(k){var m=String(groups[k].basis).match(/[0-9۰-۹]{4}/);return m?parseInt(m[0].replace(/[۰-۹]/g,function(d){return "۰۱۲۳۴۵۶۷۸۹".indexOf(d)})):9999}return yr(a)-yr(b)});
+    order.forEach(function(k){
+      var g=groups[k];
+      g.e.sort(function(a,b){return (parseInt(String(a.n).replace(/[۰-۹]/g,function(d){return "۰۱۲۳۴۵۶۷۸۹".indexOf(d)}))||999)-(parseInt(String(b.n).replace(/[۰-۹]/g,function(d){return "۰۱۲۳۴۵۶۷۸۹".indexOf(d)}))||999)});
+      list.push(bk("دفتر شعر، به ترتیب کتاب",g.fa,g.orig,"",g.basis,g.e));
+    });
+  return list;
+}
 var BOOK_CACHE={};
 function booksFor(p){
   if(BOOK_CACHE[p.name]) return BOOK_CACHE[p.name];
   var X=indexes(), list=[], name=p.name;
+  if(name==="لایونل جانسون"||name==="آلیس مینل"){ genericBooks(p,list); list.forEach(function(b,i){b.key=p.name+"|"+i;b.e.forEach(function(e){if(e.p&&!e.p._bk){e.p._bk=b.key;e.p._bt=b.fa||b.orig}})}); BOOK_CACHE[p.name]=list; return list; }
   if(name==="شارل بودلر"){
     var n=0;
     BAUD_SECTIONS.forEach(function(sec,si){
@@ -3405,6 +3427,8 @@ function booksFor(p){
        {f:"دفترهای دیگر",t:"Ismaelillo · Versos libres · Flores del destierro",m:"«ایسمائیلیو» و «شعرهای آزاد» و «گل‌های تبعید» بیرون از شمار اصلی‌اند"},
        {f:"نثر و نامه‌ها",t:"Prosa y cartas",m:"نثر و نامه‌ها و نوشته‌های دیگر مارتی بیرون از شمار اصلی‌اند"}]));
     list[list.length-1].cl="۳ مورد در فهرست · بیرون از شمار اصلی";
+  } else if(p.poems.some(function(x){return x.bookFa})){
+    genericBooks(p,list);
   } else if(p.catalogueOnly){
     NERUDA.forEach(function(b){
       list.push(bk("دفترهای شعر، به ترتیب انتشار","",b[0],faNum(b[1]),b[2]||"",[],
@@ -5317,10 +5341,11 @@ function openPoem(id){
 }
 function closePoem(){$("#overlay").classList.remove("open");document.body.style.overflow="";if(document.getElementById("favView"))renderFavorites();syncFavUI()}
 function reviewMetaHTML(p){
-  if(p.reviewScore==null) return "";
+  var extra=(p.creditFa?'<div class="review-meta">'+esc(p.creditFa)+'</div>':"")+(p.contentWarning?'<div class="review-meta">'+esc(p.contentWarning)+'</div>':"");
+  if(p.reviewScore==null) return extra;
   var labels={needs_alef_review:"نیازمند بازبینی الف",needs_retranslate:"نیازمند ترجمهٔ دوباره",needs_rereview_80_90:"نیازمند بازبینی دوباره",note_cleanup:"نیازمند پاک‌سازی یادداشت",source_text_issue:"اشکال در متن منبع",approved_by_alef:"تأییدشده از سوی الف"};
   var flags=(p.reviewFlags||[]).map(function(f){return labels[f]||f});
-  return '<div class="review-meta">امتیاز بازبینی: '+faNum(p.reviewScore)+' از '+faNum(100)+(p.reviewBand?' · بازهٔ '+faNum(String(p.reviewBand).replace("-","–")):"")+' · '+(flags.length?flags.join(" · "):"بدون پرچم")+'</div>';
+  return extra+'<div class="review-meta">امتیاز بازبینی: '+faNum(p.reviewScore)+' از '+faNum(100)+(p.reviewBand?' · بازهٔ '+faNum(String(p.reviewBand).replace("-","–")):"")+' · '+(flags.length?flags.join(" · "):"بدون پرچم")+'</div>';
 }
 function drawReader(){
   var p=current;
