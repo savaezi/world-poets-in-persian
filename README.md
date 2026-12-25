@@ -6,21 +6,24 @@ Navigation is poet → books → poems inside each book, with a daily poem
 scroll-down roadmap / translation / copyright story, and a planet Earth
 («سیاره») tab with poets placed in their countries.
 
-## Update (25 December 2026, second push)
+## Update (26 December 2026)
 
-- **33,672 readable poems**, **317 poets with readable text** (plus Neruda
-  catalogue-only), after integrating 41 staged books (§§58–94 and §§96–99):
-  1,663 readable poems and 25 catalogue-only entries (title/metadata only,
-  no text, searchable as «فقط فهرست»). §95 Countee Cullen was excluded as a
-  duplicate of the Cullen already on site (70 readable + 4 catalogue-only;
-  the staged all-readable version is held for separate integration), and
-  incomplete §100 Ion Pillat was excluded. 1,215 of the new readable poems
-  carry a source flag: their original text comes from a transcription,
-  collected/later edition or other declared witness that was not collated
-  leaf-by-leaf against the first-edition facsimile; each such poem carries a
-  reader-facing source note saying so, and each book header states its exact
-  basis. Scores/flags are residual-risk markers, not a cleanliness
-  certificate.
+- **34,372 readable poems**, **326 poets with readable text** (plus Neruda
+  catalogue-only), after integrating the importance-queue staged snapshot
+  through §111 Shevchenko: 700 readable poems and 11 catalogue-only entries
+  (title/metadata only, no text, searchable as «فقط فهرست»). New poets:
+  Ion Pillat, Marion Angus, Catullus, Edgar Allan Poe, Su Shi, Li Qingzhao,
+  Mihai Eminescu, Sándor Petőfi and Taras Shevchenko; Whitman's
+  *Leaves of Grass* (1855), Goethe's *West-östlicher Divan* (1819) and a
+  Du Fu canonical selection were integrated under their existing poet
+  pages. Countee Cullen's staged duplicate (74 rows) remains held for
+  separate integration, and unfinished Sor Juana / Rosalía de Castro work
+  was excluded. Every new readable poem carries a source flag and a
+  reader-facing source note naming its actual witness and stating that it
+  was not collated leaf-by-leaf against a first-edition facsimile; each
+  book header states its exact basis, including selections that are not
+  complete works and disputed attributions. Scores/flags are residual-risk
+  markers, not a cleanliness certificate.
 
 ## Current state (18 December 2026)
 
