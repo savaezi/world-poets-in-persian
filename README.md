@@ -6,16 +6,21 @@ Navigation is poet → books → poems inside each book, with a daily poem
 scroll-down roadmap / translation / copyright story, and a planet Earth
 («سیاره») tab with poets placed in their countries.
 
-## Update (25 December 2026)
+## Update (25 December 2026, second push)
 
-- **32,009 readable poems**, **276 poets with readable text** (plus Neruda
-  catalogue-only), after integrating 57 staged books through Ion Minulescu
-  (§57), all Claude/Gemini/card-sweep fixes, content warnings and
-  score/flag updates. Corbière entry 60 moved to catalogue-only (text
-  removed). Johnson (86 readable + 1 catalogue) and Meynell (37 Preludes +
-  9 retained from the 1903 book) deduplicated. 50 further catalogue-only
-  entries carry title/metadata only, no text. Hernández (§58) in progress,
-  not included.
+- **33,672 readable poems**, **317 poets with readable text** (plus Neruda
+  catalogue-only), after integrating 41 staged books (§§58–94 and §§96–99):
+  1,663 readable poems and 25 catalogue-only entries (title/metadata only,
+  no text, searchable as «فقط فهرست»). §95 Countee Cullen was excluded as a
+  duplicate of the Cullen already on site (70 readable + 4 catalogue-only;
+  the staged all-readable version is held for separate integration), and
+  incomplete §100 Ion Pillat was excluded. 1,215 of the new readable poems
+  carry a source flag: their original text comes from a transcription,
+  collected/later edition or other declared witness that was not collated
+  leaf-by-leaf against the first-edition facsimile; each such poem carries a
+  reader-facing source note saying so, and each book header states its exact
+  basis. Scores/flags are residual-risk markers, not a cleanliness
+  certificate.
 
 ## Current state (18 December 2026)
 
