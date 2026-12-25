@@ -1,4 +1,4 @@
-var TEXT_CHUNK_COUNT=2398, chunkState={}, chunkWaiters={}, allTextsLoaded=false, allTextsLoading=false;
+var TEXT_CHUNK_COUNT=2448, chunkState={}, chunkWaiters={}, allTextsLoaded=false, allTextsLoading=false;
 var poemById={}; POEMS.forEach(function(p){poemById[p.id]=p});
 function registerTexts(obj){
   Object.keys(obj).forEach(function(id){
