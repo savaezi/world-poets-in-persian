@@ -5071,14 +5071,20 @@ function faN(n){
 }
 function allPoets(){
   if(ALL_CACHE) return ALL_CACHE;
-  var list=[];
+  var list=[], seen={};
   ROADMAP.forEach(function(r){
     r[2].forEach(function(x){
       var p=byName[x[0]]||null, info=POET_INFO[x[0]]||[];
-      var st=x[2]==="done"?"done":x[2]==="cat"?"cat":x[2]==="work"?(p&&p.poems.length>1?"work":"start"):"plan";
+      var st=x[2]==="done"?"done":x[2]==="cat"?"cat":p?(p.poems.length>1?"work":"start"):"plan";
+      seen[x[0]]=1;
       list.push({name:x[0],orig:p?p.orig:(info[0]||x[1]),country:p?p.country:(info[1]||r[0]),
         lang:p?p.lang:(info[2]||""),years:p?p.years:"",region:r[0],st:st,p:p});
     });
+  });
+  POETS.forEach(function(p){
+    if(seen[p.name]) return;
+    list.push({name:p.name,orig:p.orig,country:p.country,lang:p.lang,years:p.years,
+      region:p.country,st:p.catalogueOnly?"cat":(p.poems.length>1?"work":"start"),p:p});
   });
   var coll=new Intl.Collator("fa");
   list.sort(function(a,b){return coll.compare(a.name,b.name)});
