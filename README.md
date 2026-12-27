@@ -6,6 +6,10 @@ Navigation is poet → books → poems inside each book, with a daily poem
 scroll-down roadmap / translation / copyright story, and a planet Earth
 («سیاره») tab with poets placed in their countries.
 
+## Update (27 December 2026)
+
+- **37,765 readable poems**, **512 poets with readable text**, after integrating the staged snapshot through queue 82: 3,393 readable poems and 4 catalogue-only entries (title/metadata only, no text). 139 staged poems were held back as duplicates of poems already live (same title/original) and remain in the review dashboard with their tags. The 96 audited safe Gemini fixes (Gemini + Muse audit, not Claude consensus and not Alef's personal approval) were applied and rejudged in separate contexts before this push. Every new readable poem carries a source flag and reader source note; selections are declared bounded selections, not complete works unless the book title says so. Scores/flags/human cards remain in the review dashboard for slow review and later export-by-tag re-review; they are residual-risk markers, not a cleanliness certificate, and nothing here is approved_by_alef.
+
 ## Update (26 December 2026)
 
 - **34,372 readable poems**, **326 poets with readable text** (plus Neruda
