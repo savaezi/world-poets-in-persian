@@ -6,6 +6,10 @@ Navigation is poet → books → poems inside each book, with a daily poem
 scroll-down roadmap / translation / copyright story, and a planet Earth
 («سیاره») tab with poets placed in their countries.
 
+## Update (30 December 2026)
+
+- **44,493 readable poems**, **926 poets with readable text**, after integrating staged queues 170-225: 2,688 readable poems (169 new poets). 0 staged poems were held back as duplicates and remain in the review dashboard with their tags; queue 226 was in progress and is excluded. This push was explicitly authorized by Alef on 30 December 2026 with tags/scores/human cards retained in the dashboard for slow review and later export-by-tag re-review; it is not his personal approval of each poem and not a cleanliness certificate, and nothing is approved_by_alef. Every new poem carries a source flag and reader source note naming its witness; no leaf-by-leaf first-edition collation is claimed; selections are declared bounded selections, not complete works unless the book title says so.
+
 ## Update (29 December 2026)
 
 - **41,805 readable poems**, **757 poets with readable text**, after integrating staged queues 161-169: 432 readable poems (27 new poets; the rest deepen poets already on site). 0 staged poems were held back as duplicates and remain in the review dashboard with their tags; queue 170 was in progress and is excluded. This push was explicitly authorized by Alef on 29 December 2026 with tags/scores/human cards retained in the dashboard for slow review and later export-by-tag re-review; it is not his personal approval of each poem and not a cleanliness certificate, and nothing is approved_by_alef. Every new poem carries a source flag and reader source note naming its witness; no leaf-by-leaf first-edition collation is claimed; selections are declared bounded selections, not complete works unless the book title says so.
